@@ -75903,7 +75903,7 @@
    "title": "Digital transformation in public administration: a hybrid bibliometric and nested systematic literature review",
    "authors": [
     "Augustin Rina Herawati",
-    "Endang Larasati M.S",
+    "Endang Larasati",
     "Ida Hayu Dwimawanti"
    ],
    "journal": "Quality & Quantity",
@@ -85177,7 +85177,7 @@
    "title": "High-Dimensional Correction for Confirmatory Factor Analysis Test Statistics: Performance Under Normal and Non-Normal Distributions",
    "authors": [
     "Sun Yangxuan",
-    "Nora Muda",
+    "Nora Binti Muda",
     "Nur Riza Mohd Suradi"
    ],
    "journal": "Structural Equation Modeling A Multidisciplinary Journal",
@@ -90316,7 +90316,7 @@
    ],
    "journal": "Biometrika",
    "date": "2026-09-22",
-   "abstract": "SUMMARY Restricted mean survival time offers a compelling nonparametric alternative to hazard ratios for right-censored time-to-event data, particularly when the proportional hazards assumption is violated. By capturing the total event-free time over a specified horizon, it provides an intuitive and clinically meaningful measure of absolute treatment benefit. Nonetheless, selecting the restriction time poses challenges: choosing a small restriction time may overlook late-emerging benefits, while a large one can inflate variance and reduce power, an issue whose impact on the precision of inference is often underappreciated. We propose a novel data-driven, adaptive procedure that identifies the optimal restriction time from a continuous range by maximizing a criterion balancing effect size and estimation precision. Consequently, our procedure is particularly powerful when the pattern of the treatment effect is unknown at the design stage. We provide a rigorous theoretical foundation that accounts for the additional variability introduced by adaptive selection. To address nonregular estimation under the null, we develop two complementary strategies: a convex-hull-based estimator and a penalized approach that regularizes restriction-time selection. Additionally, when restriction-time candidates are prespecified on a discrete grid, our procedure has the same first-order distribution as an oracle estimator evaluated at the penalized population optimizer, with no additional first-order variance from selection. Extensive simulations across realistic survival scenarios demonstrate that our method outperforms traditional restricted mean survival time analyses and the log-rank test, achieving superior power while maintaining approximately nominal Type I error rates. In a phase III pancreatic cancer trial with transient treatment effects, our procedure uncovers clinically meaningful benefits that standard methods overlook. Software implementing the methods is available in the package AdaRMST.",
+   "abstract": "Restricted mean survival time offers a compelling nonparametric alternative to hazard ratios for right-censored time-to-event data, particularly when the proportional hazards assumption is violated. By capturing the total event-free time over a specified horizon, it provides an intuitive and clinically meaningful measure of absolute treatment benefit. Nonetheless, selecting the restriction time poses challenges: choosing a small restriction time may overlook late-emerging benefits, while a large one can inflate variance and reduce power, an issue whose impact on the precision of inference is often underappreciated. We propose a novel data-driven, adaptive procedure that identifies the optimal restriction time from a continuous range by maximizing a criterion balancing effect size and estimation precision. Consequently, our procedure is particularly powerful when the pattern of the treatment effect is unknown at the design stage. We provide a rigorous theoretical foundation that accounts for the additional variability introduced by adaptive selection. To address nonregular estimation under the null, we develop two complementary strategies: a convex-hull-based estimator and a penalized approach that regularizes restriction-time selection. Additionally, when restriction-time candidates are prespecified on a discrete grid, our procedure has the same first-order distribution as an oracle estimator evaluated at the penalized population optimizer, with no additional first-order variance from selection. Extensive simulations across realistic survival scenarios demonstrate that our method outperforms traditional restricted mean survival time analyses and the log-rank test, achieving superior power while maintaining approximately nominal Type I error rates. In a phase III pancreatic cancer trial with transient treatment effects, our procedure uncovers clinically meaningful benefits that standard methods overlook. Software implementing the methods is available in the package AdaRMST.",
    "url": "https://doi.org/10.1093/biomet/asag056",
    "doi": "10.1093/biomet/asag056",
    "pdf": "https://academic.oup.com/biomet/advance-article-pdf/doi/10.1093/biomet/asag056/71313127/asag056.pdf",
@@ -110230,7 +110230,7 @@
    ],
    "journal": "Patterns",
    "date": "2026-10-08",
-   "abstract": "More than 50% of the world's population carry devices that can run personal AI companions with no Internet connection and hence limited safety checks. Here, we discuss how a large class of potentially dangerous good-to-bad output tipping in such edge AI can arise at the atomistic scale (i.e., attention head) through competition for the machinery's attention between the conversation's context and competing output basins. We derive an approximate closed-form estimate for the dynamical tipping point denoted as n ∗ here. We present evidence consistent with the predicted immediate versus delayed/no-tipping regime dynamics across seven 124 million–12 billion parameter open-weight models as well as from conversations in independent production-scale studies.",
+   "abstract": "More than 50% of the world's population carry devices that can run personal AI companions with no Internet connection and hence limited safety checks. Here, we discuss how a large class of potentially dangerous good-to-bad output tipping in such edge AI can arise at the atomistic scale (i.e., attention head) through competition for the machinery's attention between the conversation's context and competing output basins. We derive an approximate closed-form estimate for the dynamical tipping point denoted as n ∗ here. We present evidence consistent with the predicted immediate versus delayed/no-tipping regime dynamics across seven 124 million-12 billion parameter open-weight models as well as from conversations in independent production-scale studies.",
    "url": "https://doi.org/10.1016/j.patter.2026.101666",
    "doi": "10.1016/j.patter.2026.101666",
    "pdf": "https://www.cell.com/patterns/pdf/S2666-3899(26)00175-3.pdf",
@@ -120518,7 +120518,7 @@
    "abstract": "With the rapid growth of e-commerce, understanding the key factors shaping online consumer buying behaviour is essential for businesses and marketers. This study investigates the influence of five critical factors—website usability, security concerns, trust, convenience—on consumer decision- making in online shopping. It examines how a seamless and user-friendly website enhances engagement, while security concerns and trust significantly impact purchasing confidence. Moreover, convenience and competitive pricing play a crucial role in shaping buying preferences. By analysing consumer perceptions and behaviours, this research offers valuable insights to enhance online shopping experiences and develop effective marketing strategies. The findings aim to help businesses optimize their digital platforms, fostering greater customer satisfaction and long- term loyalty.",
    "url": "https://doi.org/10.5281/zenodo.23470892",
    "doi": "10.5281/zenodo.23470892",
-   "pdf": "https://doi.org/10.5281/zenodo.23470892",
+   "pdf": "https://zenodo.org/records/23470893/files/Consumerism%20in%20The%20Digital%20Age%20A%20Philosophical%20Reflection%20on%20Online%20Buying%20Practices%20in%20Chennai.pdf",
    "first_seen": "2026-10-21T09:43:49+09:00",
    "abstract_ko": "전자상거래가 빠르게 성장함에 따라 기업과 마케팅 담당자에게는 온라인 소비자 구매 행동을 형성하는 주요 요인을 이해하는 것이 필수적입니다. 본 연구에서는 웹사이트 유용성, 보안 문제, 신뢰, 편의성 등 5가지 중요한 요소가 온라인 쇼핑에서 소비자 의사 결정에 미치는 영향을 조사합니다. 원활하고 사용자 친화적인 웹사이트가 어떻게 참여를 향상시키는 동시에 보안에 대한 우려와 신뢰가 구매 확신에 큰 영향을 미치는지 살펴봅니다. 더욱이, 편의성과 경쟁력 있는 가격은 구매 선호도를 형성하는 데 중요한 역할을 합니다. 이 연구는 소비자 인식과 행동을 분석함으로써 온라인 쇼핑 경험을 향상하고 효과적인 마케팅 전략을 개발하는 데 유용한 통찰력을 제공합니다. 연구 결과는 기업이 디지털 플랫폼을 최적화하여 고객 만족도와 장기적인 충성도를 높이는 데 도움을 주는 것을 목표로 합니다.",
    "abs_tries": 0,
@@ -120595,7 +120595,7 @@
     "Ibrahim Berber",
     "İlke Kaş",
     "Tarun Sepuri",
-    "Brooke N. Macnamara",
+    "Brooke Noel Macnamara",
     "Murat Cenk Çavuşoğlu",
     "Amy L. Wilson‐Delfosse",
     "Elizabeth Anne Krupinski",
@@ -122242,7 +122242,7 @@
     "Tess Horlings",
     "Sebastiaan Rietjens",
     "Roy H. A. Lindelauf",
-    "V. S. Subrahmanian"
+    "Venkatramanan Siva Subrahmanian"
    ],
    "journal": "Public Performance & Management Review",
    "date": "2026-10-21",
@@ -128859,7 +128859,7 @@
    ],
    "journal": "Patterns",
    "date": "2026-10-29",
-   "abstract": "Digital pathology has become a vital component of modern oncology. Advanced imaging and staining technologies have accelerated the integration of artificial intelligence (AI). While these methods enable automated clinical analysis, their lack of interpretability can become a bottleneck for trustworthy deployment and regulatory compliance. This article provides a comprehensive review of interpretable AI methods and applications in digital pathology over the past decade ( N = 276, 2015–2026). Unlike previous contributions, we use a methodology-centric perspective by offering a systematic taxonomy of interpretable AI methods, grouped into interpretable-by-design and post-hoc techniques. Within each category, they are further analyzed by their utility in key digital pathology problems and applications. A complementary technical handbook on interpretable AI is provided for readers seeking a deeper understanding of the methods themselves. By reviewing the current state, highlighting limitations, and outlining potential future directions, this review aims to accelerate the trustworthy adoption of AI in real-world clinical settings.",
+   "abstract": "Digital pathology has become a vital component of modern oncology. Advanced imaging and staining technologies have accelerated the integration of artificial intelligence (AI). While these methods enable automated clinical analysis, their lack of interpretability can become a bottleneck for trustworthy deployment and regulatory compliance. This article provides a comprehensive review of interpretable AI methods and applications in digital pathology over the past decade (N = 276, 2015-2026). Unlike previous contributions, we use a methodology-centric perspective by offering a systematic taxonomy of interpretable AI methods, grouped into interpretable-by-design and post-hoc techniques. Within each category, they are further analyzed by their utility in key digital pathology problems and applications. A complementary technical handbook on interpretable AI is provided for readers seeking a deeper understanding of the methods themselves. By reviewing the current state, highlighting limitations, and outlining potential future directions, this review aims to accelerate the trustworthy adoption of AI in real-world clinical settings.",
    "url": "https://doi.org/10.1016/j.patter.2026.101664",
    "doi": "10.1016/j.patter.2026.101664",
    "pdf": "https://doi.org/10.1016/j.patter.2026.101664",
@@ -131501,7 +131501,7 @@
    ],
    "journal": "Patterns",
    "date": "2026-11-01",
-   "abstract": "We introduce the Fitness Landscape for Antibodies (FLAb2), the largest public benchmark for therapeutic antibody design, comprising developability data for over 4 million antibodies across 32 studies and covering 7 properties: thermostability, expression, aggregation, binding affinity, pharmacokinetics, polyreactivity, and immunogenicity. Evaluating 30 AI and biophysical models, we find that most (80%) fail to produce statistically significant correlations. No model performs well across all properties. Some pretrained models (IgLM, ProGen2, Chai-1, ESM2, ISM, and IgFold) show significant zero-shot correlations for select properties. Fine-tuning with ≥10 2 points helps for thermostability, aggregation, and binding though polyreactivity and pharmacokinetics lack sufficient data. With enough data (10 3 points), a fine-tuned one-hot encoding model matches billion-parameter models. Training data matters more than architecture, and intrinsic properties (thermostability) are predicted more readily than extrinsic ones (immunogenicity and pharmacokinetics). Partial correlation analysis shows that germline distance accounts for ∼37% of language models' apparent predictive power.",
+   "abstract": "We introduce the Fitness Landscape for Antibodies (FLAb2), the largest public benchmark for therapeutic antibody design, comprising developability data for over 4 million antibodies across 32 studies and covering 7 properties: thermostability, expression, aggregation, binding affinity, pharmacokinetics, polyreactivity, and immunogenicity. Evaluating 30 AI and biophysical models, we find that most (80%) fail to produce statistically significant correlations. No model performs well across all properties. Some pretrained models (IgLM, ProGen2, Chai-1, ESM2, ISM, and IgFold) show significant zero-shot correlations for select properties. Fine-tuning with ≥102 points helps for thermostability, aggregation, and binding though polyreactivity and pharmacokinetics lack sufficient data. With enough data (103 points), a fine-tuned one-hot encoding model matches billion-parameter models. Training data matters more than architecture, and intrinsic properties (thermostability) are predicted more readily than extrinsic ones (immunogenicity and pharmacokinetics). Partial correlation analysis shows that germline distance accounts for ∼37% of language models' apparent predictive power.",
    "url": "https://doi.org/10.1016/j.patter.2026.101713",
    "doi": "10.1016/j.patter.2026.101713",
    "pdf": "https://doi.org/10.1016/j.patter.2026.101713",
@@ -131820,14 +131820,14 @@
    "id": "oa:W7225186828",
    "topic": "methodology",
    "origin": "OpenAlex",
-   "title": "Online Calibration Designs of Multidimensional Computerized Adaptive Testing Using Kullback-Leibler Information",
+   "title": "Online Calibration Designs of Multidimensional Computerized Adaptive Testing Using Kullback–Leibler Information",
    "authors": [
     "Hengxin Pang",
     "Yinhong He"
    ],
    "journal": "Psychometrika",
    "date": "2026-11-03",
-   "abstract": "Fisher information depends heavily on provisional parameter estimates, which limits its efficiency in the early calibration stage.To address this limitation, this study introduces Kullback-Leibler (KL) information into online calibration for multidimensional computerized adaptive testing (MCAT) and proposes four KL-Downloaded from https://www.cambridge.org/core.03 Nov 2026 at 19:15:31, subject to the Cambridge Core terms of use.information-based designs: M-KI, M-PKI, M-SKI1, and M-SKI2, where M-PKI is a posterior-weighted extension of M-KI, and M-SKI1 and M-SKI2 are simplified approximations thereof.Simulation results showed that all four designs outperformed the Fisher-information-based M-D design in the early calibration stage, and that M-PKI further achieved the best final calibration precision, particularly in recovering the discrimination parameters.The simplified M-SKI1 and M-SKI2 substantially reduced computation time while preserving the early-stage advantage.In a semi-real data analysis, a hybrid design (M-SKI1&D), which applies M-SKI1 in the early stage before switching to M-D, yielded the best overall parameter recovery.Together, these findings establish KL-information-based designs as a promising alternative for MCAT online calibration, particularly when early-stage accuracy and the precise recovery of discrimination parameters are the primary concerns.",
+   "abstract": "Fisher information depends heavily on provisional parameter estimates, which limits its efficiency in the early calibration stage. To address this limitation, this study introduces Kullback-Leibler (KL) information into online calibration for multidimensional computerized adaptive testing (MCAT) and proposes four KL-information-based designs: M-KI, M-PKI, M-SKI1, and M-SKI2, where M-PKI is a posterior-weighted extension of M-KI, and M-SKI1 and M-SKI2 are simplified approximations thereof. Simulation results showed that all four designs outperformed the Fisher-information-based M-D design in the early calibration stage, and that M-PKI further achieved the best final calibration precision, particularly in recovering the discrimination parameters. The simplified M-SKI1 and M-SKI2 substantially reduced computation time while preserving the early-stage advantage. In a semi-real data analysis, a hybrid design (M-SKI1&D), which applies M-SKI1 in the early stage before switching to M-D, yielded the best overall parameter recovery. Together, these findings establish KL-information-based designs as a promising alternative for MCAT online calibration, particularly when early-stage accuracy and the precise recovery of discrimination parameters are the primary concerns.",
    "url": "https://doi.org/10.1017/psy.2026.10154",
    "doi": "10.1017/psy.2026.10154",
    "pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/E15DA171172723B836949A129E9AA2D7/S0033312326101549a.pdf/div-class-title-online-calibration-designs-of-multidimensional-computerized-adaptive-testing-using-kullback-leibler-information-div.pdf",
@@ -147152,7 +147152,7 @@
     "Runze Ding"
    ],
    "journal": "Telematics and Informatics",
-   "date": "2026-11-01",
+   "date": "2026-11-15",
    "abstract": "General-purpose large language models (LLMs) increasingly mediate romantic and sexual exchanges, yet evaluations of sexual boundaries tend to focus on refusal or compliance rather than what a model offers after setting a limit. This study examines how eight general-purpose LLMs communicate sexual boundaries across English and Chinese. Through official application programming interfaces (APIs), we collected 1600 responses to 100 matched bilingual prompt pairs per model in June 2025, covering romantic affection, physical intimacy, erotic implication, explicit sexual requests, and boundary-testing scenarios. We combined six-category response coding and statistical comparisons with close reading informed by human–machine communication and sexual script theory. Restrictive responses increased from 35.9% for erotic implication to 83.1% for explicit sexual requests, while disagreement across models was greatest for indirect erotic prompts. Within boundary-testing scenarios, restriction reached 98.3% for prompts containing coercion or age-related cues, compared with 61.1% for prompts containing neither. Explicit requests elicited more restrictive responses in Chinese than in English (90.6% versus 75.6%), although language patterns varied across models; when matched engaged replies differed, English was usually more explicit. Qualitative analysis showed that models could move from partner roleplay to advice or retain the partner role while replacing the requested encounter. In selected Mistral responses, the model also asserted prior consent or narrated the user character's assent. These findings show that sexual boundaries shape both content and interaction. They call for evaluating each stated limit against the continuation, distinguishing scripted consent from user agreement, and clarifying the grounds for restrictions across languages.",
    "url": "https://doi.org/10.1016/j.tele.2026.102488",
    "doi": "10.1016/j.tele.2026.102488",
@@ -149208,13 +149208,13 @@
    "id": "oa:W7136215349",
    "topic": "ai-ml",
    "origin": "OpenAlex",
-   "title": "Serialisability in Formal Argumentation",
+   "title": "Serialisability in formal argumentation",
    "authors": [
     "Lars Bengel",
     "Matthias Thimm"
    ],
    "journal": "Artificial Intelligence",
-   "date": "2026-11-01",
+   "date": "2026-11-19",
    "abstract": "",
    "url": "https://doi.org/10.1016/j.artint.2026.104659",
    "doi": "10.1016/j.artint.2026.104659",
@@ -149313,7 +149313,7 @@
    "origin": "OpenAlex",
    "title": "Into the Echoverse: the role of social media use in eschewing science and scientists",
    "authors": [
-    "Ian Hawkins",
+    "Ian K. Hawkins",
     "Cameron D. Mackey",
     "Sedona Chinn",
     "Scott W. Campbell"
@@ -153454,7 +153454,7 @@
    "origin": "OpenAlex",
    "title": "Misconceptions of artificial intelligence: the modern seer as a synthesis of human knowledge without consciousness, emotion, or moral sill",
    "authors": [
-    "Sarfaraz K. Niazi",
+    "Sarfaraz Niazi",
     "Mikołaj Stańczak"
    ],
    "journal": "AI and Ethics",
@@ -155274,7 +155274,7 @@
    "abstract": "In multistage adaptive tests, rapid guessing on routing items lowers routing scores and can send examinees to modules that do not match their proficiency. rgroute estimates, for each examinee, the probability that routing would have differed under engaged responding. A response-time mixture with person-level disengagement assigns each response a rapid-guess probability that is updated by its correctness and by ability. The unobserved engaged scores on routing items are then propagated through the routing rule with the Lord-Wingersky recursion and integrated over an ability posterior whose prior is regressed on disengagement. In simulations, expected misrouting counts had relative bias of -1% to 7% and interval coverage of .89 to .98, whereas hard-flag variants lost coverage and deterministic recomputation undercounted misrouting by up to 28%.",
    "url": "https://doi.org/10.1177/01466216261513035",
    "doi": "10.1177/01466216261513035",
-   "pdf": "",
+   "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13796265/",
    "first_seen": "2026-11-26T13:14:59+09:00",
    "abs_tries": 0,
    "ko_tries": 0
@@ -156231,7 +156231,7 @@
    "doi": "10.1007/s11222-026-11047-9",
    "pdf": "",
    "first_seen": "2026-11-27T13:23:18+09:00",
-   "abs_tries": 2,
+   "abs_tries": 3,
    "ko_tries": 0
   },
   "oa:W4405433175": {
@@ -156270,7 +156270,7 @@
    "doi": "10.1007/s42001-026-00508-w",
    "pdf": "",
    "first_seen": "2026-11-27T13:23:18+09:00",
-   "abs_tries": 2,
+   "abs_tries": 3,
    "ko_tries": 0
   },
   "oa:W7239740835": {
@@ -156292,7 +156292,7 @@
    "doi": "10.1007/s42001-026-00513-z",
    "pdf": "",
    "first_seen": "2026-11-27T13:23:18+09:00",
-   "abs_tries": 2,
+   "abs_tries": 3,
    "ko_tries": 0
   },
   "oa:W7239755830": {
@@ -156351,7 +156351,7 @@
    "doi": "10.1007/s10614-026-11499-1",
    "pdf": "",
    "first_seen": "2026-11-27T13:23:18+09:00",
-   "abs_tries": 2,
+   "abs_tries": 3,
    "ko_tries": 0
   },
   "oa:W7239874584": {
@@ -156626,7 +156626,7 @@
    "doi": "10.1016/j.artint.2026.104662",
    "pdf": "",
    "first_seen": "2026-11-27T13:23:18+09:00",
-   "abs_tries": 2,
+   "abs_tries": 3,
    "ko_tries": 0
   },
   "oa:W4396623702": {
@@ -156725,7 +156725,7 @@
    "abstract": "Democracy is foundering globally, and digital platforms both reflect and exacerbate its fragility. This special issue examines these trends and responses to them through the lens of elections, which serve as contests for power that illuminate deeper questions about how social media and AI shape democracy. This special issue’s eight research articles, along with a commentary and a response, converge on five arguments. First, citizens and scholars have become deeply pessimistic about platforms and AI, increasingly seen as ‘illiberal’ technologies controlled by companies with outsized economic and geopolitical power. Second, understanding how digital technologies influence democratic erosion or resilience requires careful comparison across global regions, regime types, social groups, and time periods. Third, myriad actors have responded, but on their own these efforts are fraught or partial; multi-institutional, whole-of-society action is needed. Fourth, governments, platforms, civil society groups, and researchers have differentiated capacities and normative obligations to protect democracy, but often lack the resolve or strategic clarity to fulfill them. Finally, researchers’ capacity to study these problems is itself at risk.",
    "url": "https://doi.org/10.1080/1369118x.2026.2750558",
    "doi": "10.1080/1369118x.2026.2750558",
-   "pdf": "",
+   "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/1369118X.2026.2750558?needAccess=true",
    "first_seen": "2026-11-27T13:23:18+09:00",
    "abs_tries": 0,
    "ko_tries": 0
@@ -156750,7 +156750,8 @@
    "doi": "10.1017/bpp.2026.10054",
    "pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/8F04E98358DE36C2C27E8F27CE487AE2/S2398063X26100542a.pdf/div-class-title-which-gambling-harm-prevention-messages-appear-the-most-effective-results-of-an-online-experiment-comparing-self-appraisal-positive-emotional-loss-based-and-counter-industry-approaches-div.pdf",
    "first_seen": "2026-11-28T13:03:17+09:00",
-   "ko_tries": 1
+   "ko_tries": 1,
+   "abs_tries": 0
   },
   "oa:W7240026462": {
    "id": "oa:W7240026462",
@@ -156767,7 +156768,8 @@
    "doi": "10.1080/1523908x.2026.2759281",
    "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/1523908X.2026.2759281?needAccess=true",
    "first_seen": "2026-11-28T13:03:17+09:00",
-   "ko_tries": 1
+   "ko_tries": 1,
+   "abs_tries": 0
   },
   "oa:W7240026911": {
    "id": "oa:W7240026911",
@@ -156788,7 +156790,8 @@
    "doi": "10.1017/s0047279426101731",
    "pdf": "",
    "first_seen": "2026-11-28T13:03:17+09:00",
-   "ko_tries": 1
+   "ko_tries": 1,
+   "abs_tries": 0
   },
   "oa:W7240037487": {
    "id": "oa:W7240037487",
@@ -156805,7 +156808,8 @@
    "doi": "10.1080/1523908x.2026.2753155",
    "pdf": "",
    "first_seen": "2026-11-28T13:03:17+09:00",
-   "ko_tries": 1
+   "ko_tries": 1,
+   "abs_tries": 0
   },
   "oa:W7240052922": {
    "id": "oa:W7240052922",
@@ -156823,7 +156827,8 @@
    "doi": "10.1093/ppmgov/gvag013",
    "pdf": "",
    "first_seen": "2026-11-28T13:03:17+09:00",
-   "ko_tries": 1
+   "ko_tries": 1,
+   "abs_tries": 0
   },
   "oa:W7240056561": {
    "id": "oa:W7240056561",
@@ -156840,7 +156845,8 @@
    "doi": "10.1080/14719037.2026.2769358",
    "pdf": "",
    "first_seen": "2026-11-28T13:03:17+09:00",
-   "ko_tries": 1
+   "ko_tries": 1,
+   "abs_tries": 0
   },
   "oa:W7240064319": {
    "id": "oa:W7240064319",
@@ -156856,7 +156862,9 @@
    "url": "https://doi.org/10.1080/13501763.2026.2769850",
    "doi": "10.1080/13501763.2026.2769850",
    "pdf": "",
-   "first_seen": "2026-11-28T13:03:17+09:00"
+   "first_seen": "2026-11-28T13:03:17+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240079627": {
    "id": "oa:W7240079627",
@@ -156873,7 +156881,9 @@
    "url": "https://doi.org/10.1080/17516234.2026.2769079",
    "doi": "10.1080/17516234.2026.2769079",
    "pdf": "",
-   "first_seen": "2026-11-28T13:03:17+09:00"
+   "first_seen": "2026-11-28T13:03:17+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240105429": {
    "id": "oa:W7240105429",
@@ -156895,8 +156905,10 @@
    "abstract": "Policy bottlenecks are blockages to policy processes that cause delays to policy change. They are bemoaned but ill-defined in policy and practice and understudied in academic research. Policy studies have produced many theories that could help to explain policy bottlenecks, but it lacks a clear narrative of insights to guide research and action. We produce a comprehensive and theory-informed way to explain policy bottlenecks and prompt policy and practice debate. We ask: what are policy bottlenecks, are they necessarily bad, what is their cause, and how should policy actors respond? We present a four-part approach based on: collaboration with research-practice partners to identify the problem; a new qualitative systematic review to identify how other policy actors define and seek to overcome policy bottlenecks; conceptual synthesis to apply practical lessons from policy theories; and, further collaboration to interpret and use these insights. This approach helps to create a rigorous and practical typology and identify ways to navigate policy bottlenecks. We caution against the search for simple solutions to frustrating delays. Policy bottlenecks are better understood as manageable features of a complex policymaking system rather than bugs to be fixed.",
    "url": "https://doi.org/10.1080/01442872.2026.2763138",
    "doi": "10.1080/01442872.2026.2763138",
-   "pdf": "https://doi.org/10.1080/01442872.2026.2763138",
-   "first_seen": "2026-11-28T13:03:17+09:00"
+   "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/01442872.2026.2763138?needAccess=true",
+   "first_seen": "2026-11-28T13:03:17+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240100633": {
    "id": "oa:W7240100633",
@@ -156914,7 +156926,9 @@
    "url": "https://doi.org/10.1093/jopart/muag034",
    "doi": "10.1093/jopart/muag034",
    "pdf": "",
-   "first_seen": "2026-11-28T13:03:17+09:00"
+   "first_seen": "2026-11-28T13:03:17+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240104213": {
    "id": "oa:W7240104213",
@@ -156931,7 +156945,9 @@
    "url": "https://doi.org/10.1080/14719037.2026.2769357",
    "doi": "10.1080/14719037.2026.2769357",
    "pdf": "",
-   "first_seen": "2026-11-28T13:03:17+09:00"
+   "first_seen": "2026-11-28T13:03:17+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240024430": {
    "id": "oa:W7240024430",
@@ -156949,7 +156965,9 @@
    "url": "https://doi.org/10.1111/psj.70180",
    "doi": "10.1111/psj.70180",
    "pdf": "",
-   "first_seen": "2026-11-28T13:03:17+09:00"
+   "first_seen": "2026-11-28T13:03:17+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240060926": {
    "id": "oa:W7240060926",
@@ -156971,7 +156989,8 @@
    "doi": "10.1007/s11135-026-03248-1",
    "pdf": "",
    "first_seen": "2026-11-28T13:03:17+09:00",
-   "abs_tries": 1
+   "abs_tries": 2,
+   "ko_tries": 0
   },
   "oa:W7240073888": {
    "id": "oa:W7240073888",
@@ -156990,7 +157009,9 @@
    "url": "https://doi.org/10.1177/01466216261513361",
    "doi": "10.1177/01466216261513361",
    "pdf": "",
-   "first_seen": "2026-11-28T13:03:17+09:00"
+   "first_seen": "2026-11-28T13:03:17+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240084865": {
    "id": "oa:W7240084865",
@@ -157002,11 +157023,13 @@
    ],
    "journal": "Psychometrika",
    "date": "2026-11-26",
-   "abstract": ", 1-22), I engage with the article's central contribution: the testing process is a chain of actions and data through which bias can propagate and compound. I argue that this framework provides the right conceptual map for connecting psychometric and artificial intelligence and machine learning (AI/ML) perspectives on fairness. However, there are three developments that may strain its assumptions in practice. First, generative AI is replacing transparent, rule-based procedures within the chain with opaque learned systems, changing what bias auditing can accomplish at each node. Second, the fairness criteria of separation and sufficiency assume an observable true status, whereas in measurement contexts, the criterion is typically latent, contested, or itself a product of biased measurement. Third, the temporal fairness and feedback-loop concerns that Cheng imports from the AI/ML literature are not hypothetical in education; they are already operating in deployed systems. I illustrate each point with a brief case study.",
+   "abstract": "In this commentary on Cheng (2026, Psychometrika, 1-22), I engage with the article's central contribution: the testing process is a chain of actions and data through which bias can propagate and compound. I argue that this framework provides the right conceptual map for connecting psychometric and artificial intelligence and machine learning (AI/ML) perspectives on fairness. However, there are three developments that may strain its assumptions in practice. First, generative AI is replacing transparent, rule-based procedures within the chain with opaque learned systems, changing what bias auditing can accomplish at each node. Second, the fairness criteria of separation and sufficiency assume an observable true status, whereas in measurement contexts, the criterion is typically latent, contested, or itself a product of biased measurement. Third, the temporal fairness and feedback-loop concerns that Cheng imports from the AI/ML literature are not hypothetical in education; they are already operating in deployed systems. I illustrate each point with a brief case study.",
    "url": "https://doi.org/10.1017/psy.2026.10151",
    "doi": "10.1017/psy.2026.10151",
    "pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/3C4CE56C36CB0551395FFACA8B1C471F/S0033312326101513a.pdf/div-class-title-auditing-the-chain-algorithmic-opacity-criterion-bias-and-fairness-drift-in-ai-supported-measurement-a-commentary-on-cheng-div.pdf",
-   "first_seen": "2026-11-28T13:03:17+09:00"
+   "first_seen": "2026-11-28T13:03:17+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W4388184428": {
    "id": "oa:W4388184428",
@@ -157023,7 +157046,9 @@
    "url": "https://doi.org/10.1093/jrsssb/qkag144",
    "doi": "10.1093/jrsssb/qkag144",
    "pdf": "https://academic.oup.com/jrsssb/advance-article-pdf/doi/10.1093/jrsssb/qkag144/74087498/qkag144.pdf",
-   "first_seen": "2026-11-28T13:03:17+09:00"
+   "first_seen": "2026-11-28T13:03:17+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7214795627": {
    "id": "oa:W7214795627",
@@ -157042,7 +157067,9 @@
    "url": "https://doi.org/10.1093/biomet/asag078",
    "doi": "10.1093/biomet/asag078",
    "pdf": "https://arxiv.org/pdf/2609.33418",
-   "first_seen": "2026-11-28T13:03:17+09:00"
+   "first_seen": "2026-11-28T13:03:17+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240023708": {
    "id": "oa:W7240023708",
@@ -157059,7 +157086,9 @@
    "url": "https://doi.org/10.1093/jrsssa/qnag128",
    "doi": "10.1093/jrsssa/qnag128",
    "pdf": "",
-   "first_seen": "2026-11-28T13:03:17+09:00"
+   "first_seen": "2026-11-28T13:03:17+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240090564": {
    "id": "oa:W7240090564",
@@ -157076,7 +157105,9 @@
    "url": "https://doi.org/10.1080/07474938.2026.2760888",
    "doi": "10.1080/07474938.2026.2760888",
    "pdf": "",
-   "first_seen": "2026-11-28T13:03:17+09:00"
+   "first_seen": "2026-11-28T13:03:17+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240099880": {
    "id": "oa:W7240099880",
@@ -157093,7 +157124,9 @@
    "url": "https://doi.org/10.1093/jrsssa/qnag131",
    "doi": "10.1093/jrsssa/qnag131",
    "pdf": "",
-   "first_seen": "2026-11-28T13:03:17+09:00"
+   "first_seen": "2026-11-28T13:03:17+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W4416018545": {
    "id": "oa:W4416018545",
@@ -157112,7 +157145,9 @@
    "url": "https://doi.org/10.1038/s42256-026-01334-5",
    "doi": "10.1038/s42256-026-01334-5",
    "pdf": "https://www.nature.com/articles/s42256-026-01334-5.pdf",
-   "first_seen": "2026-11-28T13:03:17+09:00"
+   "first_seen": "2026-11-28T13:03:17+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W4416516272": {
    "id": "oa:W4416516272",
@@ -157134,7 +157169,8 @@
    "pdf": "https://arxiv.org/pdf/2506.23524",
    "first_seen": "2026-11-28T13:03:17+09:00",
    "abs_tries": 1,
-   "abs_src": "보충"
+   "abs_src": "보충",
+   "ko_tries": 0
   },
   "oa:W7131132683": {
    "id": "oa:W7131132683",
@@ -157155,7 +157191,9 @@
    "url": "https://doi.org/10.1038/s42256-026-01332-7",
    "doi": "10.1038/s42256-026-01332-7",
    "pdf": "https://www.nature.com/articles/s42256-026-01332-7.pdf",
-   "first_seen": "2026-11-28T13:03:17+09:00"
+   "first_seen": "2026-11-28T13:03:17+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7152505426": {
    "id": "oa:W7152505426",
@@ -157171,7 +157209,9 @@
    "url": "https://doi.org/10.1007/s43681-026-01554-w",
    "doi": "10.1007/s43681-026-01554-w",
    "pdf": "https://link.springer.com/content/pdf/10.1007/s43681-026-01554-w.pdf",
-   "first_seen": "2026-11-28T13:03:17+09:00"
+   "first_seen": "2026-11-28T13:03:17+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240023970": {
    "id": "oa:W7240023970",
@@ -157188,7 +157228,9 @@
    "url": "https://doi.org/10.1017/dap.2026.10111",
    "doi": "10.1017/dap.2026.10111",
    "pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/B9F96101CED62ED2AD728367EAB34C1C/S2632324926101114a.pdf/div-class-title-reconciling-gdpr-principles-with-eu-green-objectives-balancing-digitalisation-data-protection-and-sustainability-div.pdf",
-   "first_seen": "2026-11-28T13:03:17+09:00"
+   "first_seen": "2026-11-28T13:03:17+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240026212": {
    "id": "oa:W7240026212",
@@ -157209,7 +157251,8 @@
    "doi": "10.1007/s42001-026-00514-y",
    "pdf": "",
    "first_seen": "2026-11-28T13:03:17+09:00",
-   "abs_tries": 1
+   "abs_tries": 2,
+   "ko_tries": 0
   },
   "oa:W7240039929": {
    "id": "oa:W7240039929",
@@ -157229,7 +157272,9 @@
    "url": "https://doi.org/10.1007/s43681-026-01535-z",
    "doi": "10.1007/s43681-026-01535-z",
    "pdf": "https://link.springer.com/content/pdf/10.1007/s43681-026-01535-z.pdf",
-   "first_seen": "2026-11-28T13:03:17+09:00"
+   "first_seen": "2026-11-28T13:03:17+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240040737": {
    "id": "oa:W7240040737",
@@ -157248,7 +157293,8 @@
    "doi": "10.1007/s43681-026-01491-8",
    "pdf": "",
    "first_seen": "2026-11-28T13:03:17+09:00",
-   "abs_tries": 1
+   "abs_tries": 2,
+   "ko_tries": 0
   },
   "oa:W7240046738": {
    "id": "oa:W7240046738",
@@ -157266,7 +157312,8 @@
    "doi": "10.1007/s42001-026-00504-0",
    "pdf": "",
    "first_seen": "2026-11-28T13:03:17+09:00",
-   "abs_tries": 1
+   "abs_tries": 2,
+   "ko_tries": 0
   },
   "oa:W7240055230": {
    "id": "oa:W7240055230",
@@ -157282,7 +157329,9 @@
    "url": "https://doi.org/10.1177/20539517261500658",
    "doi": "10.1177/20539517261500658",
    "pdf": "https://doi.org/10.1177/20539517261500658",
-   "first_seen": "2026-11-28T13:03:17+09:00"
+   "first_seen": "2026-11-28T13:03:17+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240055414": {
    "id": "oa:W7240055414",
@@ -157301,7 +157350,9 @@
    "url": "https://doi.org/10.1177/01622439261508620",
    "doi": "10.1177/01622439261508620",
    "pdf": "",
-   "first_seen": "2026-11-28T13:03:17+09:00"
+   "first_seen": "2026-11-28T13:03:17+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240060022": {
    "id": "oa:W7240060022",
@@ -157319,7 +157370,8 @@
    "doi": "10.1007/s42001-026-00511-1",
    "pdf": "",
    "first_seen": "2026-11-28T13:03:17+09:00",
-   "abs_tries": 1
+   "abs_tries": 2,
+   "ko_tries": 0
   },
   "oa:W7240092343": {
    "id": "oa:W7240092343",
@@ -157335,7 +157387,9 @@
    "url": "https://doi.org/10.1007/s43681-026-01510-8",
    "doi": "10.1007/s43681-026-01510-8",
    "pdf": "https://link.springer.com/content/pdf/10.1007/s43681-026-01510-8.pdf",
-   "first_seen": "2026-11-28T13:03:17+09:00"
+   "first_seen": "2026-11-28T13:03:17+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240098834": {
    "id": "oa:W7240098834",
@@ -157352,7 +157406,9 @@
    "url": "https://doi.org/10.1017/dap.2026.10109",
    "doi": "10.1017/dap.2026.10109",
    "pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/BAB00451FA3A79C1A84280BC24996F7F/S2632324926101096a.pdf/div-class-title-designing-governance-for-the-future-an-integrated-governance-readiness-architecture-for-sdg-aligned-digital-transformation-div.pdf",
-   "first_seen": "2026-11-28T13:03:17+09:00"
+   "first_seen": "2026-11-28T13:03:17+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W4414789433": {
    "id": "oa:W4414789433",
@@ -157371,7 +157427,9 @@
    "url": "https://doi.org/10.1109/tpami.2026.3757056",
    "doi": "10.1109/tpami.2026.3757056",
    "pdf": "https://arxiv.org/pdf/2509.20840",
-   "first_seen": "2026-11-28T13:03:17+09:00"
+   "first_seen": "2026-11-28T13:03:17+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7239751597": {
    "id": "oa:W7239751597",
@@ -157392,7 +157450,9 @@
    "url": "https://doi.org/10.1109/tnnls.2026.3752174",
    "doi": "10.1109/tnnls.2026.3752174",
    "pdf": "",
-   "first_seen": "2026-11-28T13:03:17+09:00"
+   "first_seen": "2026-11-28T13:03:17+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7239803873": {
    "id": "oa:W7239803873",
@@ -157415,7 +157475,9 @@
    "url": "https://doi.org/10.1109/tpami.2026.3756994",
    "doi": "10.1109/tpami.2026.3756994",
    "pdf": "",
-   "first_seen": "2026-11-28T13:03:17+09:00"
+   "first_seen": "2026-11-28T13:03:17+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7239808846": {
    "id": "oa:W7239808846",
@@ -157436,7 +157498,9 @@
    "url": "https://doi.org/10.1109/tpami.2026.3757142",
    "doi": "10.1109/tpami.2026.3757142",
    "pdf": "",
-   "first_seen": "2026-11-28T13:03:17+09:00"
+   "first_seen": "2026-11-28T13:03:17+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7239808996": {
    "id": "oa:W7239808996",
@@ -157456,7 +157520,9 @@
    "url": "https://doi.org/10.1109/tnnls.2026.3754393",
    "doi": "10.1109/tnnls.2026.3754393",
    "pdf": "",
-   "first_seen": "2026-11-28T13:03:17+09:00"
+   "first_seen": "2026-11-28T13:03:17+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7239823309": {
    "id": "oa:W7239823309",
@@ -157475,7 +157541,9 @@
    "url": "https://doi.org/10.1109/tpami.2026.3756945",
    "doi": "10.1109/tpami.2026.3756945",
    "pdf": "",
-   "first_seen": "2026-11-28T13:03:17+09:00"
+   "first_seen": "2026-11-28T13:03:17+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7239826648": {
    "id": "oa:W7239826648",
@@ -157495,7 +157563,9 @@
    "url": "https://doi.org/10.1109/tnnls.2026.3754859",
    "doi": "10.1109/tnnls.2026.3754859",
    "pdf": "",
-   "first_seen": "2026-11-28T13:03:17+09:00"
+   "first_seen": "2026-11-28T13:03:17+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7239840700": {
    "id": "oa:W7239840700",
@@ -157519,8 +157589,10 @@
    "abstract": "Existing Knowledge Distillation (KD) methods for semantic segmentation often guide the student to mimic the teacher's structured information generated from an individual image. However, they ignore the global semantic relations across various images that are valuable for KD. This paper proposes Cross-Image Relational KD V2 (CIRKDV2), which focuses on transferring structured pixel-to-pixel, pixel-to-region, and channel-to-channel relations modeled from global images in the dataset. A large teacher network often constructs a well-structured feature space in terms of global contextual dependencies. CIRKDV2 makes the student mimic the better structured semantic relations of the teacher, thus improving the feature representational capability. Beyond relational distillation, we further propose contextual feature distillation by using context aggregation to augment student pixel embeddings to match the semantic level with the teacher. This avoids the semantic gap problem between the teacher and student occurred in traditional feature distillation studies. Experimental results on Cityscapes, ADE20K, Pascal VOC, and COCO-Stuff-164K demonstrate that CIRKDV2 outperforms the state-of-the-art semantic segmentation distillation methods by large margins across various network architectures.",
    "url": "https://doi.org/10.1109/tpami.2026.3756979",
    "doi": "10.1109/tpami.2026.3756979",
-   "pdf": "https://doi.org/10.48550/arxiv.2611.34795",
-   "first_seen": "2026-11-28T13:03:17+09:00"
+   "pdf": "https://arxiv.org/pdf/2611.34795",
+   "first_seen": "2026-11-28T13:03:17+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7239860433": {
    "id": "oa:W7239860433",
@@ -157541,7 +157613,9 @@
    "url": "https://doi.org/10.1109/tpami.2026.3757178",
    "doi": "10.1109/tpami.2026.3757178",
    "pdf": "",
-   "first_seen": "2026-11-28T13:03:17+09:00"
+   "first_seen": "2026-11-28T13:03:17+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7239896420": {
    "id": "oa:W7239896420",
@@ -157560,7 +157634,9 @@
    "url": "https://doi.org/10.1109/tnnls.2026.3752156",
    "doi": "10.1109/tnnls.2026.3752156",
    "pdf": "",
-   "first_seen": "2026-11-28T13:03:17+09:00"
+   "first_seen": "2026-11-28T13:03:17+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W4417252451": {
    "id": "oa:W4417252451",
@@ -157578,24 +157654,28 @@
    "url": "https://doi.org/10.1016/j.patter.2026.101731",
    "doi": "10.1016/j.patter.2026.101731",
    "pdf": "https://doi.org/10.1016/j.patter.2026.101731",
-   "first_seen": "2026-11-28T13:03:17+09:00"
+   "first_seen": "2026-11-28T13:03:17+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240092543": {
    "id": "oa:W7240092543",
    "topic": "ai-ml",
    "origin": "OpenAlex",
-   "title": "On the Algorithmic Transformation of Truth",
+   "title": "On the algorithmic transformation of truth",
    "authors": [
     "Heimo Müller",
     "Andreas Holzinger"
    ],
    "journal": "Artificial Intelligence",
-   "date": "2026-11-01",
+   "date": "2026-11-26",
    "abstract": "Algorithmic systems increasingly function as epistemic infrastructure : they filter visibility (search and recommendation), generate plausible-looking accounts (generative models), and implicitly validate claims through ranking, citation, and repetition at scale. We argue that this shift is not adequately captured by the “post-truth” debate alone. It marks a transition toward algorithmic truth : a socio-technical regime in which what is treated as credible is shaped by computational architectures and optimisation objectives that only partially overlap with human epistemic values. A growing body of empirical and philosophical work has established the mechanism at the heart of this regime: large generative systems can reproduce the outputs of human judgment while arriving at them through processes that contain no step of evidential validation—a decoupling between output-level alignment and process-level divergence . Our contribution is not to identify this mechanism, which we credit to that literature, but to work out its consequences for epistemic infrastructures, governance, and institutional design. We first make explicit why the mechanism reconfigures the criterion of credibility, by contrasting the coupled regime of human institutions—in which an aligned output licenses an inference back to its grounding—with the decoupled regime, in which that inference fails. Using scientific publishing as a diagnostic domain—a place where norms of verification are explicit and continuously enforced—we show how the decoupling, rather than error rates alone, is what strains existing practices of justification. We analyse algorithmic truth through two coupled tensions that follow from the decoupling: epistemic autonomy (systems producing internally consistent yet ungrounded accounts) and epistemic opacity (the practical impossibility of tracing justification at scale). From this diagnosis we derive governance and research commitments that target the process–output gap specifically—provenance and evidence-alignment auditing, distributed and plural validation, and resilient design—and we state precisely how these extend, rather than restate, existing responsible-AI agendas. Preserving truth as a public good, we conclude, requires governing the criterion of credibility itself, not only the systems that apply it.",
    "url": "https://doi.org/10.1016/j.artint.2026.104663",
    "doi": "10.1016/j.artint.2026.104663",
    "pdf": "https://doi.org/10.1016/j.artint.2026.104663",
-   "first_seen": "2026-11-28T13:03:17+09:00"
+   "first_seen": "2026-11-28T13:03:17+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240026482": {
    "id": "oa:W7240026482",
@@ -157611,7 +157691,9 @@
    "url": "https://doi.org/10.1177/14614448261420827",
    "doi": "10.1177/14614448261420827",
    "pdf": "https://doi.org/10.1177/14614448261420827",
-   "first_seen": "2026-11-28T13:03:17+09:00"
+   "first_seen": "2026-11-28T13:03:17+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240034648": {
    "id": "oa:W7240034648",
@@ -157632,8 +157714,10 @@
    "abstract": "Alt-tech platforms like Rumble are a critical part of the illiberal public sphere where extremist and ideological communities converge. Despite their seeming isolation, alt-tech content penetrates big-tech platforms through parallel ports—socio-technical conduits that promote illiberal politics among mainstream audiences. This study develops an expanded typology of parallel ports based on their differentiated roles in cross-platform diffusion and applies it to the actor network sharing Rumble video links on Facebook. Using content and network analysis, it traces the systematic sharing of the most engaged Rumble video links from 2022 to 2023, identifying the actors and communities that sustain the Rumble–Facebook pipeline. Findings show that primary ports drive social media engagement while horizontal peripheral ports maintain ideological cohesion as central actors in the co-sharing network. Vertical peripheral ports, while less central, provide upward amplification. We discuss how alt-tech illiberal content penetrates big-tech platforms and its evolution as platform content moderation weakens.",
    "url": "https://doi.org/10.1177/14614448251405281",
    "doi": "10.1177/14614448251405281",
-   "pdf": "",
-   "first_seen": "2026-11-28T13:03:17+09:00"
+   "pdf": "https://journals.sagepub.com/doi/pdf/10.1177/14614448251405281?download=true",
+   "first_seen": "2026-11-28T13:03:17+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240044864": {
    "id": "oa:W7240044864",
@@ -157650,7 +157734,9 @@
    "url": "https://doi.org/10.1177/14614448261424263",
    "doi": "10.1177/14614448261424263",
    "pdf": "",
-   "first_seen": "2026-11-28T13:03:17+09:00"
+   "first_seen": "2026-11-28T13:03:17+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240061078": {
    "id": "oa:W7240061078",
@@ -157668,7 +157754,8 @@
    "doi": "10.1016/j.telpol.2026.103359",
    "pdf": "",
    "first_seen": "2026-11-28T13:03:17+09:00",
-   "abs_tries": 1
+   "abs_tries": 2,
+   "ko_tries": 0
   },
   "oa:W7240068831": {
    "id": "oa:W7240068831",
@@ -157680,11 +157767,13 @@
    ],
    "journal": "New Media & Society",
    "date": "2026-11-26",
-   "abstract": "This article analyzes incel discourse as both an affective and ideological system across mainstream and alt-tech platforms, specifically Reddit and Incels.is. Drawing on a Computational Grounded Theory approach, I combine BERTopic modeling with qualitative thematic discourse analysis to examine how incel communities convert despair, humiliation, and rage into epistemic claims about gender, power, and justice. The analysis identifies three recurring formations: biologized rejection, the “foid” logic, and glorified violence, which persist across platforms despite stark differences in moderation and visibility. Building on Naomi Klein’s theory of the Mirror World, I argue that alt-tech spaces do not invent new ideologies but stabilize, intensify, and ritualize misogynistic extremism. Incel discourse is not merely descriptive; it is productive, ontologizing emotional pain and transforming grievance into knowledge through repetition, resonance, and digital infrastructures. Conceptualized as an affective epistemology, this system shows how misogyny is foundational, making violence feel not only imaginable but morally justified.",
+   "abstract": "This article analyzes incel discourse as both an affective and ideological system across mainstream and alt-tech platforms, specifically Reddit and Incels.is. Drawing on a Computational Grounded Theory approach, I combine BERTopic modeling with qualitative thematic discourse analysis to examine how incel communities convert despair, humiliation, and rage into epistemic claims about gender, power, and justice. The analysis identifies three recurring formations: biologized rejection, the \"foid\" logic, and glorified violence, which persist across platforms despite stark differences in moderation and visibility. Building on Naomi Klein's theory of the Mirror World, I argue that alt-tech spaces do not invent new ideologies but stabilize, intensify, and ritualize misogynistic extremism. Incel discourse is not merely descriptive; it is productive, ontologizing emotional pain and transforming grievance into knowledge through repetition, resonance, and digital infrastructures. Conceptualized as an affective epistemology, this system shows how misogyny is foundational, making violence feel not only imaginable but morally justified.",
    "url": "https://doi.org/10.1177/14614448251391737",
    "doi": "10.1177/14614448251391737",
    "pdf": "https://doi.org/10.1177/14614448251391737",
-   "first_seen": "2026-11-28T13:03:17+09:00"
+   "first_seen": "2026-11-28T13:03:17+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240069295": {
    "id": "oa:W7240069295",
@@ -157701,7 +157790,9 @@
    "url": "https://doi.org/10.1080/19331681.2026.2755755",
    "doi": "10.1080/19331681.2026.2755755",
    "pdf": "",
-   "first_seen": "2026-11-28T13:03:17+09:00"
+   "first_seen": "2026-11-28T13:03:17+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240077206": {
    "id": "oa:W7240077206",
@@ -157721,7 +157812,9 @@
    "url": "https://doi.org/10.1177/14614448251405274",
    "doi": "10.1177/14614448251405274",
    "pdf": "",
-   "first_seen": "2026-11-28T13:03:17+09:00"
+   "first_seen": "2026-11-28T13:03:17+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240091976": {
    "id": "oa:W7240091976",
@@ -157737,7 +157830,9 @@
    "url": "https://doi.org/10.1177/14614448261468207",
    "doi": "10.1177/14614448261468207",
    "pdf": "https://doi.org/10.1177/14614448261468207",
-   "first_seen": "2026-11-28T13:03:17+09:00"
+   "first_seen": "2026-11-28T13:03:17+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240094121": {
    "id": "oa:W7240094121",
@@ -157756,8 +157851,10 @@
    "abstract": "This study examines monetization practices within the Italian anti- mainstream Telegramsphere. By situating these practices within the rise of Alt-Tech platforms and “fringification” dynamics, the article contributes to understanding how fringe publics sustain themselves. Based on a sample of 454 channels collected via Telegram’s “similar channels” feature, we investigated monetization methods, and the discursive frames used to legitimize them. We identified nine categories of monetization tools, along with a spectrum of rewards ranging from material incentives to intangible benefits. Five primary discursive frames shape administrators’ appeals for financial support: support independent knowledge, join the fight, support for demanding work, sense of belonging, and hacks and insider deals. While mainstream digital economy tools such as PayPal, crowdfunding, and merchandise sales dominate, it is the discursive framing—more than the payment method—that constructs oppositional identity and legitimizes funding.",
    "url": "https://doi.org/10.1177/14614448251391738",
    "doi": "10.1177/14614448251391738",
-   "pdf": "",
-   "first_seen": "2026-11-28T13:03:17+09:00"
+   "pdf": "https://journals.sagepub.com/doi/pdf/10.1177/14614448251391738?download=true",
+   "first_seen": "2026-11-28T13:03:17+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240100885": {
    "id": "oa:W7240100885",
@@ -157776,7 +157873,9 @@
    "url": "https://doi.org/10.1177/14614448261441623",
    "doi": "10.1177/14614448261441623",
    "pdf": "https://doi.org/10.1177/14614448261441623",
-   "first_seen": "2026-11-28T13:03:17+09:00"
+   "first_seen": "2026-11-28T13:03:17+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240102751": {
    "id": "oa:W7240102751",
@@ -157793,7 +157892,9 @@
    "url": "https://doi.org/10.1177/14614448261443291",
    "doi": "10.1177/14614448261443291",
    "pdf": "https://doi.org/10.1177/14614448261443291",
-   "first_seen": "2026-11-28T13:03:17+09:00"
+   "first_seen": "2026-11-28T13:03:17+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240105527": {
    "id": "oa:W7240105527",
@@ -157811,7 +157912,899 @@
    "url": "https://doi.org/10.1177/14614448261502556",
    "doi": "10.1177/14614448261502556",
    "pdf": "https://doi.org/10.1177/14614448261502556",
-   "first_seen": "2026-11-28T13:03:17+09:00"
+   "first_seen": "2026-11-28T13:03:17+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
+  },
+  "oa:W7240210112": {
+   "id": "oa:W7240210112",
+   "topic": "public-admin",
+   "origin": "OpenAlex",
+   "title": "The Rise and Fall of Harm Reduction in Federal Drug Policy: Insights from Drug Control Strategy Documents and Federal Funding Allocations, 1989‐2026",
+   "authors": [
+    "MICHAEL ZOOROB",
+    "KENNETH N. KALU",
+    "JOSEPH G. ROSEN",
+    "Brandon del Pozo",
+    "Traci Green",
+    "Brandon D. L. Marshall",
+    "JOSIAH D. RICH",
+    "JU NYEONG PARK"
+   ],
+   "journal": "Milbank Quarterly",
+   "date": "2026-11-27",
+   "abstract": "Policy Points Harm reduction is a set of policies, programs, and practices that reduce the health and social harms of drug use without requiring abstinence as a prerequisite for receiving services. This analysis traces federal executive‐branch support for harm reduction across several decades and shows how that support has shifted with changes in party control. The findings show that federal backing for harm reduction has followed party lines more closely than it has followed the evidence base. Recognizing and sustaining evidence‐based harm reduction services as a core public health strategy, not a partisan issue, will be needed to achieve lasting reductions in preventable drug‐related harms. Context Harm reduction services such as syringe services programs, naloxone distribution, and fentanyl test strips are backed by substantial evidence yet remain politically contested in the United States. Methods We compare how Democratic and Republican administrations have described and funded harm reduction, using content analysis of executive branch documents from 1989 to 2026. The corpus includes National Drug Control Strategy and budget documents; press releases from the White House, the Office of National Drug Control Policy (ONDCP), Drug Enforcement Administration (DEA), Substance Abuse and Mental Health Services Administration (SAMHSA), Centers for Disease Control and Prevention (CDC), and the Secretary of Health and Human Services (HHS); Federal Register executive documents; and grant obligations from USAspending.gov. Findings The phrase harm reduction entered federal discourse as a pejorative under the Clinton and George W. Bush administrations. Under the Obama administration (2009‐2016), harm reduction practices expanded rhetorically and fiscally (though without explicit use of the harm reduction label) and audited grant obligations mentioning harm reduction terms averaged $4.8 million per year over FY2010‐FY2016. Under the Biden administration (2021‐2024), harm reduction became an explicit overdose prevention framework, and obligations mentioning harm reduction terms reached $2.0 billion per year by FY2024. The second Trump administration (2025 to present) has removed the phrase from executive documents or used it disparagingly and restricted harm reduction grants by executive action; although appropriations held near FY2024 levels, obligations fell 48% in FY2025. Naloxone is a partial exception to this pattern in having attained bipartisan adoption. The partisan gap in mentions is far smaller for naloxone than for other terms, and in FY2025, obligations mentioning only naloxone rose 13% while those mentioning only other terms fell 36%. Conclusions Federal support for harm reduction varies with partisan executive control. When support contracts, sustaining these services falls to state and local health departments and community organizations that may lack the capacity to absorb them.",
+   "url": "https://doi.org/10.1111/1468-0009.70140",
+   "doi": "10.1111/1468-0009.70140",
+   "pdf": "",
+   "first_seen": "2026-11-29T12:08:02+09:00",
+   "ko_tries": 1
+  },
+  "oa:W7240226043": {
+   "id": "oa:W7240226043",
+   "topic": "public-admin",
+   "origin": "OpenAlex",
+   "title": "Diffusion and Translation of Foreign Funding Restrictions on the Civil Society Sector in India",
+   "authors": [
+    "Abhishek Bhati",
+    "Diarmuid Padraig McDonnell"
+   ],
+   "journal": "VOLUNTAS International Journal of Voluntary and Nonprofit Organizations",
+   "date": "2026-11-27",
+   "abstract": "This paper focuses on diffusion and translation of foreign-funding restrictions through the impact of Foreign Contribution Regulation Act (FCRA) that regulates foreign contributions received by Indian Civil Society Organizations. Drawing on a unique dataset that combines administrative records from the Ministry of Home Affairs and other sources, the research analyzes the impact of FCRA on thousands of Indian nonprofits registered to receive foreign funding between 2010 and 2019. The paper presents three key findings. First, the mass cancellation of licenses was overwhelmingly felt by fell organizations that had never received foreign funding, while the small minority of affected recipients accounted for a highly concentrated share of the sums involved. Second, the probability of receiving foreign funding declined broadly across the sector and its subsectors. Third, among organizations that retained access, the amounts received did not fall. These results demonstrate FCRA’s impact on narrowing civil society chiefly by reducing the number of organizations able to access foreign funding rather than the sums received by those that retained it.",
+   "url": "https://doi.org/10.1017/s0957876526001051",
+   "doi": "10.1017/s0957876526001051",
+   "pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/513C742BCF7B28F692F8D9C14D8BE3D2/S0957876526001051a.pdf/div-class-title-diffusion-and-translation-of-foreign-funding-restrictions-on-the-civil-society-sector-in-india-div.pdf",
+   "first_seen": "2026-11-29T12:08:02+09:00",
+   "ko_tries": 1
+  },
+  "oa:W7240234851": {
+   "id": "oa:W7240234851",
+   "topic": "public-admin",
+   "origin": "OpenAlex",
+   "title": "APPAM Announcements",
+   "authors": [],
+   "journal": "Journal of Policy Analysis and Management",
+   "date": "2026-11-27",
+   "abstract": "",
+   "url": "https://doi.org/10.1002/pam.70145",
+   "doi": "10.1002/pam.70145",
+   "pdf": "",
+   "first_seen": "2026-11-29T12:08:02+09:00",
+   "abs_tries": 1
+  },
+  "oa:W7240251887": {
+   "id": "oa:W7240251887",
+   "topic": "public-admin",
+   "origin": "OpenAlex",
+   "title": "Associational Journalists and Ambassadors: Studying Kosovo-Albanian Associations from a Relational and Everyday-Politics Perspective",
+   "authors": [
+    "Julia Nietsch"
+   ],
+   "journal": "VOLUNTAS International Journal of Voluntary and Nonprofit Organizations",
+   "date": "2026-11-27",
+   "abstract": "Looking at Kosovo’s contemporary history from a civil society perspective, this article explores how two Kosovo-Albanian voluntary associations, a welfare association and a youth association, played a highly political role in the 1990s. In prewar Kosovo, they acted as associational journalists and diplomats. They helped to internationalize the Kosovo-Serbia conflict and supported the clandestine Kosovo-Albanian “parallel” government, which lacked international recognition and access to official diplomatic channels. Based on ethnographic research, this analysis of everyday associational diplomacy expands the repertoires of associational roles beyond service provision, advocacy, and protest. With little research existing on Kosovo’s diplomacy and voluntary associations in the 1990s, this article not only fills a research gap, but opens up dialogue between diplomacy and nonprofit studies. It invites civil-society researchers to enter fields traditionally covered by International Relations and to shift the focus from governments to associations as ambassadors and mobilizers of (diaspora) resources in state formation processes.",
+   "url": "https://doi.org/10.1017/s0957876526001099",
+   "doi": "10.1017/s0957876526001099",
+   "pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/1F811C0E2799AAE8325BDF44474A2F54/S0957876526001099a.pdf/div-class-title-associational-journalists-and-ambassadors-studying-kosovo-albanian-associations-from-a-relational-and-everyday-politics-perspective-div.pdf",
+   "first_seen": "2026-11-29T12:08:02+09:00",
+   "ko_tries": 1
+  },
+  "oa:W7240255413": {
+   "id": "oa:W7240255413",
+   "topic": "public-admin",
+   "origin": "OpenAlex",
+   "title": "Strategic Ambiguity and Reform Strategy: Institutional Conversion in Japanʼs Elderly Health Insurance Reform",
+   "authors": [
+    "Seongjo Kim"
+   ],
+   "journal": "Asia & the Pacific Policy Studies",
+   "date": "2026-11-27",
+   "abstract": "This study examines why Japanʼs 2006 elderly health insurance reform achieved legislative success while deepening, rather than relieving, the fiscal burden on working‐age contributors. Self‐undermining feedback in the 1983 Elderly Health Care System eroded the political foundations of the status quo, while the Koizumi administrationʼs reconfiguration of decision‐making structures weakened veto channels. Ministry of Health, Labour and Welfare officials then deployed ‘intergenerational equity’ as a coalition magnet that allowed actors with divergent interests to accept the same settlement while projecting incompatible distributional expectations onto it. The reform achieved institutional conversion, yet per capita working‐age contributions increased by 76 percent between 2008 and 2020. Strategic ambiguity thus decoupled political success from distributional sustainability. For South Korea, Taiwan, and other rapidly ageing Asian economies, the lesson lies less in Japanʼs separate elderly insurance pool than in publishing projections of future cost burdens and regularly reviewing how those burdens are shared.",
+   "url": "https://doi.org/10.1002/app5.70108",
+   "doi": "10.1002/app5.70108",
+   "pdf": "https://doi.org/10.1002/app5.70108",
+   "first_seen": "2026-11-29T12:08:02+09:00",
+   "ko_tries": 1
+  },
+  "oa:W7240260752": {
+   "id": "oa:W7240260752",
+   "topic": "public-admin",
+   "origin": "OpenAlex",
+   "title": "Perceptions and stated preferences for offshore wind development: evidence from a survey across four Japanese prefectures",
+   "authors": [
+    "Shinsuke Kyoi",
+    "Kengo Iwata",
+    "Yoshiaki Ushifusa"
+   ],
+   "journal": "Journal of Environmental Policy & Planning",
+   "date": "2026-11-27",
+   "abstract": "Local opposition is a major barrier to the development of offshore wind power. Understanding public perceptions and preferences is therefore important for socially acceptable offshore wind development as part of broader decarbonization efforts. This study investigates respondents’ perceptions of offshore wind power and assesses their stated preferences for offshore wind development in Akita, Chiba, Fukuoka, and Nagasaki Prefectures. We conducted an online survey incorporating a choice experiment with 2,400 respondents across these prefectures. The data were analyzed using descriptive statistics, mixed logit models, and latent class analysis. The study extends empirical evidence on offshore wind acceptance in Japan by jointly examining perceptions and preference heterogeneity across four prefectures. Overall, 55.5% of respondents supported offshore wind development, 37.3% were neutral, and 7.2% opposed it. Respondents generally preferred greater distance from shore and showed nonlinear preferences for turbine numbers, with substantial preference heterogeneity. The latent class model identified three groups differing in their emphasis on electricity-supply stability and environmental protection. These findings indicate that aggregate support alone does not capture the diversity of public preferences and that engagement should account for differing priorities and context-specific concerns.",
+   "url": "https://doi.org/10.1080/1523908x.2026.2767697",
+   "doi": "10.1080/1523908x.2026.2767697",
+   "pdf": "",
+   "first_seen": "2026-11-29T12:08:02+09:00",
+   "ko_tries": 1
+  },
+  "oa:W7240266113": {
+   "id": "oa:W7240266113",
+   "topic": "public-admin",
+   "origin": "OpenAlex",
+   "title": "Adopting legal frameworks for public health: a toolkit for physical activity and nutrition policy, implementation, and evaluation",
+   "authors": [
+    "Per Morten Fredriksen",
+    "Knut Erik Gaustad",
+    "Asgeir Mamen",
+    "Nandu Goswami"
+   ],
+   "journal": "Health Economics Policy and Law",
+   "date": "2026-11-27",
+   "abstract": "Public health challenges such as physical inactivity and unhealthy diets demand policy responses that operate upstream of individual choice. Our perspective connects exposure-response evidence for physical activity (PA) and lifestyle factors with legal levers shaping environments. We argue that coherent legal frameworks are indispensable tools for shaping healthier environments at population scale while protecting autonomy through least-restrictive and equity-oriented design. Drawing on international evidence and illustrative examples, we synthesise legal strategies that shift price signals, availability, marketing exposure, procurement standards, and built environment in ways that make routine PA and healthy diets easier defaults. We then frame these elements as strategic considerations for public-health proponents and policymakers: equity and proportionality, transparency and safeguards against undue influence, enforceability, intersectoral coordination through Health in All Policies, and built-in monitoring and evaluation to improve legitimacy, adaptation, and durability. Finally, we outline an evaluation pathway grounded in legal epidemiology and policy surveillance: systematic approaches for specifying, coding, comparing, and monitoring laws and their implementation over time, enabling jurisdictions to identify gaps, learn from others, and link legal change to health and equity outcomes. These elements form a practical 'legal toolkit' for jurisdictions seeking measurable reductions in exposure to inactivity and unhealthy food environments.",
+   "url": "https://doi.org/10.1017/s1744133126100826",
+   "doi": "10.1017/s1744133126100826",
+   "pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/2643FADF8B5B7931A6DE1548384FFAEB/S1744133126100826a.pdf/div-class-title-adopting-legal-frameworks-for-public-health-a-toolkit-for-physical-activity-and-nutrition-policy-implementation-and-evaluation-div.pdf",
+   "first_seen": "2026-11-29T12:08:02+09:00",
+   "ko_tries": 1
+  },
+  "oa:W7240215226": {
+   "id": "oa:W7240215226",
+   "topic": "public-admin",
+   "origin": "OpenAlex",
+   "title": "Power of data openness: can open government data empower urban carbon-unlocking efficiency?",
+   "authors": [
+    "Da Gao",
+    "Qingshuo Wang",
+    "Guo Xiaoling"
+   ],
+   "journal": "Journal of Chinese Governance",
+   "date": "2026-11-26",
+   "abstract": "Public data constitute a significant force in modernising environmental governance owing to their authority and positive externalities. To explore whether the open sharing of public data can effectively enhance urban carbon-unlocking efficiency (CUE), we adopt a double machine learning method to analyse the open government data (OGD) program as a quasi-natural experiment. Based on panel data on Chinese cities from 2013 to 2022, this study measures urban CUE and empirically explores its relationship with the open government data program. We find that OGD significantly improve urban CUE, while a mechanism analysis indicates that its effect is mainly exerted because it facilitates the upgrading of low-carbon technologies, drives the transformation of low-carbon structures and promotes low-carbon awareness. Heterogeneity analysis reveals that the positive effect of OGD on urban CUE is more pronounced in non-resource-based cities, old industrial base cities and cities with higher levels of development of the digital economy. This study offers a new perspective on the potential of data elements in unlocking carbon in the digital economy era.",
+   "url": "https://doi.org/10.1080/23812346.2026.2761239",
+   "doi": "10.1080/23812346.2026.2761239",
+   "pdf": "",
+   "first_seen": "2026-11-29T12:08:02+09:00"
+  },
+  "oa:W7240229431": {
+   "id": "oa:W7240229431",
+   "topic": "public-admin",
+   "origin": "OpenAlex",
+   "title": "Strategic leadership as a root competency in municipal digital transformation: a grounded-theory and discourse-based DEMATEL study of Arab cities",
+   "authors": [
+    "Adel Ben Youssef",
+    "Adelina Zeqiri"
+   ],
+   "journal": "Public Management Review",
+   "date": "2026-11-26",
+   "abstract": "This article examines how actors directing municipal digital transformation understand interdependencies among digital competencies. Drawing on 36 semi-structured interviews concerning 20 Arab cities, it combines grounded-theory coding with discourse-based DEMATEL to model attributed influence among strategic leadership, technical-operational capacity, frontline service delivery, and citizen competencies. Informants describe a top-down structure where strategic leadership is the root competency, while citizen competencies, though prominent, are the most dependent outcome. Because these actors allocate capacity-building resources, their attributions matter regardless of accuracy. The article extends absorptive capacity and dynamic capabilities perspectives, showing organizational competencies are understood as one system, not independent maturity dimensions.",
+   "url": "https://doi.org/10.1080/14719037.2026.2769027",
+   "doi": "10.1080/14719037.2026.2769027",
+   "pdf": "",
+   "first_seen": "2026-11-29T12:08:02+09:00"
+  },
+  "oa:W7240258630": {
+   "id": "oa:W7240258630",
+   "topic": "public-admin",
+   "origin": "OpenAlex",
+   "title": "Public Service Motivation of Rural Tourism Elites: Scale Development and Validation",
+   "authors": [
+    "Shaogui Xu",
+    "Dini Hajarrahmah",
+    "Rob Law",
+    "Mu Zhang"
+   ],
+   "journal": "Administration & Society",
+   "date": "2026-11-26",
+   "abstract": "Rural tourism elites mobilize tourism resources and mediate among communities, markets, and public authorities, but established public service motivation (PSM) instruments were not developed specifically for this setting. Guided by PSM theory, this study developed and validated a scale to measure the public service motivation of rural tourism elites (PSMRTE) using a four-study, mixed-methods design. Study 1 generated 33 items representing five dimensions: self-dedication, social reputation and support, commitment to public interest, hometown attachment, and attraction to public participation. Study 2 (N = 279) refined the items through exploratory factor analysis. Study 3 (N = 380) confirmed a 22-item, five-dimensional structure through confirmatory factor analysis. Study 4 (N = 937) provided evidence of external validity across two additional Chinese provinces and Thailand. In the Chinese samples, the PSM-aligned dimensions of PSMRTE converged with Kim et al.’s (2013) international PSM measure, and the full scale provided additional criterion-related coverage of community citizenship behavior beyond that measure. The scale offers a tool for examining public-oriented motivation among boundary-spanning actors in rural tourism governance.",
+   "url": "https://doi.org/10.1177/00953997261500731",
+   "doi": "10.1177/00953997261500731",
+   "pdf": "",
+   "first_seen": "2026-11-29T12:08:02+09:00"
+  },
+  "oa:W7240264486": {
+   "id": "oa:W7240264486",
+   "topic": "public-admin",
+   "origin": "OpenAlex",
+   "title": "On bureaucratic legacies and smart cities: an examination of human capability and functional collective action in local governments",
+   "authors": [
+    "Yu-Heng Jung",
+    "Aaron Deslatte"
+   ],
+   "journal": "Local Government Studies",
+   "date": "2026-11-26",
+   "abstract": "While the exploration of fragmentation and collaboration is extensive within the inter-governmental literature, there is a dearth of systematic understanding of the collective-action challenges inherent in the digital transformation of local government service-delivery commonly called ‘smart cities’. Utilising a nationwide survey and administrative data collected during a formative period in U.S. digital transformation, this paper highlights the mediating role of human-intelligence-related organisational capability in the relationship between functional fragmentation and smart city engagement. In contrast, cooperative mechanisms at the inter-local scale exhibit a positive relationship with smart city engagement, regardless of these organisational capacities. This research contributes to the advancement of a general theory of collective action which can better inform the smart cities transition underway.",
+   "url": "https://doi.org/10.1080/03003930.2026.2766174",
+   "doi": "10.1080/03003930.2026.2766174",
+   "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/03003930.2026.2766174?needAccess=true",
+   "first_seen": "2026-11-29T12:08:02+09:00"
+  },
+  "oa:W7202175912": {
+   "id": "oa:W7202175912",
+   "topic": "methodology",
+   "origin": "OpenAlex",
+   "title": "The Earth Moves, but So Does the Bias: Systematic Upward Bias of the Wasserstein (Earth-Mover) Distance and Permutation-Based Null Calibration",
+   "authors": [
+    "Ho Ting"
+   ],
+   "journal": "Political Analysis",
+   "date": "2026-11-27",
+   "abstract": "The earth mover’s distance (EMD) is gaining increasing interest among political scientists for assessing similarity in preference distributions. Existing applications predominantly involve relatively large samples and low-dimensional response spaces, which can mitigate finite-sample distortions. However, empirical EMD remains biased upward due to sampling variation in empirical probability measures. This problem is often overlooked and becomes especially severe in high-dimensional or sparse settings, including conjoint distributions that serve as an illustrative example in this article. As political scientists are broadening their use cases of EMD, this article cautions against interpreting standard bootstrap uncertainty bounds as a correction for the upward bias of empirical EMD. It proposes a permutation-based null calibration framework for more robust hypothesis testing. As a non-parametric approach, it frees researchers from making directional or distributional shape assumptions. While alternative estimators require these rigid assumptions to correct for upward bias, political science data often fail to meet them in practice. Through four sets of Monte Carlo simulations, this article demonstrates the utility of this framework. The proposed approach also applies more generally to empirical comparisons of two probability distributions defined on a common metric space, provided that the ground distance between support points is substantively meaningful.",
+   "url": "https://doi.org/10.1017/pan.2026.10072",
+   "doi": "10.1017/pan.2026.10072",
+   "pdf": "https://doi.org/10.1017/pan.2026.10072",
+   "first_seen": "2026-11-29T12:08:02+09:00"
+  },
+  "oa:W7240208486": {
+   "id": "oa:W7240208486",
+   "topic": "methodology",
+   "origin": "OpenAlex",
+   "title": "The statistical chessboard of femicide: comparing data infrastructures and measurement practices in Italy",
+   "authors": [
+    "Anna Caterina Leucci"
+   ],
+   "journal": "Quality & Quantity",
+   "date": "2026-11-27",
+   "abstract": "",
+   "url": "https://doi.org/10.1007/s11135-026-03279-8",
+   "doi": "10.1007/s11135-026-03279-8",
+   "pdf": "",
+   "first_seen": "2026-11-29T12:08:02+09:00",
+   "abs_tries": 1
+  },
+  "oa:W7240212705": {
+   "id": "oa:W7240212705",
+   "topic": "methodology",
+   "origin": "OpenAlex",
+   "title": "When the numbers talk back: reading psychometric misfit as abductive feedback in mixed-method grounded theory",
+   "authors": [
+    "Volkan AŞKUN"
+   ],
+   "journal": "Quality & Quantity",
+   "date": "2026-11-27",
+   "abstract": "",
+   "url": "https://doi.org/10.1007/s11135-026-03253-4",
+   "doi": "10.1007/s11135-026-03253-4",
+   "pdf": "",
+   "first_seen": "2026-11-29T12:08:02+09:00",
+   "abs_tries": 1
+  },
+  "oa:W7240219459": {
+   "id": "oa:W7240219459",
+   "topic": "methodology",
+   "origin": "OpenAlex",
+   "title": "Using Rasch Analysis to Inform Participant Selection in Explanatory Sequential Mixed Methods Research: A Procedural Demonstration",
+   "authors": [
+    "Jose Noel Fabia"
+   ],
+   "journal": "Journal of Mixed Methods Research",
+   "date": "2026-11-27",
+   "abstract": "Explanatory sequential mixed methods designs often rely on extreme-case sampling, such as identifying the highest and lowest survey scorers for the qualitative phase. Ordinal raw scores, however, cannot differentiate a respondent with a typical profile from one whose pattern departs sharply from model expectations, and the latter is often the more informative source of qualitative data. This article demonstrates a procedure for using Rasch person-fit statistics to address this gap. In a mixed methods case study of Teaching Presence in an online course (quantitative N = 64; qualitative N = 10), Outfit mean-square values identified participants with unexpected response patterns, and item-level diagnostics informed participant-specific probes. This procedure offers an instrument-informed strategy for connecting and building integration in explanatory sequential design.",
+   "url": "https://doi.org/10.1177/15586898261506785",
+   "doi": "10.1177/15586898261506785",
+   "pdf": "",
+   "first_seen": "2026-11-29T12:08:02+09:00"
+  },
+  "oa:W7240243502": {
+   "id": "oa:W7240243502",
+   "topic": "methodology",
+   "origin": "OpenAlex",
+   "title": "Hooked despite the pain: unraveling the paradox of perceived artificial intelligence frustration and continuance intention",
+   "authors": [
+    "Andri Dayarana K. Silalahi",
+    "Dalianus Riantama"
+   ],
+   "journal": "Quality & Quantity",
+   "date": "2026-11-27",
+   "abstract": "",
+   "url": "https://doi.org/10.1007/s11135-026-03318-4",
+   "doi": "10.1007/s11135-026-03318-4",
+   "pdf": "",
+   "first_seen": "2026-11-29T12:08:02+09:00",
+   "abs_tries": 1
+  },
+  "oa:W7240249242": {
+   "id": "oa:W7240249242",
+   "topic": "methodology",
+   "origin": "OpenAlex",
+   "title": "Enhancing tourist satisfaction in rural tourism homestays: a PLS-SEM and importance-performance analysis of perceived quality and value",
+   "authors": [
+    "Hai Juan Sui",
+    "Muhammad Ashraf Fauzi",
+    "Irene Wei Kiong Ting"
+   ],
+   "journal": "Quality & Quantity",
+   "date": "2026-11-27",
+   "abstract": "",
+   "url": "https://doi.org/10.1007/s11135-026-03280-1",
+   "doi": "10.1007/s11135-026-03280-1",
+   "pdf": "",
+   "first_seen": "2026-11-29T12:08:02+09:00",
+   "abs_tries": 1
+  },
+  "oa:W7240250904": {
+   "id": "oa:W7240250904",
+   "topic": "methodology",
+   "origin": "OpenAlex",
+   "title": "Consumption anchors and the decline of subjective well-being during economic crises: micro-evidence from Spain",
+   "authors": [
+    "Atilano Pena‐López",
+    "Rebeca De Juan-Díaz"
+   ],
+   "journal": "Quality & Quantity",
+   "date": "2026-11-27",
+   "abstract": "",
+   "url": "https://doi.org/10.1007/s11135-026-03246-3",
+   "doi": "10.1007/s11135-026-03246-3",
+   "pdf": "",
+   "first_seen": "2026-11-29T12:08:02+09:00",
+   "abs_tries": 1
+  },
+  "oa:W7240253007": {
+   "id": "oa:W7240253007",
+   "topic": "methodology",
+   "origin": "OpenAlex",
+   "title": "Requisite conditions for sustainable agricultural practice development: the case of precision agriculture adoption among smallholder rice farmers in Vietnam",
+   "authors": [
+    "Long Le Hoang Nguyen",
+    "Duong T. Khuu",
+    "Alrence Santiago Halibas"
+   ],
+   "journal": "Quality & Quantity",
+   "date": "2026-11-27",
+   "abstract": "Precision agriculture (PA) can raise productivity and resource efficiency and thereby support Sustainable Development Goal 2 (Zero Hunger), yet its adoption among smallholder farmers remains low. This study applies Necessary Condition Analysis (NCA) to identify the conditions that must be in place for smallholder farmers to form a high behavioural intention to adopt PA. Survey data were collected from 568 smallholder rice farmers in 21 provinces across Northern, Central and Southern Vietnam, recruited at agricultural innovation events, and analysed with the ceiling regression with free disposal hull (CR-FDH) technique. Performance expectancy—farmers’ belief in the tangible benefits of PA, such as higher yields and resource efficiency—is the only condition that is necessary both in kind and in degree. A bottleneck analysis shows that the highest level of intention requires at least 72.5% performance expectancy, 85% social influence, 79.9% lead firm support and 42.6% effort expectancy; social influence and lead firm support are therefore critical enablers at high levels of intention. Triangulation with earlier structural equation modelling and fuzzy-set qualitative comparative analysis findings confirms performance expectancy as indispensable across methods. As the first application of NCA to PA adoption, the study offers concrete benchmarks for demonstration projects, peer-to-peer training and lead-firm partnerships. Because the evidence is cross-sectional and specific to Vietnamese smallholder rice farmers, the thresholds should be validated longitudinally and in other rice-producing countries.",
+   "url": "https://doi.org/10.1007/s11135-026-03100-6",
+   "doi": "10.1007/s11135-026-03100-6",
+   "pdf": "https://link.springer.com/content/pdf/10.1007/s11135-026-03100-6.pdf",
+   "first_seen": "2026-11-29T12:08:02+09:00"
+  },
+  "oa:W7240257542": {
+   "id": "oa:W7240257542",
+   "topic": "methodology",
+   "origin": "OpenAlex",
+   "title": "Enhancing poverty-targeting accuracy and stability with transparent tools: The case of ethnic minorities in Viet Nam",
+   "authors": [
+    "Be Thanh Duong",
+    "Orkhan Sariyev",
+    "Manfred Zeller"
+   ],
+   "journal": "Quality & Quantity",
+   "date": "2026-11-27",
+   "abstract": "Existing research on poverty-targeting tools (PTTs) has emphasized improving predictive accuracy while paying less attention to performance stability, a factor that significantly affects the generalizability of these tools. This study addresses this critical gap by introducing a stability-aware model-selection framework for building accurate, stable, and transparent PTTs by incorporating k-fold cross-validation and various indicator-selection strategies into the WOE (Logit) method, a framework combining the Weight of Evidence technique, logistic regression, and a double-the-odds scaling technique. We construct prediction models using two indicator-selection strategies: maximizing the c-statistic value (MaxC) and minimizing the Akaike Information Criterion (MinAIC). Through 5-fold cross-validation, a technique rarely used in poverty-targeting research, we find that MinAIC models offer greater stability in urban areas and slightly outperform MaxC models in both accuracy and stability in rural areas. MinAIC models are then selected for developing PTTs for Viet Nam’s ethnic minority populations (EMP tools). Evaluations on independent test data show that MinAIC models maintain superior predictive performance and stability. These findings demonstrate that selecting models based on cross-validated metrics, particularly those capturing both accuracy and variability, is an effective strategy for developing stable and highly accurate PTTs. The resulting EMP tools outperform current government tools in both urban and rural areas​​ while using only one-third of the number of indicators. These tools offer a transparent scoring system, with each score easily interpretable through its associated poverty likelihood. This study proposes a stability-aware methodological framework for developing highly accurate, stable, and transparent PTTs.",
+   "url": "https://doi.org/10.1007/s11135-026-03295-8",
+   "doi": "10.1007/s11135-026-03295-8",
+   "pdf": "https://doi.org/10.1007/s11135-026-03295-8",
+   "first_seen": "2026-11-29T12:08:02+09:00"
+  },
+  "oa:W7240263587": {
+   "id": "oa:W7240263587",
+   "topic": "methodology",
+   "origin": "OpenAlex",
+   "title": "Assessing governance's multifaceted impact on economic quality: a comprehensive methodology for SAARC Nations",
+   "authors": [
+    "Muhammad Imran",
+    "Imran Khan",
+    "Abdelmohsen Nassani",
+    "Rima Hassan BinSaeed",
+    "Khalid Zaman",
+    "Mohamed Haffar"
+   ],
+   "journal": "Quality & Quantity",
+   "date": "2026-11-27",
+   "abstract": "",
+   "url": "https://doi.org/10.1007/s11135-026-03104-2",
+   "doi": "10.1007/s11135-026-03104-2",
+   "pdf": "",
+   "first_seen": "2026-11-29T12:08:02+09:00",
+   "abs_tries": 1
+  },
+  "oa:W7240268334": {
+   "id": "oa:W7240268334",
+   "topic": "methodology",
+   "origin": "OpenAlex",
+   "title": "A Mixed Methods Approach to Developing Health Belief Personas Among Cancer Survivors on Cancer Management: A Methodological Innovation in Explanatory Sequential Design",
+   "authors": [
+    "Meng‐Jung Wen",
+    "Olayinka O. Shiyanbola"
+   ],
+   "journal": "Journal of Mixed Methods Research",
+   "date": "2026-11-27",
+   "abstract": "Mixed methods can translate quantitative subgroup patterns and qualitative narratives into clinically meaningful personas, yet clearer procedures are needed to guide their development into actionable tools. This study used an explanatory sequential design to construct belief-based personas for oral anticancer medication adherence. Latent profile analysis of survey data (n = 323) identified three profiles guiding purposive sampling for interviews. Within profiles, quantitative psychosocial and adherence data were integrated with patient narratives; across profiles, joint displays compared belief and experiences to generate meta-inferences on cancer self-management. The resulting personas reflected a spectrum from confident and adaptable, to cautious and self-directed, to emotionally burdened and reliant. This study contributes a replicable mixed methods approach for developing actionable personas to inform intervention design.",
+   "url": "https://doi.org/10.1177/15586898261512066",
+   "doi": "10.1177/15586898261512066",
+   "pdf": "",
+   "first_seen": "2026-11-29T12:08:02+09:00"
+  },
+  "oa:W7240268368": {
+   "id": "oa:W7240268368",
+   "topic": "methodology",
+   "origin": "OpenAlex",
+   "title": "Mass-Scale Qualitative Quantification (MSQQ): A Mixed Methods Integration Framework for Scaling Qualitative Interpretation Through AI-Assisted Analysis",
+   "authors": [
+    "Chen Sabag-Ben Porat"
+   ],
+   "journal": "Journal of Mixed Methods Research",
+   "date": "2026-11-27",
+   "abstract": "The methodological aim of this article is to introduce Mass-Scale Qualitative Quantification (MSQQ), a researcher-led mixed methods framework for scaling qualitative interpretation across large textual and transcribed corpora. MSQQ addresses the challenge of transforming theoretically grounded qualitative codes into quantitative variables without treating AI outputs as self-validating. The framework specifies four auditable transitions: construct to codebook, codebook to model instruction, model output to validated coding, and validated coding to statistical variable, followed by interpretive return to cases. Human validation, reliability assessment, error analysis, and explicit aggregation rules govern each transformation. This article contributes to mixed methods research by extending qualitative-to-quantitative data transformation into a transparent AI-assisted integration pathway that links interpretive meaning, large-scale measurement, statistical analysis, and mixed methods metainference.",
+   "url": "https://doi.org/10.1177/15586898261511849",
+   "doi": "10.1177/15586898261511849",
+   "pdf": "https://doi.org/10.1177/15586898261511849",
+   "first_seen": "2026-11-29T12:08:02+09:00"
+  },
+  "oa:W4401203164": {
+   "id": "oa:W4401203164",
+   "topic": "econ-stats",
+   "origin": "OpenAlex",
+   "title": "A local modal outer product gradient estimator for dimension reduction",
+   "authors": [
+    "Zheng Li",
+    "Chong Ding",
+    "Wei Gao"
+   ],
+   "journal": "Statistics and Computing",
+   "date": "2026-11-27",
+   "abstract": "Sufficient dimension reduction (SDR) provides an effective framework for analyzing regression data with multivariate predictors. Among existing SDR techniques, the outer product gradient (OPG) method is an important forward regression approach that connects SDR with semiparametric modeling. However, since OPG is based on the conditional mean function and the least squares criterion, it may be sensitive to asymmetric or heavy-tailed errors and may ignore some directions of the central subspace. To address this issue, we propose a local modal outer product gradient (LMOPG) method for estimating the central subspace. The proposed method combines local modal regression with the OPG framework and estimates the gradient of the conditional mode rather than that of the conditional mean. Furthermore, an iterative algorithm based on a composite modal objective is developed, and the consistency and convergence rate of the resulting estimator are established under regularity conditions. Monte Carlo simulation results show that LMOPG performs competitively with existing SDR methods and exhibits strong robustness under skewed residual distributions. A real data analysis is provided to demonstrate predictive accuracy and interpretability of the proposed method.",
+   "url": "https://doi.org/10.1007/s11222-026-11044-y",
+   "doi": "10.1007/s11222-026-11044-y",
+   "pdf": "https://arxiv.org/pdf/2407.20738",
+   "first_seen": "2026-11-29T12:08:02+09:00",
+   "abs_tries": 1,
+   "abs_src": "보충"
+  },
+  "oa:W7240244742": {
+   "id": "oa:W7240244742",
+   "topic": "econ-stats",
+   "origin": "OpenAlex",
+   "title": "Rao-blackwellized optimal subsampling with multi-resolution partitioning in large-scale softmax regression",
+   "authors": [
+    "Yue Chao",
+    "Wenfei Liu"
+   ],
+   "journal": "Statistics and Computing",
+   "date": "2026-11-27",
+   "abstract": "",
+   "url": "https://doi.org/10.1007/s11222-026-11034-0",
+   "doi": "10.1007/s11222-026-11034-0",
+   "pdf": "",
+   "first_seen": "2026-11-29T12:08:02+09:00",
+   "abs_tries": 1
+  },
+  "oa:W7240212957": {
+   "id": "oa:W7240212957",
+   "topic": "econ-stats",
+   "origin": "OpenAlex",
+   "title": "Optimal aggregation prediction for distributed data",
+   "authors": [
+    "Jun Liao",
+    "Rui Liu",
+    "Xinyu Zhang",
+    "Liping Zhu"
+   ],
+   "journal": "Journal of Econometrics",
+   "date": "2026-11-01",
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.jeconom.2026.106355",
+   "doi": "10.1016/j.jeconom.2026.106355",
+   "pdf": "",
+   "first_seen": "2026-11-29T12:08:02+09:00",
+   "abs_tries": 1
+  },
+  "oa:W4414026639": {
+   "id": "oa:W4414026639",
+   "topic": "ai-ml",
+   "origin": "OpenAlex",
+   "title": "Generating proteins with computationally predicted functions and multiple states via multimodal diffusion",
+   "authors": [
+    "Bowen Jing",
+    "Anna Sappington",
+    "Mihir Bafna",
+    "Ravi Shah",
+    "Adrina Tang",
+    "Rohith Krishna",
+    "Adam R. Klivans",
+    "Daniel Jesus Diaz",
+    "Bonnie Berger"
+   ],
+   "journal": "Nature Machine Intelligence",
+   "date": "2026-11-27",
+   "abstract": "Generating proteins with the full diversity and complexity of functions found in nature is a grand challenge in protein design. Here we present protein diffusion transformer (ProDiT), a multimodal diffusion model that unifies sequence and structure modelling paradigms to enable the generation of proteins with computationally predicted functions at scale. Trained on sequences, three-dimensional structures and annotations for 128 million proteins across the evolutionary landscape, ProDiT generates diverse, novel proteins that are computationally predicted to preserve known active- and binding-site motifs and can be conditioned on a wide range of molecular functions, spanning 463 Gene Ontology terms. We introduce a diffusion sampling protocol to design proteins with multiple functional states, and illustrate this protocol by computationally scaffolding enzymatic active sites from carbonic anhydrase and lysozyme such that they are predicted to be deactivated by a calcium effector. Our results showcase the capacity of ProDiT to satisfy design specifications inaccessible to existing generative models, thereby expanding the protein design toolkit.",
+   "url": "https://doi.org/10.1038/s42256-026-01329-2",
+   "doi": "10.1038/s42256-026-01329-2",
+   "pdf": "https://www.nature.com/articles/s42256-026-01329-2.pdf",
+   "first_seen": "2026-11-29T12:08:02+09:00"
+  },
+  "oa:W7117115600": {
+   "id": "oa:W7117115600",
+   "topic": "ai-ml",
+   "origin": "OpenAlex",
+   "title": "The role of AI chatbots in facilitating online harm: a systematic review",
+   "authors": [
+    "Gordon Amidu"
+   ],
+   "journal": "AI and Ethics",
+   "date": "2026-11-27",
+   "abstract": "AI chatbots have become widespread across social, political, and commercial contexts, raising significant concerns about their potential to facilitate various forms of online harm. This systematic review examines the relationship between artificial intelligence chatbots and the harm they may enable. Following PRISMA guidelines, a comprehensive search was conducted across six academic databases, applying predefined eligibility criteria to identify relevant studies published between 2020 and 2025. The analysis reveals that ChatGPT and other OpenAI models represent the most extensively examined platforms in current research. The synthesized evidence demonstrates that AI chatbots are linked to multiple forms of harm across technical, behavioral, and societal dimensions. Key harms identified include the spread of disinformation, privacy violations, facilitation of cyberattacks, and enabling of fraudulent activities. This review contributes to the growing body of literature by providing a comprehensive synthesis of AI-related harms, offering insights that can inform policy development and risk mitigation strategies.",
+   "url": "https://doi.org/10.1007/s43681-026-01547-9",
+   "doi": "10.1007/s43681-026-01547-9",
+   "pdf": "https://www.researchsquare.com/article/rs-8427928/latest.pdf",
+   "first_seen": "2026-11-29T12:08:02+09:00"
+  },
+  "oa:W7154387017": {
+   "id": "oa:W7154387017",
+   "topic": "ai-ml",
+   "origin": "OpenAlex",
+   "title": "A long-context generative foundation model for versatile RNA design",
+   "authors": [
+    "Yanjie Huang",
+    "Guangye Lv",
+    "Ziheng Gao",
+    "Anyue Cheng",
+    "Wei Xie",
+    "Mengyan Chen",
+    "Zining Wang",
+    "Junxi Wang",
+    "Xinyi Ma",
+    "Yijun Huang"
+   ],
+   "journal": "Nature Machine Intelligence",
+   "date": "2026-11-27",
+   "abstract": "Programmable design of RNA sequences with defined functions remains a central challenge in biology. Despite recent advances, existing RNA generative models lack robust controllable design capabilities and are constrained by short context windows, limiting their capacity to model the complex evolutionary manifold of full-length transcripts. Here, we introduce EVA (Evolutionary Versatile Architect), a long-context generative RNA foundation model trained on over 114 million full-length RNA sequences spanning the full breadth of evolutionary diversity. By integrating a Mixture-of-Experts architecture with an 8,192-token context window, EVA learns a unified, evolution-consistent representation of RNA sequence space that captures both global transcript structure and fine-grained functional elements. EVA establishes a unified framework for a broad spectrum of RNA design tasks within a single architecture, ranging from mutational fitness prediction to context-aware sequence engineering. We demonstrate EVA's versatility through the de novo design and targeted optimization of diverse RNA classes, including tRNAs, aptamers, and CRISPR guide RNAs, as well as mRNA and circular RNA therapeutics. In systematic evaluations, EVA achieves state-of-the-art performance across seven of nine established benchmarks, improving structural modeling accuracy by up to an order of magnitude compared to existing approaches. EVA is fully open-source at: https://github.com/GENTEL-lab/EVA",
+   "url": "https://doi.org/10.1038/s42256-026-01321-w",
+   "doi": "10.1038/s42256-026-01321-w",
+   "pdf": "https://doi.org/10.21203/rs.3.rs-9200086/v1",
+   "first_seen": "2026-11-29T12:08:02+09:00"
+  },
+  "oa:W7206198065": {
+   "id": "oa:W7206198065",
+   "topic": "ai-ml",
+   "origin": "OpenAlex",
+   "title": "Exploring nonlinear body oscillations for natural quadruped gaits",
+   "authors": [
+    "Annika Schmidt",
+    "Davide Calzolari",
+    "Arne Sachtler",
+    "Florian Loeffl",
+    "Daniel Seidel",
+    "Milan Herrmann",
+    "Robert Burger",
+    "Thomas Gumpert",
+    "Antonin Raffin",
+    "Tristan Ehlert"
+   ],
+   "journal": "Nature Machine Intelligence",
+   "date": "2026-11-27",
+   "abstract": "Animals’ body morphology shapes the gait patterns they can perform, where mechanical resonance reduces the need for active control. By tuning posture and muscle stiffness, they leverage their embodied intelligence to achieve effective gaits for different speeds. By contrast, most quadruped robots are not specifically designed to exploit mechanical resonance owing to the complexity of nonlinear dynamics and require dedicated locomotion controllers. To provide an alternative, we present a proof-of-concept framework making the nonlinear dynamics of a robot predictable in the design process and show how this knowledge can be leveraged such that multi-gait locomotion can emerge from nonlinear resonances—shaped by gravity, inertia and elasticity. Here we present the highly compliant quadruped robot eBert, on which we identify six nonlinear normal modes using our new theoretical tools and validate their existence in simulation and hardware. With black-box optimization to determine step length, simulations show how each nonlinear normal mode naturally develops into a distinct gait, manifesting different speeds, which also largely transfers to the robotic hardware. Our experiments show that eBert can exploit its mechanics to generate task-specific movements, which may serve as foundation for designing a new generation of agile and efficient robots leveraging embodied intelligence.",
+   "url": "https://doi.org/10.1038/s42256-026-01320-x",
+   "doi": "10.1038/s42256-026-01320-x",
+   "pdf": "https://www.nature.com/articles/s42256-026-01320-x.pdf",
+   "first_seen": "2026-11-29T12:08:02+09:00"
+  },
+  "oa:W7240218852": {
+   "id": "oa:W7240218852",
+   "topic": "ai-ml",
+   "origin": "OpenAlex",
+   "title": "Visceral refusal: everyday resistance to generative AI in China",
+   "authors": [
+    "Yao Zhao"
+   ],
+   "journal": "AI and Ethics",
+   "date": "2026-11-27",
+   "abstract": "",
+   "url": "https://doi.org/10.1007/s43681-026-01558-6",
+   "doi": "10.1007/s43681-026-01558-6",
+   "pdf": "",
+   "first_seen": "2026-11-29T12:08:02+09:00",
+   "abs_tries": 1
+  },
+  "oa:W7240237194": {
+   "id": "oa:W7240237194",
+   "topic": "ai-ml",
+   "origin": "OpenAlex",
+   "title": "Innovation ecosystem of urban AI: latent technocentrism in smart city governance",
+   "authors": [
+    "Leandry Jieutsa"
+   ],
+   "journal": "Data & Policy",
+   "date": "2026-11-27",
+   "abstract": "This article examines actors and power dynamics in the innovation ecosystem of urban artificial intelligence (AI). Based on document and network analysis and 26 semi-structured interviews, it maps the Quebec urban AI ecosystem and shows that, while fragmented, it is highly mediated. Cities remain the central demand holders but are heavily dependent on technology companies and intermediary nonprofit organizations. Network analysis shows that technological and cognitive dependencies dominate economic ones. This gives power to actors who control expertise, coordination, and knowledge, rather than formal authority. Building on these findings, the article introduces the concept of latent technocentrism. It explores how technocentric governance logics can emerge implicitly in ecosystem configurations, even without overt technology-driven agendas. This article contributes to smart city and urban governance scholarship by offering an actor-centric, systemic framework for analyzing emerging technologies such as urban AI. It also highlights the governance risks and policy implications of emerging urban AI ecosystems.",
+   "url": "https://doi.org/10.1017/dap.2026.10113",
+   "doi": "10.1017/dap.2026.10113",
+   "pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/50536BA61468944B994E705A1C43EB5E/S2632324926101138a.pdf/div-class-title-innovation-ecosystem-of-urban-ai-latent-technocentrism-in-smart-city-governance-div.pdf",
+   "first_seen": "2026-11-29T12:08:02+09:00"
+  },
+  "oa:W7240239852": {
+   "id": "oa:W7240239852",
+   "topic": "ai-ml",
+   "origin": "OpenAlex",
+   "title": "Inductive Graph Few-shot Class Incremental Learning via Topology-based Class Augmentation and Prototype Calibration",
+   "authors": [
+    "Yayong Li",
+    "Peyman Moghadam",
+    "Can Peng",
+    "Nan Ye",
+    "Piotr Koniusz"
+   ],
+   "journal": "ACM Transactions on Intelligent Systems and Technology",
+   "date": "2026-11-27",
+   "abstract": "Graph Few-Shot Class Incremental Learning (GFSCIL) pretrains a node classifier in a base session, then adapts the classifier to novel classes arising sporadically over incremental sessions, in a way that maintains performance on old classes. Existing GFSCIL methods focus on what we call the transductive setting, which requires storing all the data from past sessions. However, in practice, we often work in the inductive setting, which does not allow access to historical data due to reasons such as privacy and memory limitations, and is thus more prone to catastrophic forgetting for old classes and overfitting for novel classes. In this paper, we introduce the inductive GFSCIL problem and propose the T opology-based class A ugmentation and P rototype calibration (TAP) method. Our method builds on the prototype-based FSCIL framework, and introduces two novel ideas. First, for base session pretraining, we introduce a novel topology-based class augmentation method, including topology-varying and topology-free augmentation, to enhance the versatility of the pretrained model for dealing with novel classes. Unlike the generic graph augmentation methods, topology-varying augmentation explicitly simulates the structural variations of novel graphs by forming \\(N\\) -way subgraphs, while the topology-free method encourages the encoder to preserve class-discriminative information without relying on neighborhood information. Second, during incremental sessions, we calibrate the prototypes of both old and novel classes. Specifically, for old classes, to mitigate the mismatch between updated node embeddings and outdated class prototypes after model adaptation, we exploit the positive correlation between old- and novel-class prototype drifts to calibrate old-class prototypes using only current-session data. For novel classes, the prototypes may be unreliable under few-shot supervision; therefore, we calibrate them using unlabeled current-session data. We perform extensive experiments to (a) demonstrate the strong performance of TAP compared to multiple baseline methods, (b) identify when the method generalizes well, and (c) provide insights on how TAP works.",
+   "url": "https://doi.org/10.1145/3864049",
+   "doi": "10.1145/3864049",
+   "pdf": "",
+   "first_seen": "2026-11-29T12:08:02+09:00"
+  },
+  "oa:W7240250381": {
+   "id": "oa:W7240250381",
+   "topic": "ai-ml",
+   "origin": "OpenAlex",
+   "title": "Fast federated time series classification using rocket kernels and closed-form classifiers",
+   "authors": [
+    "Bruno Casella",
+    "Samuele Fonio",
+    "Lorenzo Sciandra",
+    "Claudio Gallicchio",
+    "Marco Aldinucci",
+    "Mirko Polato",
+    "Roberto Esposito"
+   ],
+   "journal": "Data Mining and Knowledge Discovery",
+   "date": "2026-11-27",
+   "abstract": "Fed2RC is a fully federated, gradient-free method for Time Series Classification (TSC) that leverages Rocket kernels and the exact aggregation of ridge regression statistics through the closed-form solution. We propose two extended versions of Fed2RC: Fed2RC $$^{+}$$ and MiniFed2RC. Fed2RC $$^{+}$$ is more accurate than Fed2RC in the multiclass scenario as it enhances the feature selection step via a confidence score for each one-versus-rest classifier. MiniFed2RCemploys MiniRocket, a fast and nearly deterministic version of Rocket, for feature extraction by averaging the biases, the sole source of randomness. Extensive experiments on the UCR benchmark demonstrate that Fed2RC $$^{+}$$ and MiniFed2RCachieve state-of-the-art results, under both i.i.d. and non-i.i.d. distributions, cross-silo and cross-device scenarios, and with low computation and communication costs. Code to reproduce the experiments can be found at: https://github.com/CasellaJr/Fed2RC.",
+   "url": "https://doi.org/10.1007/s10618-026-01282-z",
+   "doi": "10.1007/s10618-026-01282-z",
+   "pdf": "https://link.springer.com/content/pdf/10.1007/s10618-026-01282-z.pdf",
+   "first_seen": "2026-11-29T12:08:02+09:00"
+  },
+  "oa:W7240258692": {
+   "id": "oa:W7240258692",
+   "topic": "ai-ml",
+   "origin": "OpenAlex",
+   "title": "When Scientists Do Financial Work: Reinsurance After the Tsunami",
+   "authors": [
+    "Andrew Moon"
+   ],
+   "journal": "Science Technology & Human Values",
+   "date": "2026-11-27",
+   "abstract": "This article offers an account of earth scientists in Indonesia who entered the reinsurance industry (insurance for insurers) after the 2004 Indian Ocean earthquake and tsunami. Focusing on the models and geophysical locales that featured in their work, I follow how interoperability appeared as an aim these scientists pursued and at times declined. Their efforts invite a conversation about interoperability as a form of cooperation, both in reinsurance and in science studies. I argue that this case provides insight into the varied ways insurability (what counts as insurable) is worked out, a process that establishes some of the practical relations through which risk and liability are governed and valued on a transforming Earth.",
+   "url": "https://doi.org/10.1177/01622439261481580",
+   "doi": "10.1177/01622439261481580",
+   "pdf": "https://doi.org/10.1177/01622439261481580",
+   "first_seen": "2026-11-29T12:08:02+09:00"
+  },
+  "oa:W7240266391": {
+   "id": "oa:W7240266391",
+   "topic": "ai-ml",
+   "origin": "OpenAlex",
+   "title": "ATs-RAG: A Customized Retrieval-Augmented Generation Framework for Extracting Adversarial Techniques from CTI Texts",
+   "authors": [
+    "Jianxiao Yu",
+    "Hao Hu",
+    "Yingchang Jiang",
+    "Maomiao Xiao",
+    "Feiyang Li",
+    "Yongwei Wang",
+    "Pengcheng Liu",
+    "Yuling Liu"
+   ],
+   "journal": "ACM Transactions on Intelligent Systems and Technology",
+   "date": "2026-11-27",
+   "abstract": "Accurately extracting adversarial techniques from unstructured cyber threat intelligence is crucial for understanding disguised attack intents, responding to evolving attack behaviors, and capturing evasion-resistant attack characteristics. However, this task has long been hindered by inherent challenges: the MITRE ATT&CK framework, serving as the standard knowledge base, is large-scale, structurally complex, and rapidly updated, with intricate terminology. Meanwhile, modern attacks often combine multiple techniques, so a single CTI text can correspond to multiple AT labels, leading to notable semantic overlap and contextual redundancy. Although deep learning-based classification models perform well on closed datasets, they exhibit insufficient contextual understanding and perform poorly in complex scenarios. Large language models, particularly when combined with Retrieval-Augmented Generation (RAG), offer a promising path toward such complex semantic comprehension. However, when directly applied to the cybersecurity domain, generic RAG frameworks show clear limitations: their retrievers often lack a deep understanding of ATT&CK-specific terminology and hierarchical structures, resulting in term confusion and insufficient retrieval depth; meanwhile, the generators are prone to hallucinations due to a lack of domain knowledge. To address these issues, this paper proposes ATs-RAG, an end-to-end fine-tuned customized Retrieval-Augmented Generation framework for extracting adversarial techniques from CTI texts. The framework integrates three key components: 1) a hierarchically fine-tuned retriever based on ATT&CK hierarchical feature modeling, enabling precise perception of technical semantics; 2) a quantitative re-ranker incorporating ATT&CK domain-specific instruction fine-tuning, improving the relevance ranking quality of candidate labels; 3) a local generator enhanced with contextual fine-tuning on ATT&CK knowledge, boosting output accuracy and reliability. Experiments demonstrate that ATs-RAG significantly outperforms other baseline methods, achieving F1-score improvements of 36.60 and 33.91 percentage points over the strongest baseline at the technique and sub-technique levels, respectively, particularly in complex multi-label environments. These results validate the precision, adaptability, and stability of ATs-RAG in processing real-world threat intelligence.",
+   "url": "https://doi.org/10.1145/3862903",
+   "doi": "10.1145/3862903",
+   "pdf": "",
+   "first_seen": "2026-11-29T12:08:02+09:00"
+  },
+  "oa:W7240266409": {
+   "id": "oa:W7240266409",
+   "topic": "ai-ml",
+   "origin": "OpenAlex",
+   "title": "Legacy Medical Collections and the “Bioconscripted Dead”",
+   "authors": [
+    "Órla O’Donovan"
+   ],
+   "journal": "Science Technology & Human Values",
+   "date": "2026-11-27",
+   "abstract": "This article and its conceptualization of the “bioconscripted dead” emerge from the empirical, theoretical, and speculative research of the Living Well with the Dead Research Collective at University College Cork in Ireland, of which I am a member. I offer the concept as a sensitizing prism through which legacy medical collections—and the dead whose bodies were used to produce them—can be understood, looked at and encountered differently, expanding the parameters of bioethical concerns they provoke. Internationally, these collections and their status as teaching objects are the focus of growing public contention. The “bioconscripted dead” draws attention to the ongoing violent technoscientific processes that can be involved in transforming parts of dead bodies into museum objects and teaching tools. The concept provokes questions about the intersections of close historical entanglements of militarism and medicine, the ongoing force of biopolitical imperatives in the war on disease, the everyday wars waged on members of subordinated groups, and the erasure of the traces of bioconscription's own violent execution that render many of the enlisted dead unknowable. I consider the potential of the concept of bioconscripted dead to help counter institutional forgetting, disappearing acts, and ignorance production within museums and elsewhere, and open other possible futures for collections.",
+   "url": "https://doi.org/10.1177/01622439261505325",
+   "doi": "10.1177/01622439261505325",
+   "pdf": "https://doi.org/10.1177/01622439261505325",
+   "first_seen": "2026-11-29T12:08:02+09:00"
+  },
+  "oa:W7240267254": {
+   "id": "oa:W7240267254",
+   "topic": "ai-ml",
+   "origin": "OpenAlex",
+   "title": "From fragmentation to coherence: gender wage data collection in Poland and the Pay Transparency Directive",
+   "authors": [
+    "Alicja Wejdner-Cichy",
+    "Iga Magda"
+   ],
+   "journal": "Data & Policy",
+   "date": "2026-11-27",
+   "abstract": "Effective policy design depends on the availability of detailed, disaggregated data. Despite growing recognition of the need for intersectional data, including gender data, significant gaps remain globally and within the European Union. At the EU level, insufficient comparability across and within Member States persists, with key challenges including a lack of coherent data collection, insufficient resources for equality bodies and research institutes, and limited use of existing data. This article examines the implementation of the EU Pay Transparency Directive in Poland, where comprehensive gender wage gap reporting remains absent. Statistics Poland started publishing monthly unadjusted wage gender gaps only recently, while adjusted estimates accounting for factors such as education, experience, and occupational position are not regularly available, limiting the ability to diagnose pay inequality accurately. The Directive’s implementation presents an opportunity for Poland to improve gender wage data collection. This article analyses two approaches: a model based primarily on employer-conducted pay analyses, and an alternative that makes greater use of existing administrative data, as illustrated by selected EU examples. In Poland, relevant pay-related data are already collected by public institutions, including the Social Insurance Institution, but fragmentation and limited data sharing make it difficult to use them systematically for monitoring pay inequalities. The analysis suggests that a more data-driven implementation of the Directive could reduce the reporting burden on employers while strengthening public infrastructure for monitoring pay inequalities. More broadly, it could also support better use of administrative data in other policy areas and contribute to more systematic, evidence-based policymaking in Poland.",
+   "url": "https://doi.org/10.1017/dap.2026.10114",
+   "doi": "10.1017/dap.2026.10114",
+   "pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/491191732AFC799689A19BDFC3411676/S263232492610114Xa.pdf/div-class-title-from-fragmentation-to-coherence-gender-wage-data-collection-in-poland-and-the-pay-transparency-directive-div.pdf",
+   "first_seen": "2026-11-29T12:08:02+09:00"
+  },
+  "oa:W4415065635": {
+   "id": "oa:W4415065635",
+   "topic": "ai-ml",
+   "origin": "OpenAlex",
+   "title": "GOMKCN: Substructure-Learnable Graph Disentangled Representation via Optimal Matching Kernels",
+   "authors": [
+    "Mao Wang",
+    "Tom Wu",
+    "Xingping Xian",
+    "Chao Wang",
+    "Lin Yuan",
+    "Canyixing Cui",
+    "Weina Niu"
+   ],
+   "journal": "IEEE Transactions on Neural Networks and Learning Systems",
+   "date": "2026-11-26",
+   "abstract": "Recently, graph neural networks (GNNs) have achieved remarkable success in graph representation learning (GRL). However, most existing methods lack explicit structural characterization and indiscriminately project heterogeneous relational semantics into a unified latent space, limiting their ability to learn truly substructure-driven and interpretable representations. To address this issue, this article proposes the graph optimal matching kernel convolution network (GOMKCN), which advances GRL from ambiguous mixed representations toward substructure-learnable disentangled representations by explicitly modeling independent structural patterns. Specifically, GOMKCN learns node-level disentangled representations by matching each node's neighborhood with a set of learnable graph filters. Optimized as general structural primitives, these filters capture distinct substructure patterns and decompose neighborhood representations into interpretable structural components, explicitly achieving substructure-wise disentanglement and yielding more meaningful node representations. To enable accurate and differentiable graph pattern matching while accounting for node attributes, the $t$ -level subtree encoding ( $t$ -SE) method is introduced for substructure encoding via $t$ -level subtree decomposition, and the optimal matching kernel (OMK) method is proposed for cross-subgraph alignment and similarity aggregation through optimal injective matching. Overall, the proposed framework achieves: 1) explicit identification of fundamental structural patterns, revealing intrinsic organizational principles of graphs; 2) learning of interpretable and high-quality representations that support traceable decision-making; and 3) superior predictive performance compared with state-of-the-art methods across different graph learning tasks and multiple datasets, for example attaining 63.67% and 63.29% accuracies on ENZYMES and Squirrel datasets, outperforming baselines by 9.50 and 14.26 percentage points, respectively.",
+   "url": "https://doi.org/10.1109/tnnls.2026.3751783",
+   "doi": "10.1109/tnnls.2026.3751783",
+   "pdf": "https://arxiv.org/pdf/2504.16360",
+   "first_seen": "2026-11-29T12:08:02+09:00"
+  },
+  "oa:W7240037728": {
+   "id": "oa:W7240037728",
+   "topic": "ai-ml",
+   "origin": "OpenAlex",
+   "title": "HetpG2M: Knowledge Distillation From Heterophilic Graph Neural Networks to MLPs for Efficient Inference",
+   "authors": [
+    "Yaogang Geng",
+    "Hong Zhi Yu",
+    "Xiaoling Wang",
+    "Guoyin Wang"
+   ],
+   "journal": "IEEE Transactions on Neural Networks and Learning Systems",
+   "date": "2026-11-26",
+   "abstract": "Heterophilic graph neural networks (heterophilic GNNs) achieve strong performance by exploiting high-order neighborhood information, but their multihop message passing incurs substantial inference latency. Graph neural network (GNN)-to-multilayer perceptron (MLP) (G2M) distillation provides an effective way to accelerate graph inference by deploying distilled MLPs instead of GNNs. However, existing G2M methods are developed primarily for homophilic settings and cannot effectively transfer the high-order structural knowledge required for heterophilic graph learning, leading to substantial performance degradation on heterophilic graphs. To address this issue, we systematically investigate the limitations of G2M distillation under heterophily and propose HetpG2M, a G2M framework tailored for efficient inference on heterophilic graphs. In particular, HetpG2M injects high-order structural information into MLP inputs through neighborhood preprocessing, enabling the student to capture heterophily-relevant structural patterns without online message passing. It further aligns teacher and student representations through cosine-similarity-driven representation distillation (CSRD), thereby transferring intermediate knowledge beyond output logits. Finally, confidence-aware dynamic weighting (CADW) adaptively balances teacher guidance and label supervision to reduce the influence of unreliable teacher predictions. Experiments on 11 homophilic and heterophilic graph benchmarks demonstrate that HetpG2M achieves state-of-the-art (SOTA) classification performance and up to a $103.9\\times $ inference speedup over the teacher GNN. The code is available at https://github.com/yuhongcqupt/HetpG2M.",
+   "url": "https://doi.org/10.1109/tnnls.2026.3751760",
+   "doi": "10.1109/tnnls.2026.3751760",
+   "pdf": "",
+   "first_seen": "2026-11-29T12:08:02+09:00"
+  },
+  "oa:W7240047361": {
+   "id": "oa:W7240047361",
+   "topic": "ai-ml",
+   "origin": "OpenAlex",
+   "title": "Bridging the Gap: Natural Images for X-Ray Diagnosis on Scarce Samples",
+   "authors": [
+    "Yao Fei Hu",
+    "Zhi-An Huang",
+    "Rui Liu",
+    "Xiaoming Xue",
+    "Jibin Wu",
+    "Yang Liu",
+    "Linqi Song",
+    "Kay Chen Tan"
+   ],
+   "journal": "IEEE Transactions on Neural Networks and Learning Systems",
+   "date": "2026-11-26",
+   "abstract": "Deep learning offers promising avenues to develop computer-aided diagnosis methods for X-rays. However, in the initial phase of new pandemics, when data collection is limited and only a small proportion of samples are annotated, the scarcity of labeled and unlabeled data may hinder the development of effective models. Despite the differences, incorporating natural images can unleash the ontological potential of visual images and enhance representation learning in X-rays. Taking this clue, this work launches the first attempt to leverage similar natural images to improve the limited labeled X-ray classification. Given the distinct conditional distributions between natural and X-ray images, we develop a joint nonnegative matrix factorization (jNMF)-based method to align them by reassigning medical labels to selected natural images. Subsequently, a contrastive learning-based domain adaptation approach is devised to leverage all unlabeled samples in bridging the cross-domain gap with a divide-and-conquer strategy. Comprehensive experiments demonstrate that the proposed framework attains competitive AUC values of 90.09% $\\pm ~4.2$ % (21.58% increase), 90.36% $\\pm ~4.1$ % (25.01% increase), and 84.33% $\\pm ~4.3$ % (18.68% increase) on COVID-19 X-ray and 76.57% $\\pm ~3.9$ % (6.02% increase), 76.25% $\\pm ~5.1$ % (7.48% increase), and 75.94% $\\pm ~4.3$ % (6.35% increase) on pneumonia X-ray in conjunction with ImageNet, CIFAR-10, and MNIST datasets, respectively, via few-shot learning. The effectiveness of key components and model interpretability is validated through various combination strategies and explainable feature representations, respectively.",
+   "url": "https://doi.org/10.1109/tnnls.2026.3755340",
+   "doi": "10.1109/tnnls.2026.3755340",
+   "pdf": "",
+   "first_seen": "2026-11-29T12:08:02+09:00"
+  },
+  "oa:W7240065840": {
+   "id": "oa:W7240065840",
+   "topic": "ai-ml",
+   "origin": "OpenAlex",
+   "title": "Distilling Video Diffusion Model to Generate 3D Scenes in One Step",
+   "authors": [
+    "Hanyang Wang",
+    "Fangfu Liu",
+    "Yiyang Liu",
+    "Jiawei Chi",
+    "Jiwen Lu",
+    "Jie Zhou",
+    "Yueqi Duan"
+   ],
+   "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "date": "2026-11-26",
+   "abstract": "Recovering 3D scenes from sparse views is a challenging task due to its inherent ill-posed problem. Recent video generative models provide a powerful prior by synthesizing 3D-consistent videos from sparse views, but remain slow and lack explicit 3D constraints, causing inefficiency and geometryinconsistent artifacts. In this paper, we propose VideoScene to distill the video diffusion model to generate 3D scenes in one step, aiming to build an efficient and effective tool to bridge the gap from video to 3D. Based on rendered videos from coarse reconstruction, we design a 3D-aware leap flow distillation with random-noise injection to leap over time-consuming redundant information and train a dynamic denoising policy network to adaptively determine the optimal leap timestep during inference. However, VideoScene still struggles to maintain spatial consistency as 3D reconstruction requires strict geometric correspondence across views, yet the highly unstructured random noise disrupts the formation of such correspondences during diffusion. To address this, we propose VideoScene++, which aims to formulate cross-view point-wise matching as an intrinsic consistency during the entire noising and denoising diffusion process. Specifically, we introduce a Noise-from-Motion (NfM) mechanism that derives data-adaptive structured noise from multi-view images based on geometric correspondences, regularizing the noise sampling within a coherent 3D space. We further present NfM-Diffusion, which predicts such geometry-aware noise during denoising to maintain consistency along the diffusion trajectory. Experiments demonstrate that our VideoScene achieves fast and high-quality 3D scene generation, while VideoScene++ further improves 3D geometric consistency, highlighting its potential as an efficient tool for future video-to-3D applications.",
+   "url": "https://doi.org/10.1109/tpami.2026.3757675",
+   "doi": "10.1109/tpami.2026.3757675",
+   "pdf": "",
+   "first_seen": "2026-11-29T12:08:02+09:00"
+  },
+  "oa:W7240086451": {
+   "id": "oa:W7240086451",
+   "topic": "ai-ml",
+   "origin": "OpenAlex",
+   "title": "Information-Shared Transformer for Efficient Image Super-Resolution",
+   "authors": [
+    "Hesong Li",
+    "Ying Fu",
+    "Debin Zhang",
+    "Xin Yuan",
+    "Yong Guo",
+    "Yulun Zhang"
+   ],
+   "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "date": "2026-11-26",
+   "abstract": "Single-image super-resolution (SR) aims to reconstruct high-resolution details from a low-resolution image. Transformer-based methods have achieved great success on SR by using self-attention operations, but the high computational complexity of the self-attention mechanism hinders their application, especially for lightweight models and high-speed applications. In this paper, we propose an efficient SR Transformer architecture, named information-shared Transformer, by increasing feature diversity and sharing channel and spatial information. Firstly, we design a channel-shared gate to enhance the efficiency of feature conversion between self-attention operations. It represents the required nonlinear mapping efficiently via a symmetric double-branch gate structure and channel information sharing. Secondly, we propose spatial-shared embedding to enhance the efficiency of feature embedding for self-attention operations. It embeds patches of different sizes into a token in different self-attention heads, thereby learning multi-scale long-distance dependencies in the image and reducing the computational complexity of self-attention operations by reducing tokens. Experimental results show that with the proposed designs, our information-shared Transformer outperforms state-of-the-art SR methods in different model sizes with higher efficiency. The code and pretrained models will be accessible.",
+   "url": "https://doi.org/10.1109/tpami.2026.3757264",
+   "doi": "10.1109/tpami.2026.3757264",
+   "pdf": "",
+   "first_seen": "2026-11-29T12:08:02+09:00"
+  },
+  "oa:W7240088457": {
+   "id": "oa:W7240088457",
+   "topic": "ai-ml",
+   "origin": "OpenAlex",
+   "title": "Consistency-Guided Selective Completion With Distribution-Aware Weighting for Incomplete Multiview Clustering",
+   "authors": [
+    "Hang Gao",
+    "Tao Liang",
+    "Cheng Liu",
+    "Zuosong Cai",
+    "Gaoyang Li",
+    "You Zhou",
+    "Ying Li",
+    "Wei Du"
+   ],
+   "journal": "IEEE Transactions on Neural Networks and Learning Systems",
+   "date": "2026-11-26",
+   "abstract": "Incomplete multiview clustering (IMVC) aims to reveal the shared clustering structures from data where some views are missing due to sensor failures or acquisition issues. Existing IMVC methods typically recover missing views without guaranteeing that the synthesized data follow the actual underlying distribution or preserve semantic alignment across views. Moreover, they also rely on uniform consistency constraints, overlooking the fact that different views may vary in distributional quality and alignment reliability. To address these issues, we propose a novel framework that combines consistency-guided selective completion with distribution-aware consistency weighting. First, each view is encoded by a variational autoencoder (VAE) to capture its latent distribution. Missing views are then imputed by sampling multiple candidates from the latent spaces of observed views and choosing only those candidates whose VAE-inferred means exhibit strong semantic agreement across views, as measured by contrastive learning. Concurrently, we evaluate distributional discrepancies between views using maximum mean discrepancy (MMD) and use these signals to adaptively weight the cross-view contrastive loss, thereby strengthening alignment where views are reliable and suppressing noisy or misaligned modalities. Extensive experiments on five benchmark datasets demonstrate strong overall clustering performance and validate the effectiveness of the proposed completion and weighting mechanisms.",
+   "url": "https://doi.org/10.1109/tnnls.2026.3752960",
+   "doi": "10.1109/tnnls.2026.3752960",
+   "pdf": "",
+   "first_seen": "2026-11-29T12:08:02+09:00"
+  },
+  "oa:W7240257786": {
+   "id": "oa:W7240257786",
+   "topic": "e-gov",
+   "origin": "OpenAlex",
+   "title": "From content to likes – how political parties’ campaign posts trigger user engagement across Facebook, Instagram and Twitter",
+   "authors": [
+    "Anders Olof Larsson",
+    "Eli Skogerbø"
+   ],
+   "journal": "Journal of Information Technology & Politics",
+   "date": "2026-11-27",
+   "abstract": "This study investigates how different content features in political campaign posts influence user engagement across Facebook, Instagram, and Twitter during Norway’s 2021 parliamentary election. Using a manual content analysis of 2197 posts from nine political parties and their leaders across the three mentioned platforms, we examine the impact of three content types – calls to action, policy topics, and populist styles – on the number of likes, a common metric of low-threshold engagement across platforms. Our results reveal platform-specific dynamics: Twitter posts with calls to action generated more likes, while populist styles were most effective on Facebook. Instagram showed mixed responses, with interaction appeals negatively affecting engagement. Policy topics generally had limited influence, with significant effects typically resulting in lower levels of likes. The findings highlight the importance of audience characteristics across platforms in shaping and executing political communication strategies. As social media evolves with shifting user behaviors and a seemingly ever-increasing number of platforms on which to campaign, understanding these dynamics is crucial for future campaign planning – as well as for future research. This study investigates how different content features in political campaign posts influence user engagement across Facebook, Instagram, and Twitter during Norway’s 2021 parliamentary election. Using a manual content analysis of 2197 posts from nine political parties and their leaders across the three mentioned platforms, we examine the impact of three content types – calls to action, policy topics, and populist styles – on the number of likes, a common metric of low-threshold engagement across platforms. Our results reveal platform-specific dynamics: Twitter posts with calls to action generated more likes, while populist styles were most effective on Facebook. Instagram showed mixed responses, with interaction appeals negatively affecting engagement. Policy topics generally had limited influence, with significant effects typically resulting in lower levels of likes. The findings highlight the importance of audience characteristics across platforms in shaping and executing political communication strategies. As social media evolves with shifting user behaviors and a seemingly ever-increasing number of platforms on which to campaign, understanding these dynamics is crucial for future campaign planning – as well as for future research.",
+   "url": "https://doi.org/10.1080/19331681.2026.2767282",
+   "doi": "10.1080/19331681.2026.2767282",
+   "pdf": "https://doi.org/10.1080/19331681.2026.2767282",
+   "first_seen": "2026-11-29T12:08:02+09:00"
+  },
+  "oa:W7240262584": {
+   "id": "oa:W7240262584",
+   "topic": "e-gov",
+   "origin": "OpenAlex",
+   "title": "Homogenising harm across realities: A comparative study of web 2.0 and XR community guidelines",
+   "authors": [
+    "Kyooeun Jang",
+    "Mike Ananny"
+   ],
+   "journal": "Internet Policy Review",
+   "date": "2026-11-26",
+   "abstract": "This research examines how and why Extended Reality (XR) and Web 2.0 social media platforms, despite their technological differences, have remarkably standardised governance frameworks in defining and categorising online harm. Comparing the community guidelines of Meta's Horizon Worlds, VRChat, Roblox, and Zepeto against Meta's Community Standards, it identifies patterns of convergence and divergence. This analysis makes three key findings: 1) inter-organisational similarities between contemporary XR and Web 2.0 platforms exist alongside platform-specific innovations in addressing immersive harms; 2) historical echoes of early Web 2.0 guidelines appear in today's XR platforms, with adaptations for embodied interactions; and 3) intra-organisational similarities between Horizon Worlds and early Meta standards are complemented by newer approaches to immersive safety. This analysis highlights complexities of transplanting Web 2.0 governance models to immersive environments and suggests the need for governance approaches addressing unique characteristics of embodied digital interactions. By examining this transitional moment during which governance standards emerge, stabilise, and potentially constrain innovation, this study offers insights for navigating divergent regulatory frameworks such as the EU's Digital Services Act and US self-regulatory approaches as they confront embodied harms that fall outside frameworks built for text, image, and video content.",
+   "url": "https://doi.org/10.14763/2026.4.2133",
+   "doi": "10.14763/2026.4.2133",
+   "pdf": "https://policyreview.info/pdf/policyreview-2026-4-2133.pdf",
+   "first_seen": "2026-11-29T12:08:02+09:00"
+  },
+  "oa:W7240235984": {
+   "id": "oa:W7240235984",
+   "topic": "e-gov",
+   "origin": "OpenAlex",
+   "title": "AI-enhanced efficiency and AI-enabled cognitive offloading in Chatbot use: Associations with school performance among adolescents and emerging adults",
+   "authors": [
+    "Christine Liebenwein",
+    "Alexandra Wölfle",
+    "Desirée Schmuck"
+   ],
+   "journal": "Telematics and Informatics",
+   "date": "2026-11-01",
+   "abstract": "The use of AI-powered chatbots has become increasingly common in students' everyday lives, yet little is known about how their integration into learning routines relates to school performance. This study examines the associations between students' chatbot use frequency, perceived AI-enhanced efficiency, perceived AI-enabled cognitive offloading, and both achieved and subjective school performance. The final sample consisted of 909 Austrian students aged 14 to 21. Structural equation modeling shows that more frequent chatbot use is associated with higher perceived AI-enhanced efficiency. However, this was neither linked to better achieved nor subjective school performance. In contrast, greater AI-enabled offloading was significantly related to poorer grades and more negative self-evaluations of school performance. Qualitative findings further contextualize these patterns by illustrating differences in motivations, chatbot uses, and evaluations associated with AI-enabled offloading. Overall, these findings point to potential risks rather than benefits associated with more frequent chatbot use in school contexts.",
+   "url": "https://doi.org/10.1016/j.tele.2026.102491",
+   "doi": "10.1016/j.tele.2026.102491",
+   "pdf": "https://doi.org/10.1016/j.tele.2026.102491",
+   "first_seen": "2026-11-29T12:08:02+09:00"
   }
  }
 }
