@@ -35282,7 +35282,7 @@
    ],
    "journal": "The American Statistician",
    "date": "2026-09-17",
-   "abstract": "In 2023, the U.S. Food and Drug Administration issued guidance for adjustment of covariates in randomized clinical trials, emphasizing its role in enhancing precision and power through prognostic baseline variables. Despite its potential, many trials underutilize this method partly due to challenges in pre-specifying optimal baseline covariates and their functional forms.We explore the potential of automated, data-adaptive methods—including stepwise regression, Lasso and flexible machine learning algorithms—for covariate adjustment, addressing the challenge of pre-specification. Our approach ensures valid and interpretable treatment effect estimates and standard errors, even when outcome models are misspecified or biased outcome predictions are used. This differs from most competing methods, which assume correctly specified models for consistent standard errors. Our estimators require cross-fitting for reliable standard error estimation, though it can be omitted when variable selection is used, provided the outcome model satisfies an ultra-sparsity assumption. As such, we arrive at simple estimators and standard errors for marginal treatment effects in randomized clinical trials (or similar studies like A/B-testing), exploiting data-adaptive predictions from prognostic baseline covariates, with little (or no) bias in finite samples even when predictions are biased.Empirical and methodological results demonstrate promise of automated covariate adjustment for improving statistical power of trial analyses.",
+   "abstract": "In 2023, the U.S. Food and Drug Administration issued guidance for adjustment of covariates in randomized clinical trials, emphasizing its role in enhancing precision and power through prognostic baseline variables. Despite its potential, many trials underutilize this method partly due to challenges in pre-specifying optimal baseline covariates and their functional forms. We explore the potential of automated, data-adaptive methods—including stepwise regression, Lasso and flexible machine learning algorithms—for covariate adjustment, addressing the challenge of pre-specification. Our approach ensures valid and interpretable treatment effect estimates and standard errors, even when outcome models are misspecified or biased outcome predictions are used. This differs from most competing methods, which assume correctly specified models for consistent standard errors. Our estimators require cross-fitting for reliable standard error estimation, though it can be omitted when variable selection is used, provided the outcome model satisfies an ultra-sparsity assumption. As such, we arrive at simple estimators and standard errors for marginal treatment effects in randomized clinical trials (or similar studies like A/B-testing), exploiting data-adaptive predictions from prognostic baseline covariates, with little (or no) bias in finite samples even when predictions are biased. Empirical and methodological results demonstrate promise of automated covariate adjustment for improving statistical power of trial analyses.",
    "url": "https://doi.org/10.1080/00031305.2026.2700237",
    "doi": "10.1080/00031305.2026.2700237",
    "pdf": "https://arxiv.org/pdf/2404.11150",
@@ -54855,7 +54855,7 @@
    ],
    "journal": "Harvard Data Science Review",
    "date": "2026-09-02",
-   "abstract": "Artificial intelligence (AI) is permeating every sector, delivering efficiency gains and innovation, but also creating new classes of risk that require explicit measurement, monitoring, and management. This article focuses on developing a conceptual blueprint for AI insurance that addresses unintended outcomes resulting directly from an AI system’s normal operation, where outputs fall within the declared scope but diverge from intended behavior. Such failures are already silently embedded in existing insurance portfolios, neither affirmatively covered nor excluded, and thus remain unpriced and unmanaged. We argue that dedicated AI insurance is necessary to quantify, price, and transfer these risks, while simultaneously embedding market-based incentives for safer and more secure AI deployment.The article makes four contributions. First, we identify the core underwriting challenges, including the lack of historical loss data, the dynamic nature of model behavior, and the systemic potential for correlated failures, and propose mechanisms including parametric triggers, usage-based coverage, and bonus-malus schemes, organizing them into a unified premium architecture. Second, we examine market structures shaping AI insurance development and highlight technical enablers supporting AI risk quantification and pricing. Third, we examine the interplay between insurance, AI model risk management, and assurance. We argue that without insurance, assurance services risk becoming box-ticking exercises, whereas underwriters, who directly bear the cost of claims, have strong incentives to demand rigorous testing, monitoring, and validation. In this way, insurers can act as guardians of AI governance, shaping standards and incentivizing trustworthy deployment. Finally, we relate AI insurance to adjacent coverage lines, such as cyber and technology errors and omissions.",
+   "abstract": "Artificial intelligence (AI) is permeating every sector, delivering efficiency gains and innovation, but also creating new classes of risk that require explicit measurement, monitoring, and management. This article focuses on developing a conceptual blueprint for AI insurance that addresses unintended outcomes resulting directly from an AI system’s normal operation, where outputs fall within the declared scope but diverge from intended behavior. Such failures are already silently embedded in existing insurance portfolios, neither affirmatively covered nor excluded, and thus remain unpriced and unmanaged. We argue that dedicated AI insurance is necessary to quantify, price, and transfer these risks, while simultaneously embedding market-based incentives for safer and more secure AI deployment. The article makes four contributions. First, we identify the core underwriting challenges, including the lack of historical loss data, the dynamic nature of model behavior, and the systemic potential for correlated failures, and propose mechanisms including parametric triggers, usage-based coverage, and bonus-malus schemes, organizing them into a unified premium architecture. Second, we examine market structures shaping AI insurance development and highlight technical enablers supporting AI risk quantification and pricing. Third, we examine the interplay between insurance, AI model risk management, and assurance. We argue that without insurance, assurance services risk becoming box-ticking exercises, whereas underwriters, who directly bear the cost of claims, have strong incentives to demand rigorous testing, monitoring, and validation. In this way, insurers can act as guardians of AI governance, shaping standards and incentivizing trustworthy deployment. Finally, we relate AI insurance to adjacent coverage lines, such as cyber and technology errors and omissions.",
    "url": "https://doi.org/10.1162/99608f92.bd811034",
    "doi": "10.1162/99608f92.bd811034",
    "pdf": "https://doi.org/10.1162/99608f92.bd811034",
@@ -79828,7 +79828,7 @@
    ],
    "journal": "Public Money & Management",
    "date": "2026-09-07",
-   "abstract": "Social acceleration and accountabilityIn an increasingly accelerated human existence plagued by information overload, an epidemic of poor mental health, and increasing concerns regarding the use of technology and artificial intelligence, the position of the human, and therefore accountability as an emotional practice of relatedness (Letiche et al., 2025;Munro, 1996;Roberts, 2012), remain uncertain.Comprehension and judgement are being rapidly reshaped by technological processes of accounting and data utilization.Preference for the rational over the emotional is increasingly evident in society, as organizations seek to maximize productivity, and subjects pursue greater utility and satisfaction 'on demand'.Charitable donation processes are not immune from such influences.The rise of online platforms such as 'JustGiving' and similar mechanisms via social media sites and online payment platforms (National Council for Voluntary Organisations, 2020) mean that donating to charities and good causes should be easier than ever (Charity Finance Group, 2022).This said, charity finances remain volatile, and motivations to donate are complex.In the UK, 50% of individuals donated to charity in 2024, down from 61% in 2016 (Charities Aid Foundation, 2025).Globally, charity donations are also under pressure, with affordability concerns, cultural motivations, and social norms all affecting donation trends (Charities Aid Foundation, 2026).For potential donors, the question of where to donate remains.Often with larger charities, the individual donor cannot bear witness to the charitable activity, nor to the organizations that they are supporting, due to lack of physical proximity.One of the proposed solutions to this issue is to provide potential donors with greater amounts of information regarding how effective their donation will be in terms of doing the most social good.The effective altruism (EA) movement is aligned with the objective of doing 'the most good' (MacAskill, 2015(MacAskill, , 2019) ) by using scarce resources as effectively as possible, with such resources often taking the form of financial donations.",
+   "abstract": "Social acceleration and accountabilityIn an increasingly accelerated human existence plagued by information overload, an epidemic of poor mental health, and increasing concerns regarding the use of technology and artificial intelligence, the position of the human, and therefore accountability as an emotional practice of relatedness (Letiche et al., 2025;Munro, 1996;Roberts, 2012), remain uncertain. Comprehension and judgement are being rapidly reshaped by technological processes of accounting and data utilization. Preference for the rational over the emotional is increasingly evident in society, as organizations seek to maximize productivity, and subjects pursue greater utility and satisfaction 'on demand'.Charitable donation processes are not immune from such influences. The rise of online platforms such as 'JustGiving' and similar mechanisms via social media sites and online payment platforms (National Council for Voluntary Organisations, 2020) mean that donating to charities and good causes should be easier than ever (Charity Finance Group, 2022). This said, charity finances remain volatile, and motivations to donate are complex. In the UK, 50% of individuals donated to charity in 2024, down from 61% in 2016 (Charities Aid Foundation, 2025). Globally, charity donations are also under pressure, with affordability concerns, cultural motivations, and social norms all affecting donation trends (Charities Aid Foundation, 2026). For potential donors, the question of where to donate remains. Often with larger charities, the individual donor cannot bear witness to the charitable activity, nor to the organizations that they are supporting, due to lack of physical proximity. One of the proposed solutions to this issue is to provide potential donors with greater amounts of information regarding how effective their donation will be in terms of doing the most social good. The effective altruism (EA) movement is aligned with the objective of doing 'the most good' (MacAskill, 2015(MacAskill, , 2019) ) by using scarce resources as effectively as possible, with such resources often taking the form of financial donations.",
    "url": "https://doi.org/10.1080/09540962.2026.2726975",
    "doi": "10.1080/09540962.2026.2726975",
    "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/09540962.2026.2726975?needAccess=true",
@@ -80559,13 +80559,13 @@
    ],
    "journal": "Journal of the American Statistical Association",
    "date": "2026-09-08",
-   "abstract": "This paper investigates federated learning for nonparametric regression under heterogeneous differential privacy (DP) constraints. Data is distributed across multiple servers with varying sample sizes and privacy budgets, with each server communicating privatized summaries to a central aggregator. Our work operates within the Federated Differential Privacy (FDP) framework, which generalizes both local and central DP frameworks.We establish the minimax optimal rates of convergence over Besov spaces and develop optimal distributed, wavelet-based estimators for both global and pointwise risk. Our estimators handle heterogeneous data distributions by addressing covariate shift through a two-stage procedure that includes private density estimation. We also derive minimax rates for density estimation under FDP and extend our regression estimators to unknown noise levels using adaptive procedures. Simulations and real data, including a heart disease dataset from four hospitals, illustrate these findings.Our results highlight the trade-offs between statistical accuracy and privacy, quantifying the compromise based on privacy budgets and the inherent loss from distributing data within this privacy framework. This analysis captures the common understanding that privacy is easier to retain in larger samples and explores the nuanced differences between pointwise and global estimation under distributed privacy constraints.",
+   "abstract": "This paper investigates federated learning for nonparametric regression under heterogeneous differential privacy (DP) constraints. Data is distributed across multiple servers with varying sample sizes and privacy budgets, with each server communicating privatized summaries to a central aggregator. Our work operates within the Federated Differential Privacy (FDP) framework, which generalizes both local and central DP frameworks. We establish the minimax optimal rates of convergence over Besov spaces and develop optimal distributed, wavelet-based estimators for both global and pointwise risk. Our estimators handle heterogeneous data distributions by addressing covariate shift through a two-stage procedure that includes private density estimation. We also derive minimax rates for density estimation under FDP and extend our regression estimators to unknown noise levels using adaptive procedures. Simulations and real data, including a heart disease dataset from four hospitals, illustrate these findings. Our results highlight the trade-offs between statistical accuracy and privacy, quantifying the compromise based on privacy budgets and the inherent loss from distributing data within this privacy framework. This analysis captures the common understanding that privacy is easier to retain in larger samples and explores the nuanced differences between pointwise and global estimation under distributed privacy constraints.",
    "url": "https://doi.org/10.1080/01621459.2026.2731119",
    "doi": "10.1080/01621459.2026.2731119",
    "pdf": "https://arxiv.org/pdf/2406.06755",
    "first_seen": "2026-09-10T09:23:52+09:00",
    "abs_tries": 0,
-   "ko_tries": 1,
+   "ko_tries": 0,
    "abstract_ko": "이 문서에서는 이질적인 DP(차등 개인 정보 보호) 제약 조건 하에서 비모수적 회귀에 대한 연합 학습을 조사합니다. 데이터는 샘플 크기와 개인 정보 보호 예산이 다양한 여러 서버에 분산되며, 각 서버는 개인화된 요약을 중앙 수집자에게 전달합니다. 우리의 작업은 로컬 및 중앙 DP 프레임워크를 모두 일반화하는 FDP(Federated Differential Privacy) 프레임워크 내에서 작동합니다. 우리는 Besov 공간에 대한 최소 최대 수렴 속도를 설정하고 글로벌 및 포인트별 위험 모두에 대한 최적의 분산 웨이블릿 기반 추정기를 개발합니다. 우리의 추정기는 개인 밀도 추정을 포함하는 2단계 절차를 통해 공변량 이동을 처리하여 이질적인 데이터 분포를 처리합니다. 또한 FDP 하에서 밀도 추정을 위한 최소 최대 비율을 도출하고 적응형 절차를 사용하여 회귀 추정기를 알 수 없는 잡음 수준으로 확장합니다. 4개 병원의 심장병 데이터 세트를 포함한 시뮬레이션과 실제 데이터는 이러한 결과를 보여줍니다. 우리의 결과는 통계적 정확성과 개인 정보 보호 간의 균형을 강조하고, 개인 정보 보호 예산을 기반으로 한 타협과 이 개인 정보 보호 프레임워크 내에서 데이터 배포로 인한 내재된 손실을 정량화합니다. 이 분석은 더 큰 샘플에서 개인 정보 보호를 유지하기가 더 쉽다는 일반적인 이해를 포착하고 분산 개인 정보 보호 제약 조건 하에서 포인트별 추정과 전역 추정 간의 미묘한 차이를 탐색합니다."
   },
   "oa:W4413777312": {
@@ -80809,7 +80809,7 @@
    "abstract": "Summary This paper develops numerical and causal interpretations of two-way fixed effects (TWFE) regressions in settings with nonbinary, nonstaggered treatments and time-varying covariates. Using the equivalence between TWFE and pooled first-difference (FD) regressions, I express the TWFE coefficient as a weighted average of FD coefficients across all horizons, clarifying how short- and long-run changes contribute to the estimate. Causal interpretation of the TWFE coefficient relies on common trends assumptions at all horizons simultaneously, whereas each FD coefficient relies on the assumption only at its own horizon. This structure opens the identifying assumptions to empirical scrutiny: I propose diagnostic procedures that assess common trends horizon by horizon, and illustrate them by reexamining TWFE estimates of minimum wage effects on employment.",
    "url": "https://doi.org/10.1093/ectj/utag030",
    "doi": "10.1093/ectj/utag030",
-   "pdf": "http://arxiv.org/pdf/2103.12374",
+   "pdf": "https://arxiv.org/pdf/2103.12374",
    "first_seen": "2026-09-10T09:23:52+09:00",
    "abs_tries": 0,
    "ko_tries": 0,
@@ -82165,7 +82165,7 @@
    ],
    "journal": "Journal of Mixed Methods Research",
    "date": "2026-09-10",
-   "abstract": "This October issue of the Journal of Mixed Methods Research (JMMR) includes an editorial, four articles, and a research note.In the editorial, Ivankova et al. (2026) discuss methodological opportunities for using mixed methods in simulation research.The authors describe several possibilities for the intersection of these two approaches, with particular emphasis on the beneficial role that mixed methods can play in improving the rigor of simulation research.The editorial concludes with several tips for simulation researchers when considering incorporating a mixed methods approach into their studies.The editorial is accompanied by a call for papers for a future JMMR special issue titled \"Mixed methods research for simulation: Methodological potential and value added.\"We invite readers of the journal with expertise in simulation research to submit papers to this special issue by April 2027.In the first article of the issue, Voss and Winters (2026), working in education and medical education, describe a theory-driven method for organizing, aggregating, and synthesizing data derived from multiple repertory grid tests.The authors show how, by grouping participants' constructs into basic themes and creating joint displays, the qualitative interview data collected in the tests can be integrated in a complementary way with the quantitative grid data from multiple participants.The method is illustrated using an exemplar study with a mixed methods convergent design to examine medical students' thinking and feelings about digital learning.This approach contributes to the mixed methods field by enabling researchers to synthesize data from multiple repertory grids with minimal loss of data.In the second article, Saedi and Amini Farsani (2026), with affiliations in foreign languages, present the findings of a review of the limitations reported in 215 empirical mixed methods articles published in the Journal of Mixed Methods research between 2007, the year in which the journal published its first issue, and 2023.",
+   "abstract": "This October issue of the Journal of Mixed Methods Research (JMMR) includes an editorial, four articles, and a research note. In the editorial, Ivankova et al. (2026) discuss methodological opportunities for using mixed methods in simulation research. The authors describe several possibilities for the intersection of these two approaches, with particular emphasis on the beneficial role that mixed methods can play in improving the rigor of simulation research. The editorial concludes with several tips for simulation researchers when considering incorporating a mixed methods approach into their studies. The editorial is accompanied by a call for papers for a future JMMR special issue titled \"Mixed methods research for simulation: Methodological potential and value added.\" We invite readers of the journal with expertise in simulation research to submit papers to this special issue by April 2027. In the first article of the issue, Voss and Winters (2026), working in education and medical education, describe a theory-driven method for organizing, aggregating, and synthesizing data derived from multiple repertory grid tests. The authors show how, by grouping participants' constructs into basic themes and creating joint displays, the qualitative interview data collected in the tests can be integrated in a complementary way with the quantitative grid data from multiple participants. The method is illustrated using an exemplar study with a mixed methods convergent design to examine medical students' thinking and feelings about digital learning. This approach contributes to the mixed methods field by enabling researchers to synthesize data from multiple repertory grids with minimal loss of data. In the second article, Saedi and Amini Farsani (2026), with affiliations in foreign languages, present the findings of a review of the limitations reported in 215 empirical mixed methods articles published in the Journal of Mixed Methods research between 2007, the year in which the journal published its first issue, and 2023.",
    "url": "https://doi.org/10.1177/15586898261490033",
    "doi": "10.1177/15586898261490033",
    "pdf": "https://journals.sagepub.com/doi/pdf/10.1177/15586898261490033?download=true",
@@ -83117,7 +83117,7 @@
    ],
    "journal": "Journal of Environmental Policy & Planning",
    "date": "2026-09-10",
-   "abstract": "Climate change is rapidly transforming landscapes, creating novel challenges for natural resource management and sustainable governance. Glacier forelands – newly exposed areas resulting from glacier retreat – have become particularly significant. Their ecosystem services enable novel land uses, requiring deliberate governance to navigate emerging synergies and trade-offs. Yet research on these areas has been dominated by the natural sciences, drawing limited attention from policy research. We combine expert interviews with legal, policy, and spatial analyses to identify the Institutional Resource Regime (IRR) that governed glacier forelands in Switzerland from 2010–2025. We extend the static IRR framing using a process justice perspective to describe the dynamism of the decision-making involved. The analysis reveals an extensive yet incoherent institutional regime: numerous sectoral laws (spatial planning, water, energy, and conservation) govern the use and protection of glacier forelands, but no integrated governance framework exists, resulting in institutional fragmentation. Process justice is challenged by limited data availability, correctability, and representativeness, as well as selective prioritization and challenges to checks and balances. The resultant governance relies on case-by-case balancing of interests and reactive, project-based decisions. Beyond Switzerland, the findings underscore that emerging landscapes need to be integrated into coherent institutional regimes under accelerating climate change.HighlightsGlacier forelands reveal governance challenges in climate-driven new landscapes.Process justice extends IRR to assess governance sustainability.Recent policy reforms reshape governance priorities in Swiss glacier forelands.Institutional incoherence leads to reactive and case-by-case decision-making.Results inform pathways for sustainable governance of emerging landscapes.",
+   "abstract": "Climate change is rapidly transforming landscapes, creating novel challenges for natural resource management and sustainable governance. Glacier forelands – newly exposed areas resulting from glacier retreat – have become particularly significant. Their ecosystem services enable novel land uses, requiring deliberate governance to navigate emerging synergies and trade-offs. Yet research on these areas has been dominated by the natural sciences, drawing limited attention from policy research. We combine expert interviews with legal, policy, and spatial analyses to identify the Institutional Resource Regime (IRR) that governed glacier forelands in Switzerland from 2010–2025. We extend the static IRR framing using a process justice perspective to describe the dynamism of the decision-making involved. The analysis reveals an extensive yet incoherent institutional regime: numerous sectoral laws (spatial planning, water, energy, and conservation) govern the use and protection of glacier forelands, but no integrated governance framework exists, resulting in institutional fragmentation. Process justice is challenged by limited data availability, correctability, and representativeness, as well as selective prioritization and challenges to checks and balances. The resultant governance relies on case-by-case balancing of interests and reactive, project-based decisions. Beyond Switzerland, the findings underscore that emerging landscapes need to be integrated into coherent institutional regimes under accelerating climate change. HighlightsGlacier forelands reveal governance challenges in climate-driven new landscapes. Process justice extends IRR to assess governance sustainability. Recent policy reforms reshape governance priorities in Swiss glacier forelands. Institutional incoherence leads to reactive and case-by-case decision-making. Results inform pathways for sustainable governance of emerging landscapes.",
    "url": "https://doi.org/10.1080/1523908x.2026.2728166",
    "doi": "10.1080/1523908x.2026.2728166",
    "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/1523908X.2026.2728166?needAccess=true",
@@ -84362,7 +84362,7 @@
    ],
    "journal": "The American Statistician",
    "date": "2026-09-14",
-   "abstract": "This paper introduces Bayesian mixed-effects models (BMM) for characterizing childhood BMI trajectories from birth to 13 years of age and proposes a Bayesian marginal posterior sampling approach to decompose BMI variance into residuals, fixed, and random effects contributions. This is one of the first studies to rigorously evaluate Fractional Polynomials (FP), Reed2 (R2), and Breakpoint (BP) models using data from three longitudinal cohorts, assessing performance based on bias, heteroskedasticity, and Bayesian goodness-of-fit.Results indicate that model choice matters, as FP and Reed2 models generally outperform BP models in capturing the complex non-linearity of BMI trajectories, with residual errors accounting for less than 10% of BMI variance. Among five likelihoods considered, the Laplace distribution provided the most robust fit. The residual correlation structures were complex and non-stationary. A normal likelihood with a stationary correlation function improved fit, but less so than an independent Laplace likelihood. Most BMI variance was explained by random effects, underscoring the importance of personalized approaches in childhood obesity.This study rigorously evaluates competing BMI trajectory models and introduces a robust BMM library that improves modeling of abnormal trajectories. These results may inform early identification of children at risk, targeted intervention selection, and intervention efficacy monitoring.",
+   "abstract": "This paper introduces Bayesian mixed-effects models (BMM) for characterizing childhood BMI trajectories from birth to 13 years of age and proposes a Bayesian marginal posterior sampling approach to decompose BMI variance into residuals, fixed, and random effects contributions. This is one of the first studies to rigorously evaluate Fractional Polynomials (FP), Reed2 (R2), and Breakpoint (BP) models using data from three longitudinal cohorts, assessing performance based on bias, heteroskedasticity, and Bayesian goodness-of-fit. Results indicate that model choice matters, as FP and Reed2 models generally outperform BP models in capturing the complex non-linearity of BMI trajectories, with residual errors accounting for less than 10% of BMI variance. Among five likelihoods considered, the Laplace distribution provided the most robust fit. The residual correlation structures were complex and non-stationary. A normal likelihood with a stationary correlation function improved fit, but less so than an independent Laplace likelihood. Most BMI variance was explained by random effects, underscoring the importance of personalized approaches in childhood obesity. This study rigorously evaluates competing BMI trajectory models and introduces a robust BMM library that improves modeling of abnormal trajectories. These results may inform early identification of children at risk, targeted intervention selection, and intervention efficacy monitoring.",
    "url": "https://doi.org/10.1080/00031305.2026.2730371",
    "doi": "10.1080/00031305.2026.2730371",
    "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/00031305.2026.2730371?needAccess=true",
@@ -87618,7 +87618,7 @@
    ],
    "journal": "Statistics and Computing",
    "date": "2026-09-18",
-   "abstract": "Biclustering is an essential unsupervised machine learning technique for simultaneouslyclustering rows and columns of a data matrix, with widespread applications in genomics, transcriptomics,and other high-dimensional omics data. Despite its importance, existing biclusteringmethods struggle to meet the demands of modern large-scale datasets. The challenges stemfrom the accumulation of noise in high-dimensional features, the limitations of non-convexoptimization formulations, and the computational complexity of identifying meaningful biclusters.These issues often result in reduced accuracy and stability as the size of the datasetincreases. To overcome these challenges, we propose Sparse Convex Biclustering (SpaCoBi), anovel method that penalizes noise during the biclustering process to improve both accuracy androbustness. By adopting a convex optimization framework and introducing a stability-basedtuning criterion, SpaCoBi achieves an optimal balance between cluster fidelity and sparsity.Comprehensive numerical studies, including simulations and an application to mouse olfactorybulb data, demonstrate that SpaCoBi significantly outperforms state-of-the-art methods inaccuracy. These results highlight SpaCoBi as a robust and efficient solution for biclustering inhigh-dimensional and large-scale datasets.",
+   "abstract": "Biclustering is an essential unsupervised machine learning technique for simultaneouslyclustering rows and columns of a data matrix, with widespread applications in genomics, transcriptomics,and other high-dimensional omics data. Despite its importance, existing biclusteringmethods struggle to meet the demands of modern large-scale datasets. The challenges stemfrom the accumulation of noise in high-dimensional features, the limitations of non-convexoptimization formulations, and the computational complexity of identifying meaningful biclusters. These issues often result in reduced accuracy and stability as the size of the datasetincreases. To overcome these challenges, we propose Sparse Convex Biclustering (SpaCoBi), anovel method that penalizes noise during the biclustering process to improve both accuracy androbustness. By adopting a convex optimization framework and introducing a stability-basedtuning criterion, SpaCoBi achieves an optimal balance between cluster fidelity and sparsity. Comprehensive numerical studies, including simulations and an application to mouse olfactorybulb data, demonstrate that SpaCoBi significantly outperforms state-of-the-art methods inaccuracy. These results highlight SpaCoBi as a robust and efficient solution for biclustering inhigh-dimensional and large-scale datasets.",
    "url": "https://doi.org/10.1007/s11222-026-10977-8",
    "doi": "10.1007/s11222-026-10977-8",
    "pdf": "https://www.researchsquare.com/article/rs-8492879/latest.pdf",
@@ -99051,7 +99051,7 @@
    ],
    "journal": "Journal of the American Statistical Association",
    "date": "2026-09-30",
-   "abstract": "The p1 model plays a fundamental role in modeling directed networks, where the reciprocal effect parameter ρ is of special interest in practice. However, due to nonlinear factors in this model, how to estimate ρ efficiently is a long-standing open problem.We tackle the problem by the cycle count approach. The challenge is, due to the nonlinear factors in the model, for any given type of generalized cycles, the expected count is a complicated function of many parameters in the model, so it is unclear how to use cycle counts to estimate ρ. However, somewhat surprisingly, we discover that, among many types of generalized cycles with the same length, we can carefully pick a pair of them such that in the ratio between the expected cycle counts of the two types, the non-linear factors cancel out nicely with each other, and as a result, the ratio equals to exp (ρ) exactly. Therefore, though the expected count of cycles of any type is not tractable, the ratio between the expected cycle counts of a (carefully chosen) pair of generalized cycles may have an utterly simple form.We study to what extent such pairs exist, and use our discovery to derive both an estimate for ρ and a testing procedure for testing ρ=ρ0. In a setting where we allow a wide range of reciprocal effects and a wide variety of network sparsity and degree heterogeneity, we show that our estimator achieves the optimal rate and our test achieves the optimal phase transition. Technically, first, motivated by what we observe on real networks, we do not want to impose strong conditions on reciprocal effects, network sparsity, and degree heterogeneity. Second, our proposed statistic is a type of U-statistic, the analysis of which involves complex combinatorics and is error-prone. For these reasons, our analysis is long and delicate.",
+   "abstract": "The p1 model plays a fundamental role in modeling directed networks, where the reciprocal effect parameter ρ is of special interest in practice. However, due to nonlinear factors in this model, how to estimate ρ efficiently is a long-standing open problem. We tackle the problem by the cycle count approach. The challenge is, due to the nonlinear factors in the model, for any given type of generalized cycles, the expected count is a complicated function of many parameters in the model, so it is unclear how to use cycle counts to estimate ρ. However, somewhat surprisingly, we discover that, among many types of generalized cycles with the same length, we can carefully pick a pair of them such that in the ratio between the expected cycle counts of the two types, the non-linear factors cancel out nicely with each other, and as a result, the ratio equals to exp (ρ) exactly. Therefore, though the expected count of cycles of any type is not tractable, the ratio between the expected cycle counts of a (carefully chosen) pair of generalized cycles may have an utterly simple form. We study to what extent such pairs exist, and use our discovery to derive both an estimate for ρ and a testing procedure for testing ρ=ρ0. In a setting where we allow a wide range of reciprocal effects and a wide variety of network sparsity and degree heterogeneity, we show that our estimator achieves the optimal rate and our test achieves the optimal phase transition. Technically, first, motivated by what we observe on real networks, we do not want to impose strong conditions on reciprocal effects, network sparsity, and degree heterogeneity. Second, our proposed statistic is a type of U-statistic, the analysis of which involves complex combinatorics and is error-prone. For these reasons, our analysis is long and delicate.",
    "url": "https://doi.org/10.1080/01621459.2026.2736314",
    "doi": "10.1080/01621459.2026.2736314",
    "pdf": "https://arxiv.org/pdf/2601.01325",
@@ -107693,7 +107693,7 @@
    ],
    "journal": "Asian Politics & Policy",
    "date": "2026-10-01",
-   "abstract": "By July 2026, the CJP had transformed anger over the NEET-UG paper-leak controversy into a wider debate about education, employment, and democratic accountability.Indian reporting generally remained close to the protest site, police operations, and party politics, whereas international outlets more often portrayed the movement as a Gen Z challenge to Prime Minister Narendra Modi and to India's democratic image.This media review compares reports, features, and commentary from the outlets specified for the review, concentrating on coverage published around the July mobilization and its immediate aftermath.The comparison is qualitative: it examines headlines, recurring sources, descriptions of protesters and police, and the political meaning attached to the ministerial resignation.Not every named outlet published a directly relevant item that could be verified; the analysis therefore uses only identifiable reports and does not treat silence as a position.The resulting pattern is not a simple Indian-versus-Western divide.Reuters and some Indian newspapers were largely procedural, while The Wire, Al Jazeera, and The Guardian used more explicitly interpretive language.Format and editorial orientation mattered as much as geography.",
+   "abstract": "By July 2026, the CJP had transformed anger over the NEET-UG paper-leak controversy into a wider debate about education, employment, and democratic accountability. Indian reporting generally remained close to the protest site, police operations, and party politics, whereas international outlets more often portrayed the movement as a Gen Z challenge to Prime Minister Narendra Modi and to India's democratic image. This media review compares reports, features, and commentary from the outlets specified for the review, concentrating on coverage published around the July mobilization and its immediate aftermath. The comparison is qualitative: it examines headlines, recurring sources, descriptions of protesters and police, and the political meaning attached to the ministerial resignation. Not every named outlet published a directly relevant item that could be verified; the analysis therefore uses only identifiable reports and does not treat silence as a position. The resulting pattern is not a simple Indian-versus-Western divide. Reuters and some Indian newspapers were largely procedural, while The Wire, Al Jazeera, and The Guardian used more explicitly interpretive language. Format and editorial orientation mattered as much as geography.",
    "url": "https://doi.org/10.1111/aspp.70104",
    "doi": "10.1111/aspp.70104",
    "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/aspp.70104",
@@ -108666,7 +108666,7 @@
    ],
    "journal": "Journal of the American Statistical Association",
    "date": "2026-10-07",
-   "abstract": "NASA’s Interstellar Boundary Explorer (IBEX) satellite collects data on energetic neutral atoms (ENAs) that can provide insight into the heliosphere boundary between our solar system and interstellar space. Using these data, scientists can construct maps of the ENA intensities (often, expressed in terms of flux) observed in all directions. The ENA flux observed in these maps is believed to come from at least two distinct sources: one source which manifests as a ribbon of concentrated ENA flux and one source (or possibly several) that results in a smoothly-varying globally-distributed flux. Each ENA source type and its corresponding ENA intensity map is of separate scientific interest.In this paper, we develop statistical algorithms for separating the total ENA intensity maps into two source-specific maps (ribbon and globally-distributed flux) and estimating corresponding uncertainty. Key advantages of the proposed method include enhanced model flexibility and improved propagation of estimation uncertainty. We evaluate the proposed methods on simulated data designed to mimic realistic data settings. We also propose new methods for estimating the center of the near-elliptical ribbon in the sky, which can be used in the future to study the location and variation of the local interstellar magnetic field.",
+   "abstract": "NASA’s Interstellar Boundary Explorer (IBEX) satellite collects data on energetic neutral atoms (ENAs) that can provide insight into the heliosphere boundary between our solar system and interstellar space. Using these data, scientists can construct maps of the ENA intensities (often, expressed in terms of flux) observed in all directions. The ENA flux observed in these maps is believed to come from at least two distinct sources: one source which manifests as a ribbon of concentrated ENA flux and one source (or possibly several) that results in a smoothly-varying globally-distributed flux. Each ENA source type and its corresponding ENA intensity map is of separate scientific interest. In this paper, we develop statistical algorithms for separating the total ENA intensity maps into two source-specific maps (ribbon and globally-distributed flux) and estimating corresponding uncertainty. Key advantages of the proposed method include enhanced model flexibility and improved propagation of estimation uncertainty. We evaluate the proposed methods on simulated data designed to mimic realistic data settings. We also propose new methods for estimating the center of the near-elliptical ribbon in the sky, which can be used in the future to study the location and variation of the local interstellar magnetic field.",
    "url": "https://doi.org/10.1080/01621459.2026.2738231",
    "doi": "10.1080/01621459.2026.2738231",
    "pdf": "https://arxiv.org/pdf/2302.03089",
@@ -113853,7 +113853,7 @@
    ],
    "journal": "Information Communication & Society",
    "date": "2026-10-09",
-   "abstract": "This paper outlines benefit recipients’ views towards the sharing of data that is collected about them when they routinely interact with social security services. Sharing this administrative data between public bodies promises to transform the delivery and evaluation of social security. However, there remains a lack of research into public attitudes, understandings, and aspirations for the sharing of this data, particularly from those whose data would be shared. Drawing on discussions from deliberative focus groups with 41 individuals, we reflect on the scope for increased data sharing to deliver improvements for recipients.While participants were aware of how their data is currently shared and how increased data sharing might have advantages, they expressed strong distrust in government agencies to manage their data and concerns about being placed in a position of increased vulnerability. We argue individuals’ views towards data sharing cannot be separated from their lived experiences of data systems – their data realities – which are often markedly different from system designers. We conclude by offering considerations against data systems re-introducing paternalistic policy, unintentionally, via automation – which we term ‘automated paternalism’.",
+   "abstract": "This paper outlines benefit recipients’ views towards the sharing of data that is collected about them when they routinely interact with social security services. Sharing this administrative data between public bodies promises to transform the delivery and evaluation of social security. However, there remains a lack of research into public attitudes, understandings, and aspirations for the sharing of this data, particularly from those whose data would be shared. Drawing on discussions from deliberative focus groups with 41 individuals, we reflect on the scope for increased data sharing to deliver improvements for recipients. While participants were aware of how their data is currently shared and how increased data sharing might have advantages, they expressed strong distrust in government agencies to manage their data and concerns about being placed in a position of increased vulnerability. We argue individuals’ views towards data sharing cannot be separated from their lived experiences of data systems – their data realities – which are often markedly different from system designers. We conclude by offering considerations against data systems re-introducing paternalistic policy, unintentionally, via automation – which we term ‘automated paternalism’.",
    "url": "https://doi.org/10.1080/1369118x.2026.2740040",
    "doi": "10.1080/1369118x.2026.2740040",
    "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/1369118X.2026.2740040?needAccess=true",
@@ -115778,7 +115778,7 @@
    ],
    "journal": "Public Money & Management",
    "date": "2026-10-13",
-   "abstract": "This article is of direct relevance to finance and education ministries, school inspection bodies, and the national agencies that fund financial education in the more than 70 countries and economies with national financial literacy strategies.Legislating curriculum time is the first and least demanding step.Two further decisions determine whether public investment delivers results:. Whether governments require counterfactual evaluation, so that resources are concentrated on interventions that demonstrably change behaviour. .Whether public bodies deploy procurement, partnerships, and regulation to shape the digital environments where children's financial habits form.",
+   "abstract": "This article is of direct relevance to finance and education ministries, school inspection bodies, and the national agencies that fund financial education in the more than 70 countries and economies with national financial literacy strategies. Legislating curriculum time is the first and least demanding step. Two further decisions determine whether public investment delivers results:. Whether governments require counterfactual evaluation, so that resources are concentrated on interventions that demonstrably change behaviour. .Whether public bodies deploy procurement, partnerships, and regulation to shape the digital environments where children's financial habits form.",
    "url": "https://doi.org/10.1080/09540962.2026.2745647",
    "doi": "10.1080/09540962.2026.2745647",
    "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/09540962.2026.2745647?needAccess=true",
@@ -116451,7 +116451,7 @@
    ],
    "journal": "Journal of Information Technology & Politics",
    "date": "2026-10-13",
-   "abstract": "When a state bans a political figure’s image, how do citizens respond? This article examines the March 2025 jailing of Istanbul Mayor Ekrem İmamoğlu – President Recep Tayyip Erdoğan’s principal challenger – and the subsequent state directive to remove his image from public spaces. Citizens responded by creating two distinct yet entangled visual archives: hand-lettered street banners photographed for social media, and AI-generated avatars that humorously reimagined his likeness online.Analyzing a cross-modal corpus of 105 protest banners and 106 AI avatars produced in the eight weeks post-arrest, this study argues these repertoires represent a single economy of visibility rather than a simple offline/online binary. Banners engage local physical audiences and achieve broader reach through digital mediation, whereas avatars are natively designed for algorithmic circulation. In both mediums, humor functions as a semiotic tool to multiply the arrested mayor’s political meaning. Notably, physical banners never explicitly name him; this signification occurs entirely on screens.While state prohibition coincided with intense visual proliferation, concurrent global trends in generative AI complicate direct causal claims. Ultimately, these findings advance scholarship on AI-mediated political imagery, platform affordances, and visual resistance within hybrid regimes.",
+   "abstract": "When a state bans a political figure’s image, how do citizens respond? This article examines the March 2025 jailing of Istanbul Mayor Ekrem İmamoğlu – President Recep Tayyip Erdoğan’s principal challenger – and the subsequent state directive to remove his image from public spaces. Citizens responded by creating two distinct yet entangled visual archives: hand-lettered street banners photographed for social media, and AI-generated avatars that humorously reimagined his likeness online. Analyzing a cross-modal corpus of 105 protest banners and 106 AI avatars produced in the eight weeks post-arrest, this study argues these repertoires represent a single economy of visibility rather than a simple offline/online binary. Banners engage local physical audiences and achieve broader reach through digital mediation, whereas avatars are natively designed for algorithmic circulation. In both mediums, humor functions as a semiotic tool to multiply the arrested mayor’s political meaning. Notably, physical banners never explicitly name him; this signification occurs entirely on screens. While state prohibition coincided with intense visual proliferation, concurrent global trends in generative AI complicate direct causal claims. Ultimately, these findings advance scholarship on AI-mediated political imagery, platform affordances, and visual resistance within hybrid regimes.",
    "url": "https://doi.org/10.1080/19331681.2026.2746485",
    "doi": "10.1080/19331681.2026.2746485",
    "pdf": "",
@@ -116741,7 +116741,7 @@
    ],
    "journal": "Journal of Policy Studies",
    "date": "2026-09-01",
-   "abstract": "What actually makes research practice-informing?A useful starting point is that practice-informing research is not simply research with a short \"evidence for practice\" or \"points for practitioners\" section added at the end.Nor does it require every study to offer a ready-made solution to a policy problem.Public administration deals with situations in which goals conflict, resources are limited, institutions constrain action, and political judgment cannot be removed from the process.In that setting, research often contributes less by telling officials exactly what to do than by helping them see the problem more clearly.Practice-informing research, then, is scholarship that begins with a recognizable problem of governing and produces knowledge that improves how public actors understand constraints, mechanisms, risks, or likely consequences of choices.That usefulness can take several forms.Some studies are diagnostic.Others are explanatory.Comparative work can show what lessons travel across settings.Evaluation can clarify the consequences.Design-oriented research can assess whether particular institutional arrangements are more workable than others.And sometimes the most valuable contribution is clarification itself.Therefore, the 'practical implication' should be much wider than \"what should managers do on Monday morning?\"A study may be highly useful even when it offers no simple recommendation.Research that shows why a certain politically attractive reform is unlikely to work, or why the same intervention produces different results, can be just as valuable as research that identifies a promising course of action.How that knowledge is produced also matters.Buick et al. (2016) show that scholar-practitioner coproduction can create stronger connections between research and practice.But such collaboration is not effortless.Coproduction in research depends on trust, a clear sense of purpose, and relationships strong enough to withstand differences in timelines and expectations.Practice-informed knowledge is therefore built through interaction.Bushouse et al. (2011) suggested that bridging academia and practice needs more than individual goodwill.It also depends on professional exchange, engaged scholarship, teaching, and academic incentive structures.If universities reward only disciplinary publication while public organizations have little time or space for sustained engagement, institutions on both sides reproduce the gap.In this sense, practice-informing research is also an orientation towards research design and contribution.That is also why practice-informing research should not be reduced to applied research.",
+   "abstract": "What actually makes research practice-informing?A useful starting point is that practice-informing research is not simply research with a short \"evidence for practice\" or \"points for practitioners\" section added at the end. Nor does it require every study to offer a ready-made solution to a policy problem. Public administration deals with situations in which goals conflict, resources are limited, institutions constrain action, and political judgment cannot be removed from the process. In that setting, research often contributes less by telling officials exactly what to do than by helping them see the problem more clearly. Practice-informing research, then, is scholarship that begins with a recognizable problem of governing and produces knowledge that improves how public actors understand constraints, mechanisms, risks, or likely consequences of choices. That usefulness can take several forms. Some studies are diagnostic. Others are explanatory. Comparative work can show what lessons travel across settings. Evaluation can clarify the consequences. Design-oriented research can assess whether particular institutional arrangements are more workable than others. And sometimes the most valuable contribution is clarification itself. Therefore, the 'practical implication' should be much wider than \"what should managers do on Monday morning?\"A study may be highly useful even when it offers no simple recommendation. Research that shows why a certain politically attractive reform is unlikely to work, or why the same intervention produces different results, can be just as valuable as research that identifies a promising course of action. How that knowledge is produced also matters. Buick et al. (2016) show that scholar-practitioner coproduction can create stronger connections between research and practice. But such collaboration is not effortless. Coproduction in research depends on trust, a clear sense of purpose, and relationships strong enough to withstand differences in timelines and expectations. Practice-informed knowledge is therefore built through interaction. Bushouse et al. (2011) suggested that bridging academia and practice needs more than individual goodwill. It also depends on professional exchange, engaged scholarship, teaching, and academic incentive structures. If universities reward only disciplinary publication while public organizations have little time or space for sustained engagement, institutions on both sides reproduce the gap. In this sense, practice-informing research is also an orientation towards research design and contribution. That is also why practice-informing research should not be reduced to applied research.",
    "url": "https://doi.org/10.52372/jps.269001",
    "doi": "10.52372/jps.269001",
    "pdf": "https://www.e-jps.org/download/download_pdf?pid=jps-41-3-1",
@@ -120684,7 +120684,7 @@
    ],
    "journal": "Statistics and Computing",
    "date": "2026-10-16",
-   "abstract": "With the development of science and technology, the massive datasets distributed across multiple machines are becoming increasingly common. Traditional statistical methods are often not feasible for analyzing large-scale datasets due to excessive computing time, memory limitations, high communication costs, and privacy concerns. In this paper, we develop a penalized communication-efficient smoothed quantile regression approach for high-dimensional and large-scale longitudinal data in a distributed computing environment. Firstly, we transform the smoothed quantile regression into a weighted least-square regression using Newton's method. Secondly, we construct a surrogate loss function based on the Taylor expansion of the proposed weighted quadratic loss. Subsequently, we derive penalized surrogate estimating equations from the penalized surrogate loss and provide algorithms for obtaining the final distributed iterated parameter estimators.Furthermore, we investigate the statistical properties of the proposed estimators under certain mild conditions. Simulation studies demonstrate that the proposed method outperforms the traditional non-distributed algorithms in terms of variable selection and parameter estimation accuracy and efficiency. Finally, we apply the method to a real dataset to illustrate its practical performance.",
+   "abstract": "With the development of science and technology, the massive datasets distributed across multiple machines are becoming increasingly common. Traditional statistical methods are often not feasible for analyzing large-scale datasets due to excessive computing time, memory limitations, high communication costs, and privacy concerns. In this paper, we develop a penalized communication-efficient smoothed quantile regression approach for high-dimensional and large-scale longitudinal data in a distributed computing environment. Firstly, we transform the smoothed quantile regression into a weighted least-square regression using Newton's method. Secondly, we construct a surrogate loss function based on the Taylor expansion of the proposed weighted quadratic loss. Subsequently, we derive penalized surrogate estimating equations from the penalized surrogate loss and provide algorithms for obtaining the final distributed iterated parameter estimators. Furthermore, we investigate the statistical properties of the proposed estimators under certain mild conditions. Simulation studies demonstrate that the proposed method outperforms the traditional non-distributed algorithms in terms of variable selection and parameter estimation accuracy and efficiency. Finally, we apply the method to a real dataset to illustrate its practical performance.",
    "url": "https://doi.org/10.1007/s11222-026-10994-7",
    "doi": "10.1007/s11222-026-10994-7",
    "pdf": "https://doi.org/10.21203/rs.3.rs-7635153/v1",
@@ -121963,7 +121963,7 @@
    ],
    "journal": "Public Management Review",
    "date": "2026-10-22",
-   "abstract": "Performance measurement for collaborative governance presents significant challenges both practically and theoretically. With the goal of refining theory grounded in empirical application, we use Emerson and Nabatchi’s Productivity Performance Matrix and their Integrative Framework for Collaborative Governance, to examine data from a five-year longitudinal comparative case study of collaborative governance regimes (CGRs) in three European cities.Our research showed that the indicators of the Productivity Performance Matrix (PPM) had significant relevance to actual performance outcomes observed in the CGRs studied, albeit with some modifications. Proposed modifications include removing the ‘participant organization’ as a distinct level of analysis in network-centred evaluations, reconceptualization of equity as ‘perceived equity’, distinguishing between internal and external legitimacy, and shifting from ‘sustainability’ to ‘systemic change’ as a performance indicator for adaptation. The refinement of performance indicators and the improved conceptual coherence between the PPM and the Integrative Framework are the primary contributions of this work.",
+   "abstract": "Performance measurement for collaborative governance presents significant challenges both practically and theoretically. With the goal of refining theory grounded in empirical application, we use Emerson and Nabatchi’s Productivity Performance Matrix and their Integrative Framework for Collaborative Governance, to examine data from a five-year longitudinal comparative case study of collaborative governance regimes (CGRs) in three European cities. Our research showed that the indicators of the Productivity Performance Matrix (PPM) had significant relevance to actual performance outcomes observed in the CGRs studied, albeit with some modifications. Proposed modifications include removing the ‘participant organization’ as a distinct level of analysis in network-centred evaluations, reconceptualization of equity as ‘perceived equity’, distinguishing between internal and external legitimacy, and shifting from ‘sustainability’ to ‘systemic change’ as a performance indicator for adaptation. The refinement of performance indicators and the improved conceptual coherence between the PPM and the Integrative Framework are the primary contributions of this work.",
    "url": "https://doi.org/10.1080/14719037.2026.2738181",
    "doi": "10.1080/14719037.2026.2738181",
    "pdf": "",
@@ -124487,7 +124487,7 @@
    ],
    "journal": "Biometrika",
    "date": "2026-10-23",
-   "abstract": "We consider nonparametric estimation of the nonstationary density of streaming data collected continuously over time. Those types of data are often available only for a limited time after being observed, for example due to storage or data privacy constraints. Therefore, analyzing them requires dynamic approaches that do not require repeated access to past data. A suitable iterative kernel estimator of nonstationary densities has been developed by Rutkowski (1989); it requires choosing important tuning parameters each time a new observation arises, for which no adequate practical selection criterion has been developed yet.We propose a data-driven dynamic selection of those parameters, which can be implemented iteratively and requires only sequential access to consecutive blocks of the most recent data. To choose the sizes of the blocks, we propose a theoretically founded approach based on properties of cross-validation criteria. We illustrate the broader potential of our ideas by suggesting a dynamic blockwise practical implementation of another kernel estimator of nonstationary densities developed by Hall et al. (2006).We apply our technique to simulated data and to light curve data from the NASA Kepler mission.",
+   "abstract": "We consider nonparametric estimation of the nonstationary density of streaming data collected continuously over time. Those types of data are often available only for a limited time after being observed, for example due to storage or data privacy constraints. Therefore, analyzing them requires dynamic approaches that do not require repeated access to past data. A suitable iterative kernel estimator of nonstationary densities has been developed by Rutkowski (1989); it requires choosing important tuning parameters each time a new observation arises, for which no adequate practical selection criterion has been developed yet. We propose a data-driven dynamic selection of those parameters, which can be implemented iteratively and requires only sequential access to consecutive blocks of the most recent data. To choose the sizes of the blocks, we propose a theoretically founded approach based on properties of cross-validation criteria. We illustrate the broader potential of our ideas by suggesting a dynamic blockwise practical implementation of another kernel estimator of nonstationary densities developed by Hall et al. (2006). We apply our technique to simulated data and to light curve data from the NASA Kepler mission.",
    "url": "https://doi.org/10.1093/biomet/asag065",
    "doi": "10.1093/biomet/asag065",
    "pdf": "https://academic.oup.com/biomet/advance-article-pdf/doi/10.1093/biomet/asag065/72423339/asag065.pdf",
@@ -126930,7 +126930,7 @@
    ],
    "journal": "Biometrika",
    "date": "2026-10-27",
-   "abstract": "We propose a novel test for assessing partial effects in Fréchet regression on the Bures-Wasserstein manifold. Under the null hypothesis, we show that the statistic admits a degenerate V-statistic approximation whose limiting distribution is aweighted mixture of chi-squared random variables, with weights determined by the eigenvalues of an integral operator associated with a reproducing kernel Hilbert space (RKHS) kernel. We establish the asymptotic validity and consistency of the proposed test. Its finite-sample performance is examined through simulation studies.We apply the proposed test to study the effect of age, while controlling for other covariates, on gene co-expression structure in single-cell data.",
+   "abstract": "We propose a novel test for assessing partial effects in Fréchet regression on the Bures-Wasserstein manifold. Under the null hypothesis, we show that the statistic admits a degenerate V-statistic approximation whose limiting distribution is aweighted mixture of chi-squared random variables, with weights determined by the eigenvalues of an integral operator associated with a reproducing kernel Hilbert space (RKHS) kernel. We establish the asymptotic validity and consistency of the proposed test. Its finite-sample performance is examined through simulation studies. We apply the proposed test to study the effect of age, while controlling for other covariates, on gene co-expression structure in single-cell data.",
    "url": "https://doi.org/10.1093/biomet/asag064",
    "doi": "10.1093/biomet/asag064",
    "pdf": "https://arxiv.org/pdf/2506.23487",
@@ -128600,7 +128600,7 @@
    ],
    "journal": "Harvard Data Science Review",
    "date": "2026-10-29",
-   "abstract": "Editor-in-Chiefʼs Note: Since its debut in 2020, the Recreations in Randomness column has invited readers to discover data science in activities they already enjoy-or would like to explore-from cooking and sports to poetry and art.These familiar pursuits offer fertile ground for examining unfamiliar questions about data, uncertainty, prediction, and inference.Put simply, the aim is to take both learning and enjoyment seriously.I am delighted to welcome Stephanie Kovalchik as co-editor alongside Mark Glickman, my colleague, who gave this column both its fitting title and its life in 2020.As their invitation below makes clear, the possibilities continue to expand, especially as AI becomes a companion in our recreational lives.But a companion can also change the game, sometimes literally.If an algorithm helps us choose our next book, compose a song, or perfect a strategy, have we enriched the experience or outsourced part of what made it enjoyable?And who gets to decide what counts as ʻbetterʼ when the objective is pleasure?Such questions deserve both quantitative care and a playful spirit.Alongside Mark and Stephanie, I particularly encourage essays that introduce readers to the intellectual pleasures of recreational practices beyond their own cultural settings.A favorite pastime may be the starting point; the path of discovery may lead to a deeper appreciation of how we measure, reason, and create.Along the way, recreation may become creation: even a humanoid robotʼs comical running style, as seen during the 2026 World Humanoid Games in Beijing, might inspire us to ponder why such an awkward-looking stride could be a very efficient one.In a nutshell, I hope you will join Mark and Stephanie in showing how much there is to learn when we take pleasure seriously.",
+   "abstract": "Editor-in-Chiefʼs Note: Since its debut in 2020, the Recreations in Randomness column has invited readers to discover data science in activities they already enjoy-or would like to explore-from cooking and sports to poetry and art. These familiar pursuits offer fertile ground for examining unfamiliar questions about data, uncertainty, prediction, and inference. Put simply, the aim is to take both learning and enjoyment seriously.I am delighted to welcome Stephanie Kovalchik as co-editor alongside Mark Glickman, my colleague, who gave this column both its fitting title and its life in 2020. As their invitation below makes clear, the possibilities continue to expand, especially as AI becomes a companion in our recreational lives. But a companion can also change the game, sometimes literally. If an algorithm helps us choose our next book, compose a song, or perfect a strategy, have we enriched the experience or outsourced part of what made it enjoyable? And who gets to decide what counts as ʻbetterʼ when the objective is pleasure? Such questions deserve both quantitative care and a playful spirit. Alongside Mark and Stephanie, I particularly encourage essays that introduce readers to the intellectual pleasures of recreational practices beyond their own cultural settings.A favorite pastime may be the starting point; the path of discovery may lead to a deeper appreciation of how we measure, reason, and create. Along the way, recreation may become creation: even a humanoid robotʼs comical running style, as seen during the 2026 World Humanoid Games in Beijing, might inspire us to ponder why such an awkward-looking stride could be a very efficient one. In a nutshell, I hope you will join Mark and Stephanie in showing how much there is to learn when we take pleasure seriously.",
    "url": "https://doi.org/10.1162/99608f92.5965bffd",
    "doi": "10.1162/99608f92.5965bffd",
    "pdf": "https://hdsr.mitpress.mit.edu/pub/kjsnziws/download/pdf",
@@ -128645,7 +128645,7 @@
    ],
    "journal": "Harvard Data Science Review",
    "date": "2026-10-29",
-   "abstract": "Column Editorʼs Note: As organizations move AI and analytical systems from pilots into daily operations, much of the risk shifts from model design to the data those systems depend on every time they run.In this Active Industrial Learning column article, Haluk Demirkan draws on decades of enterprise experience to show what this means for leaders: the questions they should be asking their teams, how to decide when a system should keep running and when it should stop, and why governance works best when it starts small and is built into the delivery from day one.",
+   "abstract": "Column Editorʼs Note: As organizations move AI and analytical systems from pilots into daily operations, much of the risk shifts from model design to the data those systems depend on every time they run. In this Active Industrial Learning column article, Haluk Demirkan draws on decades of enterprise experience to show what this means for leaders: the questions they should be asking their teams, how to decide when a system should keep running and when it should stop, and why governance works best when it starts small and is built into the delivery from day one.",
    "url": "https://doi.org/10.1162/99608f92.00493df3",
    "doi": "10.1162/99608f92.00493df3",
    "pdf": "https://hdsr.mitpress.mit.edu/pub/vb62ll36/download/pdf",
@@ -132526,7 +132526,7 @@
    ],
    "journal": "Health Economics Policy and Law",
    "date": "2026-11-04",
-   "abstract": "Private for-profit providers and internationally operating financial investors are gaining influence in health systems around the world.Governments of tax-funded national systems (NHS) and social health insurance systems have historically been reluctant to let for-profit actors operate within them.Many now welcome private equity (PE), venture capital and institutional investors as sources of capital and as providers of rapid solutions to pressing policy concerns such as workforce shortages.Examples include the role of private providers in addressing long waiting lists for hospital or nursing home care, and the development of digital infrastructure for technologyenabled home care.Proponents argue that private capital fills funding gaps that public budgets cannot.Critics point to the risks for costs, quality, and system stability and ask how the interests of patients and healthcare workers can be placed above, or at least alongside, those of shareholders.To gain an understanding of how for-profit providers and financial investors operate within domestic health systems and across national borders, we organised a workshop with the Commonwealth Fund of New York and the Health Policy and Management Department at Columbia University in New York City in May 2025.European observers often regard the United States (US) as the birthplace of healthcare capitalism and look across the Atlantic for evidence on what financial ownership does to health outcomes and expenditure.Yet the rapid entry and consolidation of financial actors is an evolving policy challenge in the US too, with many unknowns, not least because financial (trans)actions are fast moving and volatile.American policy experts and scholars, in turn, look to Europe for regulatory strategies.The workshop brought policy experts, clinicians, and PE representatives together with a large group of international scholars, and we invited participants to write comparative papers on the role of for-profit providers and financial investors across health systems.Several of the resulting author teams had never written together, and some had not met before the workshop.The collaborations produced informed and searching debate, and this special issue of Health Economics Policy and Law publishes the results.Alongside perspective articles and research papers, the issue includes a paper based on an expert panel we hosted in July 2026, in which Professor David Blumenthal, Professor Erin Fuse Brown, and Rob Coppedge discussed how financial actors are gaining ground in US healthcare, how this affects traditional, profession-based arrangements for organising care, and where the opportunities for regulation lie.The full panel discussion is available on the website of Health Economics Policy and Law.",
+   "abstract": "Private for-profit providers and internationally operating financial investors are gaining influence in health systems around the world. Governments of tax-funded national systems (NHS) and social health insurance systems have historically been reluctant to let for-profit actors operate within them. Many now welcome private equity (PE), venture capital and institutional investors as sources of capital and as providers of rapid solutions to pressing policy concerns such as workforce shortages. Examples include the role of private providers in addressing long waiting lists for hospital or nursing home care, and the development of digital infrastructure for technologyenabled home care. Proponents argue that private capital fills funding gaps that public budgets cannot. Critics point to the risks for costs, quality, and system stability and ask how the interests of patients and healthcare workers can be placed above, or at least alongside, those of shareholders. To gain an understanding of how for-profit providers and financial investors operate within domestic health systems and across national borders, we organised a workshop with the Commonwealth Fund of New York and the Health Policy and Management Department at Columbia University in New York City in May 2025. European observers often regard the United States (US) as the birthplace of healthcare capitalism and look across the Atlantic for evidence on what financial ownership does to health outcomes and expenditure. Yet the rapid entry and consolidation of financial actors is an evolving policy challenge in the US too, with many unknowns, not least because financial (trans)actions are fast moving and volatile. American policy experts and scholars, in turn, look to Europe for regulatory strategies. The workshop brought policy experts, clinicians, and PE representatives together with a large group of international scholars, and we invited participants to write comparative papers on the role of for-profit providers and financial investors across health systems. Several of the resulting author teams had never written together, and some had not met before the workshop. The collaborations produced informed and searching debate, and this special issue of Health Economics Policy and Law publishes the results. Alongside perspective articles and research papers, the issue includes a paper based on an expert panel we hosted in July 2026, in which Professor David Blumenthal, Professor Erin Fuse Brown, and Rob Coppedge discussed how financial actors are gaining ground in US healthcare, how this affects traditional, profession-based arrangements for organising care, and where the opportunities for regulation lie. The full panel discussion is available on the website of Health Economics Policy and Law.",
    "url": "https://doi.org/10.1017/s1744133126100814",
    "doi": "10.1017/s1744133126100814",
    "pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/498094F19CD542E5112E125ED90F351A/S1744133126100814a.pdf/div-class-title-financial-investors-and-for-profit-providers-as-new-players-in-global-healthcare-the-politics-and-practices-of-health-system-financialisation-div.pdf",
@@ -133862,7 +133862,7 @@
    ],
    "journal": "Journal of Computational and Graphical Statistics",
    "date": "2026-11-05",
-   "abstract": "Hidden Markov models (HMMs) are powerful tools for analyzing time series data that depend on discrete underlying but unobserved states. As such, they have gained prominence across numerous empirical disciplines, in particular ecology, medicine, and economics. However, the increasing complexity of empirical data is often accompanied by additional latent structure such as spatial effects, temporal trends, or measurement perturbations. Gaussian fields provide an attractive building block for incorporating such structured latent variation into HMMs.Fast inference methods for Gaussian fields have emerged through the stochastic partial differential equation (SPDE) approach. Due to their sparse representation, these integrate well with novel frequentist estimation methods for random-effects models via the use of automatic differentiation and the Laplace approximation. Scaling to high dimensions requires tools such as (R)TMB to exploit sparsity in the Hessian w.r.t. the latent variables — a property satisfied by SPDE fields but violated by the HMM likelihood. We present a modified forward algorithm to compute the HMM likelihood, constructing sparsity in the Hessian and consequently enabling fast and scalable inference.We demonstrate the practical feasibility and the usefulness through simulations and two case studies exploring the detection of stellar flares as well as modeling the movement of lions.",
+   "abstract": "Hidden Markov models (HMMs) are powerful tools for analyzing time series data that depend on discrete underlying but unobserved states. As such, they have gained prominence across numerous empirical disciplines, in particular ecology, medicine, and economics. However, the increasing complexity of empirical data is often accompanied by additional latent structure such as spatial effects, temporal trends, or measurement perturbations. Gaussian fields provide an attractive building block for incorporating such structured latent variation into HMMs.Fast inference methods for Gaussian fields have emerged through the stochastic partial differential equation (SPDE) approach. Due to their sparse representation, these integrate well with novel frequentist estimation methods for random-effects models via the use of automatic differentiation and the Laplace approximation. Scaling to high dimensions requires tools such as (R)TMB to exploit sparsity in the Hessian w.r.t. the latent variables — a property satisfied by SPDE fields but violated by the HMM likelihood. We present a modified forward algorithm to compute the HMM likelihood, constructing sparsity in the Hessian and consequently enabling fast and scalable inference. We demonstrate the practical feasibility and the usefulness through simulations and two case studies exploring the detection of stellar flares as well as modeling the movement of lions.",
    "url": "https://doi.org/10.1080/10618600.2026.2760482",
    "doi": "10.1080/10618600.2026.2760482",
    "pdf": "https://arxiv.org/pdf/2603.17469",
@@ -137385,7 +137385,7 @@
    ],
    "journal": "Journal of European Public Policy",
    "date": "2026-11-12",
-   "abstract": "",
+   "abstract": "Climate institutions, including climate laws and advisory bodies, have proliferated globally. But do they matter? Existing work either analyses quantitatively how these institutions correlate with policy outcomes, like stringency or emissions reductions, or qualitatively examines a single type of institution. Neither strand provides tools to systematically identify, analyse, and compare the effects of these institutions on the policymaking process itself. We therefore develop a framework which provides replicable criteria to identify climate institutions and traces how institutions' formal functions interact with country-specific moderating variables to address strategic challenges in climate policymaking. Applying the framework to qualitatively compare climate institutions in Germany, the United Kingdom, Sweden, and Australia, we show they support agenda-setting, increase transparency, signal commitment, and hold governments accountable. By conceptualising a new class of effects, we show how climate institutions can matter and provide a tool for comparative analysis of meso-level institutions.",
    "url": "https://doi.org/10.1080/13501763.2026.2753463",
    "doi": "10.1080/13501763.2026.2753463",
    "pdf": "https://doi.org/10.1080/13501763.2026.2753463",
@@ -138303,7 +138303,7 @@
    ],
    "journal": "AI Magazine",
    "date": "2026-11-13",
-   "abstract": "What distinguishes a cat that climbs a cabinet and turns a doorknob to exit a room from your favorite large language model (LLM) chatbot or agent?The cat possesses an intuitive understanding of physical laws-gravity, friction, its own body dynamics-and can plan and execute a sequence of actions without explicit instruction or prior training on that specific task.In contrast, an LLM chatbot generates responses token by token, trained on vast symbolic datasets but lacking three abilities: (1) an understanding of the physical world, (2) an ability to predict the consequences of its own actions, (3) an ability to plan a sequence of actions to accomplish a particular task.Future advanced machine intelligence must integrate the cat's embodied reasoning capabilities alongside the linguistic proficiency of current models.This paper argues that scaling token-generative architectures alone will not deliver the next AI revolution.Instead, progress requires a fundamental shift toward world models: Learned internal representations that encode the state of the environment, predict the outcomes of potential actions, and enable planning under explicit objectives and constraints.Contemporary AI systems remain surprisingly limited in the kinds of intelligence that humans and animals demonstrate effortlessly in physical settings (LeCun, 2022).Moreover, this worldmodel paradigm must extend to human-facing agents that comprehend users' knowledge, beliefs, goals, and social contexts (Fung et al., 2025).",
+   "abstract": "What distinguishes a cat that climbs a cabinet and turns a doorknob to exit a room from your favorite large language model (LLM) chatbot or agent? The cat possesses an intuitive understanding of physical laws-gravity, friction, its own body dynamics-and can plan and execute a sequence of actions without explicit instruction or prior training on that specific task. In contrast, an LLM chatbot generates responses token by token, trained on vast symbolic datasets but lacking three abilities: (1) an understanding of the physical world, (2) an ability to predict the consequences of its own actions, (3) an ability to plan a sequence of actions to accomplish a particular task. Future advanced machine intelligence must integrate the cat's embodied reasoning capabilities alongside the linguistic proficiency of current models. This paper argues that scaling token-generative architectures alone will not deliver the next AI revolution. Instead, progress requires a fundamental shift toward world models: Learned internal representations that encode the state of the environment, predict the outcomes of potential actions, and enable planning under explicit objectives and constraints. Contemporary AI systems remain surprisingly limited in the kinds of intelligence that humans and animals demonstrate effortlessly in physical settings (LeCun, 2022). Moreover, this worldmodel paradigm must extend to human-facing agents that comprehend users' knowledge, beliefs, goals, and social contexts (Fung et al., 2025).",
    "url": "https://doi.org/10.1002/aaai.70110",
    "doi": "10.1002/aaai.70110",
    "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aaai.70110",
@@ -141909,7 +141909,7 @@
    ],
    "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
    "date": "2026-10-15",
-   "abstract": "We propose Self-MAR, a self-supervised paradigm for water-related optical image enhancement that enables input-only restoration via the proposed VAR-inspired Multi-stage AutoRegressive model, in which each restoration stage is conditioned on the preceding restored state. The intricate interactions between light and the water medium introduce residual degradations that are difficult to model explicitly, thereby limiting the effectiveness of existing methods that rely heavily on synthetic data or sparse annotations. Furthermore, acquiring paired ground-truth data in real underwater environments remains challenging, giving rise to the triangular dilemma in underwater image enhancement (UIE). To address these issues, Self-MAR incorporates three key components: 1) We design a multi-stage, coarse-to-fine reconstruction architecture that progressively recovers image structure and suppresses content-coupled underwater object residuals (ORs) at different resolutions, transforming OR removal into structure-aware controllable image generation. 2) We construct an asymmetric phase-amplitude interaction that combines the structural phase of the current observation with the corrected spectral-energy distribution of the preceding restoration estimate. This interaction preserves spatial organization during stage-wise upsampling and propagates corrected color-energy statistics from coarse to fine. 3) We propose the Churning constraint mechanism to preserve the original perceptual features of the input image and prevent semantic drift during the self-supervised training process. Self-MAR derives supervision targets from the inputs themselves: underwater inputs generate OR-removal targets, while in-air inputs generate structural self-reconstruction targets from their own content.Extensive experiments demonstrate competitive full-reference restoration quality, leading performance across complementary no-reference metrics (UIQM, UCIQE, NIQE, and URANKER), efficient inference, and consistent performance across UIEB C60, UCCS, U45, and Z700. Downstream evaluation on SeaThru-D1 further shows the lowest combined depth-consistency error among thecompared state-of-the-art enhancement methods.",
+   "abstract": "We propose Self-MAR, a self-supervised paradigm for water-related optical image enhancement that enables input-only restoration via the proposed VAR-inspired Multi-stage AutoRegressive model, in which each restoration stage is conditioned on the preceding restored state. The intricate interactions between light and the water medium introduce residual degradations that are difficult to model explicitly, thereby limiting the effectiveness of existing methods that rely heavily on synthetic data or sparse annotations. Furthermore, acquiring paired ground-truth data in real underwater environments remains challenging, giving rise to the triangular dilemma in underwater image enhancement (UIE). To address these issues, Self-MAR incorporates three key components: 1) We design a multi-stage, coarse-to-fine reconstruction architecture that progressively recovers image structure and suppresses content-coupled underwater object residuals (ORs) at different resolutions, transforming OR removal into structure-aware controllable image generation. 2) We construct an asymmetric phase-amplitude interaction that combines the structural phase of the current observation with the corrected spectral-energy distribution of the preceding restoration estimate. This interaction preserves spatial organization during stage-wise upsampling and propagates corrected color-energy statistics from coarse to fine. 3) We propose the Churning constraint mechanism to preserve the original perceptual features of the input image and prevent semantic drift during the self-supervised training process. Self-MAR derives supervision targets from the inputs themselves: underwater inputs generate OR-removal targets, while in-air inputs generate structural self-reconstruction targets from their own content. Extensive experiments demonstrate competitive full-reference restoration quality, leading performance across complementary no-reference metrics (UIQM, UCIQE, NIQE, and URANKER), efficient inference, and consistent performance across UIEB C60, UCCS, U45, and Z700. Downstream evaluation on SeaThru-D1 further shows the lowest combined depth-consistency error among thecompared state-of-the-art enhancement methods.",
    "url": "https://doi.org/10.1109/tpami.2026.3744172",
    "doi": "10.1109/tpami.2026.3744172",
    "pdf": "",
@@ -150196,7 +150196,7 @@
    "authors": [
     "Rodrigo Lagos",
     "Sergio E. Chaigneau",
-    "Enrique Canessa",
+    "Enrique C. Canessa",
     "Felipe Diego Toro-Hernández",
     "Anny Bontempo",
     "Maria Teresa Carthery‐Goulart",
@@ -151079,7 +151079,7 @@
    "abstract": "We study the wellbeing returns from volunteering in England's National Health Service (NHS) Volunteer Responders, set up in response to Covid-19. Using linked survey and administrative data, we exploit the oversubscription of volunteers and the random allocation of tasks via an app to establish causality. Volunteers show stronger wellbeing and feelings of belongingness and connectedness to their local area. Welfare analyses suggest that the benefits of the program substantially exceeded its costs. We are the first to study the welfare effects of a nationwide volunteering program. Our findings show that prosocial behavor improves personal wellbeing as well as social welfare.",
    "url": "https://doi.org/10.1162/rest_a_01533",
    "doi": "10.1162/rest_a_01533",
-   "pdf": "http://eprints.lse.ac.uk/126209/1/20240630_Manuscript_Revised_v3_CKRE.pdf",
+   "pdf": "https://eprints.lse.ac.uk/126209/1/20240630_Manuscript_Revised_v3_CKRE.pdf",
    "first_seen": "2026-11-21T12:19:48+09:00",
    "abs_tries": 0,
    "ko_tries": 1,
@@ -151559,7 +151559,7 @@
    "abstract": "We derive a new powerful, simple test for mediation. Testing for mediation is empirically important and the no-mediation hypothesis H0:θ1θ2=0 poses a theoretical problem, nonregular at the origin, where standard tests have extremely low rejection probabilities. We prove that a similar test only exists if 1/α∈N. It is unique, but with unfortunate properties. An innovative varying-g method is introduced to derive a nearly similar test, gopt, with power close to the envelope without these undesirable properties, and a second, less similar test, g1.2, with more empirical appeal. Results are illustrated in an educational setting.",
    "url": "https://doi.org/10.1162/rest_a_01465",
    "doi": "10.1162/rest_a_01465",
-   "pdf": "http://arxiv.org/pdf/2012.11342",
+   "pdf": "https://arxiv.org/pdf/2012.11342",
    "first_seen": "2026-11-21T12:19:48+09:00",
    "abs_tries": 0,
    "ko_tries": 0,
@@ -153620,7 +153620,7 @@
    ],
    "journal": "AI Magazine",
    "date": "2026-11-19",
-   "abstract": "I first had the privilege of spending time with Daniel Kahneman at the 2017 Asilomar AI conference organized by the Future of Life Institute (Future of Life Institute, 2017b).We immediately liked each other and spent a great deal of time discussing AI and human intelligence.The location itself was deeply symbolic.Asilomar had previously hosted the historic 1975 conference at which genomic researchers gathered to discuss the risks of recombinant DNA technologies and agreed on limits and safeguards for experimentation (Berg et al., 1975).In 2017, AI researchers, entrepreneurs, philosophers, and policymakers met there to debate the future of AI and its implications for human-This is an open access article under the terms of the Creative",
+   "abstract": "I first had the privilege of spending time with Daniel Kahneman at the 2017 Asilomar AI conference organized by the Future of Life Institute (Future of Life Institute, 2017b). We immediately liked each other and spent a great deal of time discussing AI and human intelligence. The location itself was deeply symbolic. Asilomar had previously hosted the historic 1975 conference at which genomic researchers gathered to discuss the risks of recombinant DNA technologies and agreed on limits and safeguards for experimentation (Berg et al., 1975). In 2017, AI researchers, entrepreneurs, philosophers, and policymakers met there to debate the future of AI and its implications for human-This is an open access article under the terms of the Creative",
    "url": "https://doi.org/10.1002/aaai.70103",
    "doi": "10.1002/aaai.70103",
    "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aaai.70103",
@@ -156989,7 +156989,7 @@
    "doi": "10.1007/s11135-026-03248-1",
    "pdf": "",
    "first_seen": "2026-11-28T13:03:17+09:00",
-   "abs_tries": 2,
+   "abs_tries": 3,
    "ko_tries": 0
   },
   "oa:W7240073888": {
@@ -157251,7 +157251,7 @@
    "doi": "10.1007/s42001-026-00514-y",
    "pdf": "",
    "first_seen": "2026-11-28T13:03:17+09:00",
-   "abs_tries": 2,
+   "abs_tries": 3,
    "ko_tries": 0
   },
   "oa:W7240039929": {
@@ -157293,7 +157293,7 @@
    "doi": "10.1007/s43681-026-01491-8",
    "pdf": "",
    "first_seen": "2026-11-28T13:03:17+09:00",
-   "abs_tries": 2,
+   "abs_tries": 3,
    "ko_tries": 0
   },
   "oa:W7240046738": {
@@ -157312,7 +157312,7 @@
    "doi": "10.1007/s42001-026-00504-0",
    "pdf": "",
    "first_seen": "2026-11-28T13:03:17+09:00",
-   "abs_tries": 2,
+   "abs_tries": 3,
    "ko_tries": 0
   },
   "oa:W7240055230": {
@@ -157370,7 +157370,7 @@
    "doi": "10.1007/s42001-026-00511-1",
    "pdf": "",
    "first_seen": "2026-11-28T13:03:17+09:00",
-   "abs_tries": 2,
+   "abs_tries": 3,
    "ko_tries": 0
   },
   "oa:W7240092343": {
@@ -157754,7 +157754,7 @@
    "doi": "10.1016/j.telpol.2026.103359",
    "pdf": "",
    "first_seen": "2026-11-28T13:03:17+09:00",
-   "abs_tries": 2,
+   "abs_tries": 3,
    "ko_tries": 0
   },
   "oa:W7240068831": {
@@ -157936,9 +157936,10 @@
    "abstract": "Policy Points Harm reduction is a set of policies, programs, and practices that reduce the health and social harms of drug use without requiring abstinence as a prerequisite for receiving services. This analysis traces federal executive‐branch support for harm reduction across several decades and shows how that support has shifted with changes in party control. The findings show that federal backing for harm reduction has followed party lines more closely than it has followed the evidence base. Recognizing and sustaining evidence‐based harm reduction services as a core public health strategy, not a partisan issue, will be needed to achieve lasting reductions in preventable drug‐related harms. Context Harm reduction services such as syringe services programs, naloxone distribution, and fentanyl test strips are backed by substantial evidence yet remain politically contested in the United States. Methods We compare how Democratic and Republican administrations have described and funded harm reduction, using content analysis of executive branch documents from 1989 to 2026. The corpus includes National Drug Control Strategy and budget documents; press releases from the White House, the Office of National Drug Control Policy (ONDCP), Drug Enforcement Administration (DEA), Substance Abuse and Mental Health Services Administration (SAMHSA), Centers for Disease Control and Prevention (CDC), and the Secretary of Health and Human Services (HHS); Federal Register executive documents; and grant obligations from USAspending.gov. Findings The phrase harm reduction entered federal discourse as a pejorative under the Clinton and George W. Bush administrations. Under the Obama administration (2009‐2016), harm reduction practices expanded rhetorically and fiscally (though without explicit use of the harm reduction label) and audited grant obligations mentioning harm reduction terms averaged $4.8 million per year over FY2010‐FY2016. Under the Biden administration (2021‐2024), harm reduction became an explicit overdose prevention framework, and obligations mentioning harm reduction terms reached $2.0 billion per year by FY2024. The second Trump administration (2025 to present) has removed the phrase from executive documents or used it disparagingly and restricted harm reduction grants by executive action; although appropriations held near FY2024 levels, obligations fell 48% in FY2025. Naloxone is a partial exception to this pattern in having attained bipartisan adoption. The partisan gap in mentions is far smaller for naloxone than for other terms, and in FY2025, obligations mentioning only naloxone rose 13% while those mentioning only other terms fell 36%. Conclusions Federal support for harm reduction varies with partisan executive control. When support contracts, sustaining these services falls to state and local health departments and community organizations that may lack the capacity to absorb them.",
    "url": "https://doi.org/10.1111/1468-0009.70140",
    "doi": "10.1111/1468-0009.70140",
-   "pdf": "",
+   "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1468-0009.70140",
    "first_seen": "2026-11-29T12:08:02+09:00",
-   "ko_tries": 1
+   "ko_tries": 1,
+   "abs_tries": 0
   },
   "oa:W7240226043": {
    "id": "oa:W7240226043",
@@ -157956,7 +157957,8 @@
    "doi": "10.1017/s0957876526001051",
    "pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/513C742BCF7B28F692F8D9C14D8BE3D2/S0957876526001051a.pdf/div-class-title-diffusion-and-translation-of-foreign-funding-restrictions-on-the-civil-society-sector-in-india-div.pdf",
    "first_seen": "2026-11-29T12:08:02+09:00",
-   "ko_tries": 1
+   "ko_tries": 1,
+   "abs_tries": 0
   },
   "oa:W7240234851": {
    "id": "oa:W7240234851",
@@ -157969,9 +157971,10 @@
    "abstract": "",
    "url": "https://doi.org/10.1002/pam.70145",
    "doi": "10.1002/pam.70145",
-   "pdf": "",
+   "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/pam.70145",
    "first_seen": "2026-11-29T12:08:02+09:00",
-   "abs_tries": 1
+   "abs_tries": 2,
+   "ko_tries": 0
   },
   "oa:W7240251887": {
    "id": "oa:W7240251887",
@@ -157988,7 +157991,8 @@
    "doi": "10.1017/s0957876526001099",
    "pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/1F811C0E2799AAE8325BDF44474A2F54/S0957876526001099a.pdf/div-class-title-associational-journalists-and-ambassadors-studying-kosovo-albanian-associations-from-a-relational-and-everyday-politics-perspective-div.pdf",
    "first_seen": "2026-11-29T12:08:02+09:00",
-   "ko_tries": 1
+   "ko_tries": 1,
+   "abs_tries": 0
   },
   "oa:W7240255413": {
    "id": "oa:W7240255413",
@@ -158003,9 +158007,10 @@
    "abstract": "This study examines why Japanʼs 2006 elderly health insurance reform achieved legislative success while deepening, rather than relieving, the fiscal burden on working‐age contributors. Self‐undermining feedback in the 1983 Elderly Health Care System eroded the political foundations of the status quo, while the Koizumi administrationʼs reconfiguration of decision‐making structures weakened veto channels. Ministry of Health, Labour and Welfare officials then deployed ‘intergenerational equity’ as a coalition magnet that allowed actors with divergent interests to accept the same settlement while projecting incompatible distributional expectations onto it. The reform achieved institutional conversion, yet per capita working‐age contributions increased by 76 percent between 2008 and 2020. Strategic ambiguity thus decoupled political success from distributional sustainability. For South Korea, Taiwan, and other rapidly ageing Asian economies, the lesson lies less in Japanʼs separate elderly insurance pool than in publishing projections of future cost burdens and regularly reviewing how those burdens are shared.",
    "url": "https://doi.org/10.1002/app5.70108",
    "doi": "10.1002/app5.70108",
-   "pdf": "https://doi.org/10.1002/app5.70108",
+   "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/app5.70108",
    "first_seen": "2026-11-29T12:08:02+09:00",
-   "ko_tries": 1
+   "ko_tries": 1,
+   "abs_tries": 0
   },
   "oa:W7240260752": {
    "id": "oa:W7240260752",
@@ -158024,7 +158029,8 @@
    "doi": "10.1080/1523908x.2026.2767697",
    "pdf": "",
    "first_seen": "2026-11-29T12:08:02+09:00",
-   "ko_tries": 1
+   "ko_tries": 1,
+   "abs_tries": 0
   },
   "oa:W7240266113": {
    "id": "oa:W7240266113",
@@ -158044,7 +158050,8 @@
    "doi": "10.1017/s1744133126100826",
    "pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/2643FADF8B5B7931A6DE1548384FFAEB/S1744133126100826a.pdf/div-class-title-adopting-legal-frameworks-for-public-health-a-toolkit-for-physical-activity-and-nutrition-policy-implementation-and-evaluation-div.pdf",
    "first_seen": "2026-11-29T12:08:02+09:00",
-   "ko_tries": 1
+   "ko_tries": 1,
+   "abs_tries": 0
   },
   "oa:W7240215226": {
    "id": "oa:W7240215226",
@@ -158062,7 +158069,9 @@
    "url": "https://doi.org/10.1080/23812346.2026.2761239",
    "doi": "10.1080/23812346.2026.2761239",
    "pdf": "",
-   "first_seen": "2026-11-29T12:08:02+09:00"
+   "first_seen": "2026-11-29T12:08:02+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240229431": {
    "id": "oa:W7240229431",
@@ -158079,7 +158088,9 @@
    "url": "https://doi.org/10.1080/14719037.2026.2769027",
    "doi": "10.1080/14719037.2026.2769027",
    "pdf": "",
-   "first_seen": "2026-11-29T12:08:02+09:00"
+   "first_seen": "2026-11-29T12:08:02+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240258630": {
    "id": "oa:W7240258630",
@@ -158098,7 +158109,9 @@
    "url": "https://doi.org/10.1177/00953997261500731",
    "doi": "10.1177/00953997261500731",
    "pdf": "",
-   "first_seen": "2026-11-29T12:08:02+09:00"
+   "first_seen": "2026-11-29T12:08:02+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240264486": {
    "id": "oa:W7240264486",
@@ -158115,7 +158128,9 @@
    "url": "https://doi.org/10.1080/03003930.2026.2766174",
    "doi": "10.1080/03003930.2026.2766174",
    "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/03003930.2026.2766174?needAccess=true",
-   "first_seen": "2026-11-29T12:08:02+09:00"
+   "first_seen": "2026-11-29T12:08:02+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7202175912": {
    "id": "oa:W7202175912",
@@ -158130,8 +158145,10 @@
    "abstract": "The earth mover’s distance (EMD) is gaining increasing interest among political scientists for assessing similarity in preference distributions. Existing applications predominantly involve relatively large samples and low-dimensional response spaces, which can mitigate finite-sample distortions. However, empirical EMD remains biased upward due to sampling variation in empirical probability measures. This problem is often overlooked and becomes especially severe in high-dimensional or sparse settings, including conjoint distributions that serve as an illustrative example in this article. As political scientists are broadening their use cases of EMD, this article cautions against interpreting standard bootstrap uncertainty bounds as a correction for the upward bias of empirical EMD. It proposes a permutation-based null calibration framework for more robust hypothesis testing. As a non-parametric approach, it frees researchers from making directional or distributional shape assumptions. While alternative estimators require these rigid assumptions to correct for upward bias, political science data often fail to meet them in practice. Through four sets of Monte Carlo simulations, this article demonstrates the utility of this framework. The proposed approach also applies more generally to empirical comparisons of two probability distributions defined on a common metric space, provided that the ground distance between support points is substantively meaningful.",
    "url": "https://doi.org/10.1017/pan.2026.10072",
    "doi": "10.1017/pan.2026.10072",
-   "pdf": "https://doi.org/10.1017/pan.2026.10072",
-   "first_seen": "2026-11-29T12:08:02+09:00"
+   "pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/5D9607FD8F177F898DF50F6F2871A7BB/S1047198726100722a.pdf/div-class-title-the-earth-moves-but-so-does-the-bias-systematic-upward-bias-of-the-wasserstein-earth-mover-distance-and-permutation-based-null-calibration-div.pdf",
+   "first_seen": "2026-11-29T12:08:02+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240208486": {
    "id": "oa:W7240208486",
@@ -158148,7 +158165,8 @@
    "doi": "10.1007/s11135-026-03279-8",
    "pdf": "",
    "first_seen": "2026-11-29T12:08:02+09:00",
-   "abs_tries": 1
+   "abs_tries": 2,
+   "ko_tries": 0
   },
   "oa:W7240212705": {
    "id": "oa:W7240212705",
@@ -158165,7 +158183,8 @@
    "doi": "10.1007/s11135-026-03253-4",
    "pdf": "",
    "first_seen": "2026-11-29T12:08:02+09:00",
-   "abs_tries": 1
+   "abs_tries": 2,
+   "ko_tries": 0
   },
   "oa:W7240219459": {
    "id": "oa:W7240219459",
@@ -158181,7 +158200,9 @@
    "url": "https://doi.org/10.1177/15586898261506785",
    "doi": "10.1177/15586898261506785",
    "pdf": "",
-   "first_seen": "2026-11-29T12:08:02+09:00"
+   "first_seen": "2026-11-29T12:08:02+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240243502": {
    "id": "oa:W7240243502",
@@ -158199,7 +158220,8 @@
    "doi": "10.1007/s11135-026-03318-4",
    "pdf": "",
    "first_seen": "2026-11-29T12:08:02+09:00",
-   "abs_tries": 1
+   "abs_tries": 2,
+   "ko_tries": 0
   },
   "oa:W7240249242": {
    "id": "oa:W7240249242",
@@ -158218,7 +158240,8 @@
    "doi": "10.1007/s11135-026-03280-1",
    "pdf": "",
    "first_seen": "2026-11-29T12:08:02+09:00",
-   "abs_tries": 1
+   "abs_tries": 2,
+   "ko_tries": 0
   },
   "oa:W7240250904": {
    "id": "oa:W7240250904",
@@ -158236,7 +158259,8 @@
    "doi": "10.1007/s11135-026-03246-3",
    "pdf": "",
    "first_seen": "2026-11-29T12:08:02+09:00",
-   "abs_tries": 1
+   "abs_tries": 2,
+   "ko_tries": 0
   },
   "oa:W7240253007": {
    "id": "oa:W7240253007",
@@ -158254,7 +158278,9 @@
    "url": "https://doi.org/10.1007/s11135-026-03100-6",
    "doi": "10.1007/s11135-026-03100-6",
    "pdf": "https://link.springer.com/content/pdf/10.1007/s11135-026-03100-6.pdf",
-   "first_seen": "2026-11-29T12:08:02+09:00"
+   "first_seen": "2026-11-29T12:08:02+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240257542": {
    "id": "oa:W7240257542",
@@ -158271,8 +158297,10 @@
    "abstract": "Existing research on poverty-targeting tools (PTTs) has emphasized improving predictive accuracy while paying less attention to performance stability, a factor that significantly affects the generalizability of these tools. This study addresses this critical gap by introducing a stability-aware model-selection framework for building accurate, stable, and transparent PTTs by incorporating k-fold cross-validation and various indicator-selection strategies into the WOE (Logit) method, a framework combining the Weight of Evidence technique, logistic regression, and a double-the-odds scaling technique. We construct prediction models using two indicator-selection strategies: maximizing the c-statistic value (MaxC) and minimizing the Akaike Information Criterion (MinAIC). Through 5-fold cross-validation, a technique rarely used in poverty-targeting research, we find that MinAIC models offer greater stability in urban areas and slightly outperform MaxC models in both accuracy and stability in rural areas. MinAIC models are then selected for developing PTTs for Viet Nam’s ethnic minority populations (EMP tools). Evaluations on independent test data show that MinAIC models maintain superior predictive performance and stability. These findings demonstrate that selecting models based on cross-validated metrics, particularly those capturing both accuracy and variability, is an effective strategy for developing stable and highly accurate PTTs. The resulting EMP tools outperform current government tools in both urban and rural areas​​ while using only one-third of the number of indicators. These tools offer a transparent scoring system, with each score easily interpretable through its associated poverty likelihood. This study proposes a stability-aware methodological framework for developing highly accurate, stable, and transparent PTTs.",
    "url": "https://doi.org/10.1007/s11135-026-03295-8",
    "doi": "10.1007/s11135-026-03295-8",
-   "pdf": "https://doi.org/10.1007/s11135-026-03295-8",
-   "first_seen": "2026-11-29T12:08:02+09:00"
+   "pdf": "https://link.springer.com/content/pdf/10.1007/s11135-026-03295-8.pdf",
+   "first_seen": "2026-11-29T12:08:02+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240263587": {
    "id": "oa:W7240263587",
@@ -158294,7 +158322,8 @@
    "doi": "10.1007/s11135-026-03104-2",
    "pdf": "",
    "first_seen": "2026-11-29T12:08:02+09:00",
-   "abs_tries": 1
+   "abs_tries": 2,
+   "ko_tries": 0
   },
   "oa:W7240268334": {
    "id": "oa:W7240268334",
@@ -158311,7 +158340,9 @@
    "url": "https://doi.org/10.1177/15586898261512066",
    "doi": "10.1177/15586898261512066",
    "pdf": "",
-   "first_seen": "2026-11-29T12:08:02+09:00"
+   "first_seen": "2026-11-29T12:08:02+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240268368": {
    "id": "oa:W7240268368",
@@ -158327,7 +158358,9 @@
    "url": "https://doi.org/10.1177/15586898261511849",
    "doi": "10.1177/15586898261511849",
    "pdf": "https://doi.org/10.1177/15586898261511849",
-   "first_seen": "2026-11-29T12:08:02+09:00"
+   "first_seen": "2026-11-29T12:08:02+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W4401203164": {
    "id": "oa:W4401203164",
@@ -158347,7 +158380,8 @@
    "pdf": "https://arxiv.org/pdf/2407.20738",
    "first_seen": "2026-11-29T12:08:02+09:00",
    "abs_tries": 1,
-   "abs_src": "보충"
+   "abs_src": "보충",
+   "ko_tries": 0
   },
   "oa:W7240244742": {
    "id": "oa:W7240244742",
@@ -158365,7 +158399,8 @@
    "doi": "10.1007/s11222-026-11034-0",
    "pdf": "",
    "first_seen": "2026-11-29T12:08:02+09:00",
-   "abs_tries": 1
+   "abs_tries": 2,
+   "ko_tries": 0
   },
   "oa:W7240212957": {
    "id": "oa:W7240212957",
@@ -158385,7 +158420,8 @@
    "doi": "10.1016/j.jeconom.2026.106355",
    "pdf": "",
    "first_seen": "2026-11-29T12:08:02+09:00",
-   "abs_tries": 1
+   "abs_tries": 2,
+   "ko_tries": 0
   },
   "oa:W4414026639": {
    "id": "oa:W4414026639",
@@ -158409,7 +158445,9 @@
    "url": "https://doi.org/10.1038/s42256-026-01329-2",
    "doi": "10.1038/s42256-026-01329-2",
    "pdf": "https://www.nature.com/articles/s42256-026-01329-2.pdf",
-   "first_seen": "2026-11-29T12:08:02+09:00"
+   "first_seen": "2026-11-29T12:08:02+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7117115600": {
    "id": "oa:W7117115600",
@@ -158425,7 +158463,9 @@
    "url": "https://doi.org/10.1007/s43681-026-01547-9",
    "doi": "10.1007/s43681-026-01547-9",
    "pdf": "https://www.researchsquare.com/article/rs-8427928/latest.pdf",
-   "first_seen": "2026-11-29T12:08:02+09:00"
+   "first_seen": "2026-11-29T12:08:02+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7154387017": {
    "id": "oa:W7154387017",
@@ -158450,7 +158490,9 @@
    "url": "https://doi.org/10.1038/s42256-026-01321-w",
    "doi": "10.1038/s42256-026-01321-w",
    "pdf": "https://doi.org/10.21203/rs.3.rs-9200086/v1",
-   "first_seen": "2026-11-29T12:08:02+09:00"
+   "first_seen": "2026-11-29T12:08:02+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7206198065": {
    "id": "oa:W7206198065",
@@ -158475,7 +158517,9 @@
    "url": "https://doi.org/10.1038/s42256-026-01320-x",
    "doi": "10.1038/s42256-026-01320-x",
    "pdf": "https://www.nature.com/articles/s42256-026-01320-x.pdf",
-   "first_seen": "2026-11-29T12:08:02+09:00"
+   "first_seen": "2026-11-29T12:08:02+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240218852": {
    "id": "oa:W7240218852",
@@ -158492,7 +158536,8 @@
    "doi": "10.1007/s43681-026-01558-6",
    "pdf": "",
    "first_seen": "2026-11-29T12:08:02+09:00",
-   "abs_tries": 1
+   "abs_tries": 2,
+   "ko_tries": 0
   },
   "oa:W7240237194": {
    "id": "oa:W7240237194",
@@ -158508,7 +158553,9 @@
    "url": "https://doi.org/10.1017/dap.2026.10113",
    "doi": "10.1017/dap.2026.10113",
    "pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/50536BA61468944B994E705A1C43EB5E/S2632324926101138a.pdf/div-class-title-innovation-ecosystem-of-urban-ai-latent-technocentrism-in-smart-city-governance-div.pdf",
-   "first_seen": "2026-11-29T12:08:02+09:00"
+   "first_seen": "2026-11-29T12:08:02+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240239852": {
    "id": "oa:W7240239852",
@@ -158527,8 +158574,10 @@
    "abstract": "Graph Few-Shot Class Incremental Learning (GFSCIL) pretrains a node classifier in a base session, then adapts the classifier to novel classes arising sporadically over incremental sessions, in a way that maintains performance on old classes. Existing GFSCIL methods focus on what we call the transductive setting, which requires storing all the data from past sessions. However, in practice, we often work in the inductive setting, which does not allow access to historical data due to reasons such as privacy and memory limitations, and is thus more prone to catastrophic forgetting for old classes and overfitting for novel classes. In this paper, we introduce the inductive GFSCIL problem and propose the T opology-based class A ugmentation and P rototype calibration (TAP) method. Our method builds on the prototype-based FSCIL framework, and introduces two novel ideas. First, for base session pretraining, we introduce a novel topology-based class augmentation method, including topology-varying and topology-free augmentation, to enhance the versatility of the pretrained model for dealing with novel classes. Unlike the generic graph augmentation methods, topology-varying augmentation explicitly simulates the structural variations of novel graphs by forming \\(N\\) -way subgraphs, while the topology-free method encourages the encoder to preserve class-discriminative information without relying on neighborhood information. Second, during incremental sessions, we calibrate the prototypes of both old and novel classes. Specifically, for old classes, to mitigate the mismatch between updated node embeddings and outdated class prototypes after model adaptation, we exploit the positive correlation between old- and novel-class prototype drifts to calibrate old-class prototypes using only current-session data. For novel classes, the prototypes may be unreliable under few-shot supervision; therefore, we calibrate them using unlabeled current-session data. We perform extensive experiments to (a) demonstrate the strong performance of TAP compared to multiple baseline methods, (b) identify when the method generalizes well, and (c) provide insights on how TAP works.",
    "url": "https://doi.org/10.1145/3864049",
    "doi": "10.1145/3864049",
-   "pdf": "",
-   "first_seen": "2026-11-29T12:08:02+09:00"
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3864049?download=true",
+   "first_seen": "2026-11-29T12:08:02+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240250381": {
    "id": "oa:W7240250381",
@@ -158550,7 +158599,9 @@
    "url": "https://doi.org/10.1007/s10618-026-01282-z",
    "doi": "10.1007/s10618-026-01282-z",
    "pdf": "https://link.springer.com/content/pdf/10.1007/s10618-026-01282-z.pdf",
-   "first_seen": "2026-11-29T12:08:02+09:00"
+   "first_seen": "2026-11-29T12:08:02+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240258692": {
    "id": "oa:W7240258692",
@@ -158566,7 +158617,9 @@
    "url": "https://doi.org/10.1177/01622439261481580",
    "doi": "10.1177/01622439261481580",
    "pdf": "https://doi.org/10.1177/01622439261481580",
-   "first_seen": "2026-11-29T12:08:02+09:00"
+   "first_seen": "2026-11-29T12:08:02+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240266391": {
    "id": "oa:W7240266391",
@@ -158588,8 +158641,10 @@
    "abstract": "Accurately extracting adversarial techniques from unstructured cyber threat intelligence is crucial for understanding disguised attack intents, responding to evolving attack behaviors, and capturing evasion-resistant attack characteristics. However, this task has long been hindered by inherent challenges: the MITRE ATT&CK framework, serving as the standard knowledge base, is large-scale, structurally complex, and rapidly updated, with intricate terminology. Meanwhile, modern attacks often combine multiple techniques, so a single CTI text can correspond to multiple AT labels, leading to notable semantic overlap and contextual redundancy. Although deep learning-based classification models perform well on closed datasets, they exhibit insufficient contextual understanding and perform poorly in complex scenarios. Large language models, particularly when combined with Retrieval-Augmented Generation (RAG), offer a promising path toward such complex semantic comprehension. However, when directly applied to the cybersecurity domain, generic RAG frameworks show clear limitations: their retrievers often lack a deep understanding of ATT&CK-specific terminology and hierarchical structures, resulting in term confusion and insufficient retrieval depth; meanwhile, the generators are prone to hallucinations due to a lack of domain knowledge. To address these issues, this paper proposes ATs-RAG, an end-to-end fine-tuned customized Retrieval-Augmented Generation framework for extracting adversarial techniques from CTI texts. The framework integrates three key components: 1) a hierarchically fine-tuned retriever based on ATT&CK hierarchical feature modeling, enabling precise perception of technical semantics; 2) a quantitative re-ranker incorporating ATT&CK domain-specific instruction fine-tuning, improving the relevance ranking quality of candidate labels; 3) a local generator enhanced with contextual fine-tuning on ATT&CK knowledge, boosting output accuracy and reliability. Experiments demonstrate that ATs-RAG significantly outperforms other baseline methods, achieving F1-score improvements of 36.60 and 33.91 percentage points over the strongest baseline at the technique and sub-technique levels, respectively, particularly in complex multi-label environments. These results validate the precision, adaptability, and stability of ATs-RAG in processing real-world threat intelligence.",
    "url": "https://doi.org/10.1145/3862903",
    "doi": "10.1145/3862903",
-   "pdf": "",
-   "first_seen": "2026-11-29T12:08:02+09:00"
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3862903?download=true",
+   "first_seen": "2026-11-29T12:08:02+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240266409": {
    "id": "oa:W7240266409",
@@ -158605,7 +158660,9 @@
    "url": "https://doi.org/10.1177/01622439261505325",
    "doi": "10.1177/01622439261505325",
    "pdf": "https://doi.org/10.1177/01622439261505325",
-   "first_seen": "2026-11-29T12:08:02+09:00"
+   "first_seen": "2026-11-29T12:08:02+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240267254": {
    "id": "oa:W7240267254",
@@ -158622,7 +158679,9 @@
    "url": "https://doi.org/10.1017/dap.2026.10114",
    "doi": "10.1017/dap.2026.10114",
    "pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/491191732AFC799689A19BDFC3411676/S263232492610114Xa.pdf/div-class-title-from-fragmentation-to-coherence-gender-wage-data-collection-in-poland-and-the-pay-transparency-directive-div.pdf",
-   "first_seen": "2026-11-29T12:08:02+09:00"
+   "first_seen": "2026-11-29T12:08:02+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W4415065635": {
    "id": "oa:W4415065635",
@@ -158644,7 +158703,9 @@
    "url": "https://doi.org/10.1109/tnnls.2026.3751783",
    "doi": "10.1109/tnnls.2026.3751783",
    "pdf": "https://arxiv.org/pdf/2504.16360",
-   "first_seen": "2026-11-29T12:08:02+09:00"
+   "first_seen": "2026-11-29T12:08:02+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240037728": {
    "id": "oa:W7240037728",
@@ -158663,7 +158724,9 @@
    "url": "https://doi.org/10.1109/tnnls.2026.3751760",
    "doi": "10.1109/tnnls.2026.3751760",
    "pdf": "",
-   "first_seen": "2026-11-29T12:08:02+09:00"
+   "first_seen": "2026-11-29T12:08:02+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240047361": {
    "id": "oa:W7240047361",
@@ -158686,7 +158749,9 @@
    "url": "https://doi.org/10.1109/tnnls.2026.3755340",
    "doi": "10.1109/tnnls.2026.3755340",
    "pdf": "",
-   "first_seen": "2026-11-29T12:08:02+09:00"
+   "first_seen": "2026-11-29T12:08:02+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240065840": {
    "id": "oa:W7240065840",
@@ -158708,7 +158773,9 @@
    "url": "https://doi.org/10.1109/tpami.2026.3757675",
    "doi": "10.1109/tpami.2026.3757675",
    "pdf": "",
-   "first_seen": "2026-11-29T12:08:02+09:00"
+   "first_seen": "2026-11-29T12:08:02+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240086451": {
    "id": "oa:W7240086451",
@@ -158729,7 +158796,9 @@
    "url": "https://doi.org/10.1109/tpami.2026.3757264",
    "doi": "10.1109/tpami.2026.3757264",
    "pdf": "",
-   "first_seen": "2026-11-29T12:08:02+09:00"
+   "first_seen": "2026-11-29T12:08:02+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240088457": {
    "id": "oa:W7240088457",
@@ -158752,7 +158821,9 @@
    "url": "https://doi.org/10.1109/tnnls.2026.3752960",
    "doi": "10.1109/tnnls.2026.3752960",
    "pdf": "",
-   "first_seen": "2026-11-29T12:08:02+09:00"
+   "first_seen": "2026-11-29T12:08:02+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240257786": {
    "id": "oa:W7240257786",
@@ -158768,8 +158839,10 @@
    "abstract": "This study investigates how different content features in political campaign posts influence user engagement across Facebook, Instagram, and Twitter during Norway’s 2021 parliamentary election. Using a manual content analysis of 2197 posts from nine political parties and their leaders across the three mentioned platforms, we examine the impact of three content types – calls to action, policy topics, and populist styles – on the number of likes, a common metric of low-threshold engagement across platforms. Our results reveal platform-specific dynamics: Twitter posts with calls to action generated more likes, while populist styles were most effective on Facebook. Instagram showed mixed responses, with interaction appeals negatively affecting engagement. Policy topics generally had limited influence, with significant effects typically resulting in lower levels of likes. The findings highlight the importance of audience characteristics across platforms in shaping and executing political communication strategies. As social media evolves with shifting user behaviors and a seemingly ever-increasing number of platforms on which to campaign, understanding these dynamics is crucial for future campaign planning – as well as for future research. This study investigates how different content features in political campaign posts influence user engagement across Facebook, Instagram, and Twitter during Norway’s 2021 parliamentary election. Using a manual content analysis of 2197 posts from nine political parties and their leaders across the three mentioned platforms, we examine the impact of three content types – calls to action, policy topics, and populist styles – on the number of likes, a common metric of low-threshold engagement across platforms. Our results reveal platform-specific dynamics: Twitter posts with calls to action generated more likes, while populist styles were most effective on Facebook. Instagram showed mixed responses, with interaction appeals negatively affecting engagement. Policy topics generally had limited influence, with significant effects typically resulting in lower levels of likes. The findings highlight the importance of audience characteristics across platforms in shaping and executing political communication strategies. As social media evolves with shifting user behaviors and a seemingly ever-increasing number of platforms on which to campaign, understanding these dynamics is crucial for future campaign planning – as well as for future research.",
    "url": "https://doi.org/10.1080/19331681.2026.2767282",
    "doi": "10.1080/19331681.2026.2767282",
-   "pdf": "https://doi.org/10.1080/19331681.2026.2767282",
-   "first_seen": "2026-11-29T12:08:02+09:00"
+   "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/19331681.2026.2767282?needAccess=true",
+   "first_seen": "2026-11-29T12:08:02+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240262584": {
    "id": "oa:W7240262584",
@@ -158786,7 +158859,9 @@
    "url": "https://doi.org/10.14763/2026.4.2133",
    "doi": "10.14763/2026.4.2133",
    "pdf": "https://policyreview.info/pdf/policyreview-2026-4-2133.pdf",
-   "first_seen": "2026-11-29T12:08:02+09:00"
+   "first_seen": "2026-11-29T12:08:02+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7240235984": {
    "id": "oa:W7240235984",
@@ -158804,7 +158879,359 @@
    "url": "https://doi.org/10.1016/j.tele.2026.102491",
    "doi": "10.1016/j.tele.2026.102491",
    "pdf": "https://doi.org/10.1016/j.tele.2026.102491",
-   "first_seen": "2026-11-29T12:08:02+09:00"
+   "first_seen": "2026-11-29T12:08:02+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0
+  },
+  "oa:W7239858374": {
+   "id": "oa:W7239858374",
+   "topic": "public-admin",
+   "origin": "OpenAlex",
+   "title": "Cultural Capture Without Captors: How Regulators Undermined Their Own Independence at the Office of Thrift Supervision",
+   "authors": [
+    "Alex Chesterfield",
+    "Alex Gillespie",
+    "Tom W. Reader"
+   ],
+   "journal": "Regulation & Governance",
+   "date": "2026-11-28",
+   "abstract": "Cultural capture implies captors: typically external corporations influencing regulators through cosy relationships and shared worldviews. But captors only interact with a subset of regulators. How does influence spread within a regulator to become cultural? We address this by analyzing the Office of Thrift Supervision (OTS), a paradigmatic case of cultural capture. Using private emails and public speeches, we identify “self‐capturing”: internal self‐censoring processes through which a regulator disables its own corrective capacity, rendering problems unrecognizable or unactionable. External factors enabled conversion at leadership level: the entry point. But conformity, driven by internal pressures, scaled capture throughout the hierarchy: frontline regulators suppressed known problems without themselves being converted or close to firms. Through institutionalization, these dynamics became self‐sustaining: capture without captors. Our findings reframe capture as an organizational learning failure, suggesting independence requires more than institutional separation from potential captors, but also internal mechanisms protecting dissent and enabling corrective action.",
+   "url": "https://doi.org/10.1111/rego.70234",
+   "doi": "10.1111/rego.70234",
+   "pdf": "https://doi.org/10.1111/rego.70234",
+   "first_seen": "2026-11-30T12:36:51+09:00",
+   "ko_tries": 1
+  },
+  "oa:W7240546832": {
+   "id": "oa:W7240546832",
+   "topic": "public-admin",
+   "origin": "OpenAlex",
+   "title": "Can Organ Allocation Policy Changes Improve Pediatric Kidney Transplant Outcomes? Evidence From Share 35",
+   "authors": [
+    "Bethany Lemont"
+   ],
+   "journal": "Journal of Policy Analysis and Management",
+   "date": "2026-11-28",
+   "abstract": "Kidney allocation policy in the United States attempts to match the expected survival of donated kidneys to that of recipients. However, there is limited causal evidence of the benefit of these expected survival matches. I study Share 35, a policy change that introduced an early form of expected survival matching through enhancing pediatric priority for younger deceased donor kidneys, to provide causal evidence on how this allocation policy's induced changes in wait time and kidney quality impact graft survival for pediatric patients. Using data from the Scientific Registry of Transplant Recipients, I find that despite pediatric patients receiving deceased donor transplants faster, with higher‐quality kidneys, they do not experience statistically significant improvements in graft survival.",
+   "url": "https://doi.org/10.1002/pam.70144",
+   "doi": "10.1002/pam.70144",
+   "pdf": "",
+   "first_seen": "2026-11-30T12:36:51+09:00",
+   "ko_tries": 1
+  },
+  "oa:W7240547526": {
+   "id": "oa:W7240547526",
+   "topic": "public-admin",
+   "origin": "OpenAlex",
+   "title": "Emotionalizing Reputational Audiences: An Affective‐Dynamic Framework for Bureaucratic Reputation in the Digital Era",
+   "authors": [
+    "Moshe H Maor"
+   ],
+   "journal": "Regulation & Governance",
+   "date": "2026-11-28",
+   "abstract": "This article advances an affective‐dynamic framework for analyzing bureaucratic reputation in an era of emotionalized politics and fragmented digital ecosystems. Moving beyond accounts centered on relatively stable reputational audiences, the framework identifies two mechanisms through which emotions shape bureaucratic reputation. First, emotions shape affective evaluative lenses rooted in emotional orientations such as fear, anger, and hope, which interact with institutional evaluative lenses grounded in expertise, performance, procedural fairness, and legality. Second, emotions shape the configuration of reputational audiences themselves by mobilizing new participants and fostering audience convergence, alignment, or fragmentation. Emotional anchoring, affective brokerage, and emotional diffusion specify processes through which these mechanisms operate. The framework therefore treats audience configurations not simply as exogenous inputs into reputational judgments but, under emotionally salient conditions, as outcomes of affective processes. It develops testable hypotheses and measurement strategies for examining the co‐evolution of reputational judgments, audience configurations, and agency responses, and for explaining patterns of reputational stability, volatility, and transformation.",
+   "url": "https://doi.org/10.1111/rego.70231",
+   "doi": "10.1111/rego.70231",
+   "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/rego.70231",
+   "first_seen": "2026-11-30T12:36:51+09:00",
+   "ko_tries": 1
+  },
+  "oa:W4377009982": {
+   "id": "oa:W4377009982",
+   "topic": "methodology",
+   "origin": "OpenAlex",
+   "title": "AI-Augmented Surveys: Leveraging Large Language Models and Surveys for Opinion Prediction",
+   "authors": [
+    "Junsol Kim",
+    "Byungkyu Lee"
+   ],
+   "journal": "Sociological Methodology",
+   "date": "2026-11-28",
+   "abstract": "Nationally representative surveys track public opinion, yet they ask only a limited set of questions each year, limiting their potential to capture historical changes. To fill this gap, the authors develop a large language model (LLM)–based framework for predicting missing responses in repeated cross-sectional surveys by incorporating embeddings for questions, respondents, and survey periods. The authors introduce two new applications of LLMs to survey research: retrodiction (predicting year-level missing opinions) and unasked opinion prediction (predicting entirely missing opinions). Using data from the 1972 to 2021 General Social Surveys (GSSs), the LLM-based models perform strongly in retrodicting masked GSS opinions through cross-validation and public opinions measured by other organizations in years when the GSS did not ask these questions. These capabilities make it possible to recover missing trends and pinpoint when public attitudes changed, such as the rising support for same-sex marriage. However, performance remains modest for unasked opinion prediction. The authors show when their models outperform established benchmarks, examine which opinions and respondents are more predictable, and evaluate whether their approach reduces LLMs’ tendency to homogenize predicted responses. This study demonstrates that LLMs and surveys can mutually enhance each other: LLMs broaden survey potential, and surveys calibrate LLMs for simulating human opinions.",
+   "url": "https://doi.org/10.1177/00811750261506352",
+   "doi": "10.1177/00811750261506352",
+   "pdf": "https://arxiv.org/pdf/2305.09620",
+   "first_seen": "2026-11-30T12:36:51+09:00",
+   "ko_tries": 1
+  },
+  "oa:W7240539872": {
+   "id": "oa:W7240539872",
+   "topic": "methodology",
+   "origin": "OpenAlex",
+   "title": "Revisit intentions and repeat stay behaviour in tourism: evidence from user-generated content",
+   "authors": [
+    "Cihan YILMAZ",
+    "Yavuz Selim Balcıoğlu"
+   ],
+   "journal": "Quality & Quantity",
+   "date": "2026-11-28",
+   "abstract": "",
+   "url": "https://doi.org/10.1007/s11135-026-03284-x",
+   "doi": "10.1007/s11135-026-03284-x",
+   "pdf": "",
+   "first_seen": "2026-11-30T12:36:51+09:00",
+   "abs_tries": 1
+  },
+  "oa:W7240557367": {
+   "id": "oa:W7240557367",
+   "topic": "methodology",
+   "origin": "OpenAlex",
+   "title": "Barriers to women’s civic engagement in Türkiye: a complex adaptive system approach",
+   "authors": [
+    "Volkan AŞKUN",
+    "Rabia Bato Cizel"
+   ],
+   "journal": "Quality & Quantity",
+   "date": "2026-11-28",
+   "abstract": "",
+   "url": "https://doi.org/10.1007/s11135-026-03259-y",
+   "doi": "10.1007/s11135-026-03259-y",
+   "pdf": "",
+   "first_seen": "2026-11-30T12:36:51+09:00",
+   "abs_tries": 1
+  },
+  "oa:W7240563613": {
+   "id": "oa:W7240563613",
+   "topic": "methodology",
+   "origin": "OpenAlex",
+   "title": "Colonial versus non-colonial trade and French economic growth, 1833–1913",
+   "authors": [
+    "Erdem Selman Develi",
+    "Şükrü Apaydın"
+   ],
+   "journal": "Quality & Quantity",
+   "date": "2026-11-28",
+   "abstract": "",
+   "url": "https://doi.org/10.1007/s11135-026-03250-7",
+   "doi": "10.1007/s11135-026-03250-7",
+   "pdf": "",
+   "first_seen": "2026-11-30T12:36:51+09:00",
+   "abs_tries": 1
+  },
+  "oa:W7240538301": {
+   "id": "oa:W7240538301",
+   "topic": "ai-ml",
+   "origin": "OpenAlex",
+   "title": "Sentiment analysis in the last decade: review of state of the art and open research challenges",
+   "authors": [
+    "Devshri Oza",
+    "Ankit Thakkar"
+   ],
+   "journal": "Data Mining and Knowledge Discovery",
+   "date": "2026-11-28",
+   "abstract": "",
+   "url": "https://doi.org/10.1007/s10618-026-01293-w",
+   "doi": "10.1007/s10618-026-01293-w",
+   "pdf": "",
+   "first_seen": "2026-11-30T12:36:51+09:00",
+   "abs_tries": 1
+  },
+  "oa:W7240539506": {
+   "id": "oa:W7240539506",
+   "topic": "ai-ml",
+   "origin": "OpenAlex",
+   "title": "Digital ownership and its limits: platforms, blockchains, and decentralization",
+   "authors": [
+    "Philip A. E. Brey"
+   ],
+   "journal": "Ethics and Information Technology",
+   "date": "2026-11-28",
+   "abstract": "Digital goods constitute an increasingly important categoryof personal and commercial property. These goods are often held within platform-and blockchain-based systems. This paper examines whether such systems adequatelysecure and protect ownership of such goods. The paper is based on bundle-of-rightsaccounts of property that analyzes property as depending on three centralownership powers, control, exclusion, and transferability, and two supportingdimensions, security and recourse. This account is used to argue that digital platforms,which frequently mediate the creation, use, and exchange of digital goods,often fail to secure digital property rights, offering quasi-ownership instead. This is the case because they tend to have the power to alter or revoke users’powers over digital goods. Blockchain systems offer a decentralized alternativethat promises more robust ownership. Whether they deliver depends on theirdesign and governance. Public blockchains can protect control, exclusion, andtransferability over on-chain assets without intermediaries, supporting genuineand sometimes robust ownership. Yet custodians, restrictive software rules,concentrated governance powers, and limited recourse may weaken theseprotections. NFTs illustrate this: blockchain may secure robust ownership atone level while providing weaker ownership or quasi-ownership at another. Theanalysis provides a basis for evaluating whether digital systems adequatelyrespect and protect users’ ownership rights, and how their design andgovernance could be improved.",
+   "url": "https://doi.org/10.1007/s10676-026-09934-w",
+   "doi": "10.1007/s10676-026-09934-w",
+   "pdf": "https://link.springer.com/content/pdf/10.1007/s10676-026-09934-w.pdf",
+   "first_seen": "2026-11-30T12:36:51+09:00",
+   "ko_tries": 1
+  },
+  "oa:W7240061044": {
+   "id": "oa:W7240061044",
+   "topic": "ai-ml",
+   "origin": "OpenAlex",
+   "title": "Variation-aware Temporal Correspondence for Self-Supervised Video Representation Learning",
+   "authors": [
+    "Yang Liu",
+    "Qianqian Xu",
+    "Peisong Wen",
+    "Siran Dai",
+    "Qingming Huang"
+   ],
+   "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "date": "2026-11-27",
+   "abstract": "Self-supervised video representation learning has achieved remarkable progress by leveraging large-scale unlabeled video data. Recent methods commonly extend Masked Image Modeling (MIM) to Masked Video Modeling (MVM), where video representations are learned by capturing semantic information from temporal contexts during masked content recovery. Unlike static images, videos exhibit inherent temporal variation, as visual objects continuously change their positions, appearances, and motion states across frames. Therefore, MVM needs to preserve semantic consistency while capturing temporal changes of corresponding regions, which raises two central challenges: 1) how to establish reliable temporal correspondence across frames, and 2) how to formulate an appropriate representation learning objective for modeling both semantic consistency and temporal variation. To address these challenges, we propose Variation-aware Temporal Correspondence for video Representation learning (VT-CoRe) framework. For challenge 1), VT-CoRe introduces a sandwich sampling strategy to construct two-sided temporal references and a Patch Registration Module (PRM) to establish reliable patch-level correspondence. For challenge 2), VT-CoRe imposes latent-space semantic alignment on registered representations through a self-distillation architecture and further proposes temporal variation modeling to constrain representation trajectories over time. Experiments on 8 downstream tasks across 16 benchmarks demonstrate the effectiveness and applicability of VT-CoRe across pixel-level, frame-level, video-level, and vision-based robotic learning scenarios. Complementary representation analysis shows that VT-CoRe learns a more structured latent space for variation-aware temporal correspondence learning.",
+   "url": "https://doi.org/10.1109/tpami.2026.3757991",
+   "doi": "10.1109/tpami.2026.3757991",
+   "pdf": "https://arxiv.org/pdf/2611.34220",
+   "first_seen": "2026-11-30T12:36:51+09:00",
+   "ko_tries": 1
+  },
+  "oa:W7240209731": {
+   "id": "oa:W7240209731",
+   "topic": "ai-ml",
+   "origin": "OpenAlex",
+   "title": "Adaptive Factorization of Spectral Differences for Raman Hyperspectral Image Restoration",
+   "authors": [
+    "Yurong Chen",
+    "Yaonan Wang",
+    "Xingjian Liu",
+    "Ming-Ming Cheng",
+    "Hui Zhang"
+   ],
+   "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "date": "2026-11-27",
+   "abstract": "Raman hyperspectral imaging provides rich spatial-spectral information, offering powerful capabilities for chemical imaging and biomedical analysis. However, acquiring high-resolution, full-spectrum, and high-SNR Raman data is inherently time-consuming due to the weak spontaneous Raman scattering signal. To mitigate this limitation, Raman hyperspectral image restoration seeks to reconstruct desired data from noisy or spatially under-sampled measurements. Nevertheless, existing HSI restoration methods are primarily tailored to conventional hyperspectral data and do not explicitly account for the peak-dominant spectral characteristics and strong inter-band correlations of Raman HSI. Under photon-limited conditions, such a mismatch leads to undesired artifacts, high computational overhead, and suboptimal restoration quality. To overcome these challenges, we propose a novel Raman restoration framework based on learnable matrix factorization of spectral differences. In our formulation, spectral differences are the residual between each Raman hyperspectral band and its mean spectral image, which are optimized using designed Rank-One-Down untrained neural networks (R1DNet). Extensive experiments demonstrate that the proposed framework achieves high-fidelity and stable restoration with substantially reduced computational cost.",
+   "url": "https://doi.org/10.1109/tpami.2026.3758089",
+   "doi": "10.1109/tpami.2026.3758089",
+   "pdf": "",
+   "first_seen": "2026-11-30T12:36:51+09:00"
+  },
+  "oa:W7240212187": {
+   "id": "oa:W7240212187",
+   "topic": "ai-ml",
+   "origin": "OpenAlex",
+   "title": "Unified Uncertainty-Weighted Fusion Network for HSI-X Image Classification",
+   "authors": [
+    "Yini Peng",
+    "Rui Liu",
+    "Yuchang Si",
+    "Jun Chen",
+    "Xin Shou Tian"
+   ],
+   "journal": "IEEE Transactions on Neural Networks and Learning Systems",
+   "date": "2026-11-27",
+   "abstract": "The hyperspectral (HS) imaging provides rich spectral information for land use and land cover classification. Recent HS image (HSI)-X multimodal fusion methods have significantly improved classification performance by integrating HSIs with complementary modalities. However, the existing methods generally learn multimodal representations through implicit feature extraction and fusion, making it difficult to explicitly organize the relationships among representation learning, cross-modal interaction, and decision formation. As a result, modality reliability is not consistently incorporated into the final decision-making process across heterogeneous HSI-X scenarios. To address this issue, this article proposes a unified uncertainty-weighted fusion (UFusion) network for HSI-X classification. The proposed framework reformulates multimodal fusion from the perspective of reliability-aware decision learning, whose central objective is to explicitly connect multimodal representation learning with final decision formation. To this end, a reliability-aware decision formation mechanism is introduced, in which modality reliability is explicitly incorporated into heterogeneous evidence aggregation. To instantiate the proposed framework, a representation enhancement module (REM) is developed to improve modality representations through correlation-aware feature regulation, a modality-aware fusion module (MAFM) performs consistency-guided cross-modal interaction, and an uncertainty-aware evidential aggregation strategy estimates predictive uncertainty and performs reliability-aware heterogeneous evidence aggregation. Experiments on three HSI-X datasets demonstrate that the proposed method achieves superior classification performance under different modality combinations and maintains strong robustness in missing-modality scenarios.",
+   "url": "https://doi.org/10.1109/tnnls.2026.3755288",
+   "doi": "10.1109/tnnls.2026.3755288",
+   "pdf": "",
+   "first_seen": "2026-11-30T12:36:51+09:00"
+  },
+  "oa:W7240216438": {
+   "id": "oa:W7240216438",
+   "topic": "ai-ml",
+   "origin": "OpenAlex",
+   "title": "DEEMO-R1: De-identity Multimodal Emotion Recognition and Reasoning with Reinforcement Learning",
+   "authors": [
+    "Deng Li",
+    "Bohao Xing",
+    "Xin Liu",
+    "Xiaolan Fu",
+    "Xiang Su",
+    "Guoying Zhao",
+    "Heikki K¨alvi¨ainen"
+   ],
+   "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "date": "2026-11-27",
+   "abstract": "Privacy-preserving affective computing requires models to recognize and explain human emotions from de identified visual, acoustic, and textual inputs. Our prior work introduced De-identity Multimodal Emotion Recognition and Reasoning (D-MERR) and the DEEMO dataset. In this pa per, we show that Supervised Fine-Tuning (SFT) is insufficient for D-MERR: the predictions and reasoning of SFT trained Multimodal Large Language Models (MLLMs) remain weakly grounded in identity-free evidence, such as Non-Facial Body Language (NFBL). Reinforcement Learning with Verifiable Rewards (RLVR) can optimize beyond imitation, but existing reward designs remain inadequate: 1) vanilla accuracy rewards supervise only the final emotion label and can cause answer reasoning inconsistency; 2) category-level alignment rewards provide only coarse evidence supervision and can overlook event level NFBL mismatches. Therefore, we propose DEEMO-R1, a two-stage reward-driven framework that applies Group Relative Policy Optimization (GRPO) with two new verifiable rewards after an SFT cold start: 1) an answer-reasoning consistency reward that couples the polarity stated in the reasoning with the final prediction; and 2) an event-level NFBL alignment reward that matches the body-language cues cited in the reasoning to annotated NFBL events in class, count, and order. For reward driven training, we construct DEEMO-RL, a subset of 2,956 new clips annotated with emotion labels and NFBL events, extending DEEMO into DEEMO+. On DEEMO+, DEEMO-R1 improves recognition accuracy from 76.43% to 87.50% and average Clue Overlap from 6.02/10 to 6.64/10 over the SFT baseline, and reduces the answer-reasoning decoupling rate from 30.41% under a vanilla accuracy reward to 2.39%. The code and dataset will be publicly released.",
+   "url": "https://doi.org/10.1109/tpami.2026.3758221",
+   "doi": "10.1109/tpami.2026.3758221",
+   "pdf": "",
+   "first_seen": "2026-11-30T12:36:51+09:00"
+  },
+  "oa:W7240236776": {
+   "id": "oa:W7240236776",
+   "topic": "ai-ml",
+   "origin": "OpenAlex",
+   "title": "KTSE+: Simulated Inter-Image Erasing and Activation Leakage Suppression for Weakly Supervised Semantic Segmentation",
+   "authors": [
+    "Yazhou Yao",
+    "Tao Chen",
+    "Xiruo Jiang",
+    "Wenguan Wang",
+    "Xingguo Huang",
+    "Fumin Shen",
+    "Heng-Tao Shen"
+   ],
+   "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "date": "2026-11-27",
+   "abstract": "Though adversarial erasing has prevailed in weakly supervised semantic segmentation to help activate integral object regions, existing approaches still suffer from the dilemma of under-activation and over-expansion due to the difficulty in determining when to stop erasing. In this paper, we propose a Simulated Inter-Image Erasing and Activation Leakage Suppression approach for weakly supervised semantic segmentation to alleviate the above problem. In contrast to existing erasing-based methods that remove the discriminative part for more object discovery, we propose a simulated inter-image erasing scenario to weaken the original activation by introducing extra object information. Then, object knowledge is transferred from the anchor CAM to the consequent less activated one to strengthen network localization ability. To better exploit the introduced common object information, we further optimize the anchor branch activation via differential cross-image attention, which models pixel-wise correspondences across images and highlights shared semantic patterns. Considering the adopted bidirectional alignment will also weaken the anchor image activation if appropriate constraints are missing, we propose a self-supervised regularization module to maintain the reliable activation in discriminative regions and improve the inter-class object boundary recognition for complex images with multiple categories of objects. In addition, we resort to intra-image erasing and propose a multi-granularity alignment module to gently enlarge the object activation to boost the object knowledge transfer. Moreover, we propose an erasure-guided inter-category pasting strategy to alleviate the activation leakage problem in naive intra-image erasing. Through blocking the attention on the erased area, we explicitly force the model to reallocate its activation to the unexploited complementary regions. Extensive experiments and ablation studies on PASCAL VOC 2012 and COCO datasets demonstrate the superiority of our proposed approach.",
+   "url": "https://doi.org/10.1109/tpami.2026.3757876",
+   "doi": "10.1109/tpami.2026.3757876",
+   "pdf": "",
+   "first_seen": "2026-11-30T12:36:51+09:00"
+  },
+  "oa:W7240241478": {
+   "id": "oa:W7240241478",
+   "topic": "ai-ml",
+   "origin": "OpenAlex",
+   "title": "OmniCOCO-LC: Multi-scale Colorfulness Controllable Language-based Colorization",
+   "authors": [
+    "Yifan Li",
+    "Shuai Yang",
+    "Jiaying Liu"
+   ],
+   "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "date": "2026-11-27",
+   "abstract": "Language-based image colorization seeks to convert grayscale images into color ones under text descriptions, with a wide range of applications in historical photo restoration and film industry. Current approaches predominantly rely on large language models and diffusion models to integrate language guidance into the colorization pipeline. Nevertheless, achieving precise correspondence between grayscale images and color prompts remains a formidable challenge, leading to color mismatches, overflow, and under-saturation. Moreover, existing methods pay no attention to the control of other color attributes beyond hues, including color styles, tones and saturation. In this work, we present a novel coarse-to-fine framework to achieve Omnidirectional COlorfulness COntrollable Language-based Colorization (OmniCOCO-LC), which enables flexible and comprehensive control over versatile color characteristics, such as color diversity, warm or cool tones, and vibrant or plain saturations. We incorporate a coarse-to-fine framework with a welldefined coarse-level colorization model, which robustly strengthens image-text correspondence and mitigates color overflows. Besides, we propose a multi-level conditioning architecture that integrates both low-level and high-level features, enabling accurate semantic-aware colorization while mitigating color overflow. For fine-grained details preservation, we introduce a specific degraded data synthesis pipeline and a color details correction module (CDC) based on deformable convolution. Most importantly, OmniCOCO-LC incorporates a hierarchical colorfulness control mechanism, catering diverse aesthetic requirements holistically. Extensive experiments demonstrate that our method surpasses state-of-the-art image colorization methods in terms of accuracy, realism, and comprehensive controllability.",
+   "url": "https://doi.org/10.1109/tpami.2026.3757988",
+   "doi": "10.1109/tpami.2026.3757988",
+   "pdf": "",
+   "first_seen": "2026-11-30T12:36:51+09:00"
+  },
+  "oa:W7240250385": {
+   "id": "oa:W7240250385",
+   "topic": "ai-ml",
+   "origin": "OpenAlex",
+   "title": "Graph Stochastic Jump-Diffusion Equation for Uncertainty Estimation on Dynamic Graphs",
+   "authors": [
+    "Xixun Lin",
+    "Zhiheng Zhou",
+    "Yanan Cao",
+    "Chuan Zhou",
+    "Sun Nan",
+    "Ge Zhang",
+    "Xiangyu Zhao",
+    "Peng Zhang",
+    "Peilin Zhao",
+    "Shirui Pan"
+   ],
+   "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "date": "2026-11-27",
+   "abstract": "Dynamic graph neural networks (DGNNs) have emerged as a powerful model architecture for capturing complicated spatio-temporal interaction patterns in dynamic graphs. In recent years, a diverse range of DGNNs has been proposed, achieving remarkable success across various graph-related tasks. However, DGNNs fall short in providing reliable uncertainty estimation, which significantly hinders their practical deployment, particularly in safety-critical applications where trustworthiness is essential. Existing uncertainty estimation methods face three key challenges: capturing the temporal evolution of uncertainty, maintaining high computational efficiency, and enabling flexible modeling without strong prior assumptions. In this paper, we pro pose the Graph Stochastic Jump-Diffusion Equation (GSJDE), a fundamental framework for uncertainty estimation inspired by stochastic partial differential equations (SPDEs). By introducing a stochastic forcing term, GSJDE naturally models both aleatoric and epistemic uncertainties while avoiding expensive inference procedures. We also establish rigorous theoretical guarantees for GSJDE, including the existence and uniqueness of its solutions, as well as the convergence of its numerical approximation. Building upon this foundation, we further introduce the Graph Neural Stochastic Jump-Diffusion (GNSJD), a GNN implementation of GSJDE that comprises three modules: drift, stochastic forcing, and jump networks, designed to model the propagation and evolution of predictive uncertainty among nodes over both time and space simultaneously. Extensive experiments and analyses demonstrate that GNSJD effectively tackles the aforementioned challenges and surpasses strong existing baselines in a series of tasks where uncertainty plays a crucial role.",
+   "url": "https://doi.org/10.1109/tpami.2026.3758207",
+   "doi": "10.1109/tpami.2026.3758207",
+   "pdf": "",
+   "first_seen": "2026-11-30T12:36:51+09:00"
+  },
+  "oa:W7240257306": {
+   "id": "oa:W7240257306",
+   "topic": "ai-ml",
+   "origin": "OpenAlex",
+   "title": "Multiobjective Source Location by a Two-Stage Execution Scheme With Learning Behavior-Promoted Quantum Imitation Algorithm",
+   "authors": [
+    "Ruiguo Li",
+    "Cong Li",
+    "Huai‐Ning Wu"
+   ],
+   "journal": "IEEE Transactions on Neural Networks and Learning Systems",
+   "date": "2026-11-27",
+   "abstract": "For the hybrid Gaussian field, this article establishes a multiobjective source location problem, which is addressed by multiagent systems subject to performance constraints under a two-stage execution scheme. By virtue of $l_{1}$ penalty technique, inequality constraints are equivalently handled via introducing a smooth function with exponential terms. At the planning stage, discrete path points toward the predicted field source are generated from robots, where a driven policy is designed by a learning behavior-promoted quantum imitation (LBPQI) algorithm and Pareto front theory for planning objectives. In consideration of an improved obstacle avoidance manner, a connected path without collisions between robots and obstacles is produced according to the discrete path points, such that a slick trajectory is planned via Bézier gentle principle. At the tracking stage, a reference trajectory is created together with the slick trajectory and an optimal linear velocity, where this linear velocity from tracking objectives is determined through LBPQI algorithm. In the shortage of the derivative of some variables, a guidance protocol with differential estimators is developed for a vehicle to track the reference trajectory in finite time, which guarantees that multiobjective source location is efficiently achieved. Combined with comparison algorithms, the validity is demonstrated for the proposed scheme.",
+   "url": "https://doi.org/10.1109/tnnls.2026.3739124",
+   "doi": "10.1109/tnnls.2026.3739124",
+   "pdf": "",
+   "first_seen": "2026-11-30T12:36:51+09:00"
+  },
+  "oa:W7240551394": {
+   "id": "oa:W7240551394",
+   "topic": "e-gov",
+   "origin": "OpenAlex",
+   "title": "Patterns of generative artificial intelligence use and associations with parental screen time: A cross-sectional study",
+   "authors": [
+    "Yousuke Imanishi",
+    "Maria Iorini",
+    "Sinchul Jwa",
+    "Masahiko Sakamoto",
+    "Ichiro Wada",
+    "Shoji F. Nakayama",
+    "Takahiro Tabuchi",
+    "Mai Uchida"
+   ],
+   "journal": "Telematics and Informatics",
+   "date": "2026-11-01",
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.tele.2026.102490",
+   "doi": "10.1016/j.tele.2026.102490",
+   "pdf": "",
+   "first_seen": "2026-11-30T12:36:51+09:00",
+   "abs_tries": 1
   }
  }
 }
