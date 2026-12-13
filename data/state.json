@@ -86423,7 +86423,7 @@
    "abstract": "This article develops the concept of Dreamy Stacks to analyze how India's Digital Public Infrastructures (DPIs) and the Startup India program are reconfiguring relations between the state, citizens, and techno-capitalism. It shows how the post-Aadhaar state increasingly renders itself as a stack of data layers that promises digital and financial inclusion, interoperability, and innovation, even as these infrastructures remain materially fragmented, failure-prone, and dependent on public subsidy. Through a relational and intermedial ethnographic approach to data infrastructures, the article maps how the promise of DPIs depends on tethering data-driven governance to entrepreneurial aspiration. Drawing on long-term ethnographic research in Rajasthan, it examines how “Rajasthan Stack”—a regional analogue of India Stack—is imagined, circulated, and only partially materialized as a set of Application Programming Interfaces and platforms. Attending to the disjuncture between promissory visions and lived experience, the article shows how the state-driven expansion of start-ups, incubators, and data centers in small cities re-spatializes global techno-futurity beyond metropolitan centers. Challenging universalist accounts that privilege scale, seamless platforms, formal markets, and stable data-value relations, Dreamy Stacks names a coeval, speculative, state-mediated architecture of futurity and failure through which global techno-capitalism is made unevenly, partially, and in practice.",
    "url": "https://doi.org/10.1177/01622439261485054",
    "doi": "10.1177/01622439261485054",
-   "pdf": "https://doi.org/10.1177/01622439261485054",
+   "pdf": "https://journals.sagepub.com/doi/pdf/10.1177/01622439261485054?download=true",
    "first_seen": "2026-09-19T09:28:05+09:00",
    "abstract_ko": "이 기사는 Dreamy Stacks의 개념을 개발하여 인도의 디지털 공공 인프라(DPI)와 Startup India 프로그램이 어떻게 국가, 시민, 기술 자본주의 간의 관계를 재구성하고 있는지 분석합니다. 이는 Aadhaar 이후 국가가 디지털 및 금융 포용성, 상호 운용성 및 혁신을 약속하는 데이터 계층 스택으로 점점 더 스스로를 렌더링하는 방식을 보여줍니다. 이러한 인프라는 여전히 실질적으로 단편화되어 있고 오류가 발생하기 쉽고 공공 보조금에 의존하고 있음에도 불구하고 말입니다. 데이터 인프라에 대한 관계형 및 중간적 민족지학적 접근 방식을 통해 이 기사에서는 데이터 기반 거버넌스를 기업가적 열망과 연결하는 데 DPI의 가능성이 어떻게 달라지는지 보여줍니다. 라자스탄의 장기적인 민족지 연구를 바탕으로 인도 스택의 지역적 유사체인 \"라자스탄 스택\"이 어떻게 상상되고, 유통되고, 애플리케이션 프로그래밍 인터페이스 및 플랫폼 세트로 부분적으로만 구체화되는지 조사합니다. 약속된 비전과 실제 경험 사이의 괴리에 주목하면서, 이 기사는 국가 주도의 소규모 도시의 스타트업, 인큐베이터 및 데이터 센터 확장이 어떻게 대도시 중심을 넘어 글로벌 기술 미래를 재공간화하는지 보여줍니다. 특권 규모, 원활한 플랫폼, 공식 시장 및 안정적인 데이터-가치 관계에 대한 도전적인 보편주의적 설명에서 Dreamy Stacks는 글로벌 기술 자본주의가 불균등하게, 부분적으로, 실제로 만들어지는 미래와 실패에 대한 공동적이고 투기적이며 국가 매개 아키텍처를 명명합니다.",
    "abs_tries": 0,
@@ -93787,7 +93787,7 @@
    "authors": [
     "Lisha Zhao",
     "Hongwei Ge",
-    "Su Shuzhi"
+    "SU Shuzhi"
    ],
    "journal": "Data Mining and Knowledge Discovery",
    "date": "2026-09-27",
@@ -96426,7 +96426,7 @@
    "abstract": "Machine learning (ML)-based nonresponse prediction in panel surveys enables selective interventions. However, the optimal use of ML predictions in Adaptive Survey Design (ASD) remains uncertain. We propose a method that integrates field experiment results on incentives, questionnaire length, and questionnaire content with ML-based propensity models to simulate ASD strategies ex-post with minimal assumptions. Using German panel data, we show that treating 15 percent of panelists, selected through ML-based predictions and R-indicator analysis, with increased cash incentives or a survey module on the respondents’ preferred topic can reduce nonresponse rates by up to 2 percentage points. These strategies also reduced bias in selected variables. We present our method as a framework for survey researchers to evaluate the expected outcomes of multiple ASD regimes simultaneously in a realistic setting. The framework helps identify both the criteria for allocating treatments to specific participant groups and the most effective modifications to the survey protocol.",
    "url": "https://doi.org/10.1177/00491241261492217",
    "doi": "10.1177/00491241261492217",
-   "pdf": "https://doi.org/10.1177/00491241261492217",
+   "pdf": "https://journals.sagepub.com/doi/pdf/10.1177/00491241261492217",
    "first_seen": "2026-10-01T10:23:42+09:00",
    "abstract_ko": "패널 설문조사의 머신러닝(ML) 기반 무응답 예측을 통해 선택적 개입이 가능합니다. 그러나 ASD(Adaptive Survey Design)에서 ML 예측을 최적으로 사용하는 방법은 여전히 ​​불확실합니다. 인센티브, 설문지 길이, 설문지 내용에 대한 현장 실험 결과를 ML 기반 성향 모델과 통합하여 최소한의 가정으로 ASD 전략을 사후에 시뮬레이션하는 방법을 제안합니다. 독일 패널 데이터를 사용하여 ML 기반 예측 및 R-지표 분석을 통해 선정된 패널리스트 15%를 현금 인센티브 증가 또는 응답자가 선호하는 주제에 대한 설문조사 모듈로 처리하면 무응답률을 최대 2% 포인트까지 줄일 수 있음을 보여줍니다. 이러한 전략은 또한 선택된 변수의 편향을 감소시켰습니다. 우리는 설문조사 연구자들이 현실적인 환경에서 여러 ASD 체제의 예상 결과를 동시에 평가할 수 있는 프레임워크로서 우리의 방법을 제시합니다. 프레임워크는 특정 참가자 그룹에 치료를 할당하기 위한 기준과 설문 조사 프로토콜에 대한 가장 효과적인 수정 사항을 모두 식별하는 데 도움이 됩니다.",
    "abs_tries": 0,
@@ -99247,7 +99247,7 @@
    "origin": "OpenAlex",
    "title": "A State-Constructed Third Sector: Rethinking Emergence and Institutionalization in Qatar",
    "authors": [
-    "Moosa Abdo Ali Elayah",
+    "Moosa Elayah",
     "Rabha BARJIT"
    ],
    "journal": "VOLUNTAS International Journal of Voluntary and Nonprofit Organizations",
@@ -106574,7 +106574,7 @@
    "title": "A network-based measure of cosponsorship influence on bill passage in the United States House of Representatives",
    "authors": [
     "Sarah Sotoudeh",
-    "Mason Alexander Porter",
+    "Mason A. Porter",
     "Sanjukta Krishnagopal"
    ],
    "journal": "EPJ Data Science",
@@ -107928,7 +107928,7 @@
    "abstract": "The Graded Response Model (GRM) is widely used for analyzing polytomous response data from attitude, personality, and character measurement instruments. However, when response data are collected from a range-restricted sample such as selected applicants, screened participants, or high-performing students, GRM discrimination parameters are systematically underestimated. No existing R package implements range-restriction bias correction specifically for GRM discrimination parameters. This paper introduces grmcor, an R package that implements the truncated normal standard deviation ratio correction for GRM discrimination parameters under direct range restriction. The package provides functions for estimating GRM parameters from restricted samples, applying the correction, comparing restricted and corrected estimates, visualizing bias patterns, and validating the correction procedure via Monte Carlo simulation. Monte Carlo results demonstrate that grmcor substantially reduces bias in discrimination parameter estimates, with mean bias reduced from -0.64 to near zero and RMSE reduced by approximately 52% under 50% range restriction. The package is freely available via GitHub.",
    "url": "https://doi.org/10.1177/01466216261492527",
    "doi": "10.1177/01466216261492527",
-   "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13646184/",
+   "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13646184/pdf/10.1177_01466216261492527.pdf",
    "first_seen": "2026-10-09T11:22:24+09:00",
    "abstract_ko": "GRM(Graded Response Model)은 태도, 성격 및 성격 측정 도구의 다각적 반응 데이터를 분석하는 데 널리 사용됩니다. 그러나 선택된 지원자, 선별된 참가자 또는 우수한 학생과 같은 범위가 제한된 표본에서 응답 데이터를 수집할 때 GRM 차별 매개변수는 체계적으로 과소평가됩니다. 기존 R 패키지는 GRM 식별 매개변수에 대해 특별히 범위 제한 바이어스 보정을 구현하지 않습니다. 이 문서에서는 직접 범위 제한 하에서 GRM 식별 매개변수에 대한 잘린 정규 표준편차 비율 보정을 구현하는 R 패키지인 grmcor를 소개합니다. 이 패키지는 제한된 샘플에서 GRM 매개변수를 추정하고, 수정을 적용하고, 제한 및 수정된 추정을 비교하고, 바이어스 패턴을 시각화하고, Monte Carlo 시뮬레이션을 통해 수정 절차를 검증하는 기능을 제공합니다. 몬테카를로 결과는 grmcor가 차별 매개변수 추정의 편향을 실질적으로 감소시키는 것을 보여줍니다. 평균 편향은 -0.64에서 거의 0으로 감소하고 RMSE는 50% 범위 제한 하에서 약 52% 감소합니다. 패키지는 GitHub를 통해 무료로 사용할 수 있습니다.",
    "abs_tries": 0,
@@ -112897,7 +112897,7 @@
    "authors": [
     "Francesco Nicoli",
     "Gregorio Buzzelli",
-    "Brian Michael Burgoon",
+    "Brian Burgoon",
     "Stefano Sacchi"
    ],
    "journal": "Social Science Computer Review",
@@ -117324,7 +117324,7 @@
    "origin": "OpenAlex",
    "title": "Registered Replication Report: Johns et al. (2005)",
    "authors": [
-    "Andrea Helena Stoevenbelt",
+    "Andrea H. Stoevenbelt",
     "Paulette Flore",
     "Matus Adamkovic",
     "Gabriel Baník",
@@ -117355,7 +117355,7 @@
     "D de Roos",
     "Ben Chugg",
     "P. Grünwald",
-    "Aaditya Ramdas"
+    "Aaditya Kumar Ramdas"
    ],
    "journal": "Biometrika",
    "date": "2026-10-15",
@@ -117650,7 +117650,7 @@
    "abstract": "Rapid workplace integration of artificial intelligence (AI) is reshaping work practices and challenging employees’ self-efficacy and well-being. This mixed-methods study examines these experiences using national survey data (N = 2109) and qualitative interviews (N = 54) with Finnish workers. Frequent AI use, AI-induced identity threat, and organizational AI deployment are associated with higher AI strain, whereas AI self-efficacy relates to frequent use, positive AI attitudes, and subjective well-being. Identity threat moderated several of these associations, highlighting the role of professional identity in AI-related experiences. Analysis drawing on Greimas’ semiotic modalities (must, can, know, and want) explains how these patterns are interpreted and negotiated in practice, revealing tensions between perceived self-efficacy and pressures to integrate AI. AI use was often described as voluntary. However, participants anticipated increasing competence demands and responsibility. The findings emphasize the need for organizational strategies that address identity-related challenges and support employee well-being in AI-driven work transformations.",
    "url": "https://doi.org/10.1177/14614448261488700",
    "doi": "10.1177/14614448261488700",
-   "pdf": "https://doi.org/10.1177/14614448261488700",
+   "pdf": "https://journals.sagepub.com/doi/pdf/10.1177/14614448261488700",
    "first_seen": "2026-10-17T09:39:58+09:00",
    "abstract_ko": "인공 지능(AI)의 신속한 작업장 통합은 업무 관행을 재편하고 직원의 자기 효능감과 웰빙에 도전하고 있습니다. 이 혼합 방법 연구는 전국 설문 조사 데이터(N = 2109)와 핀란드 근로자와의 질적 인터뷰(N = 54)를 사용하여 이러한 경험을 조사합니다. 빈번한 AI 사용, AI로 인한 신원 위협 및 조직적 AI 배포는 AI 부담 증가와 관련이 있는 반면, AI 자기 효능은 빈번한 AI 사용, 긍정적인 AI 태도 및 주관적 웰빙과 관련이 있습니다. 정체성 위협은 이러한 연관성 중 일부를 완화하여 AI 관련 경험에서 전문적 정체성의 역할을 강조했습니다. Greimas의 기호학적 양상(해야 함, 할 수 있음, 알아야 함, 알고 싶어함)을 바탕으로 한 분석은 이러한 패턴이 실제로 어떻게 해석되고 협상되는지 설명하여 인지된 자기 효능과 AI 통합에 대한 압력 사이의 긴장을 드러냅니다. AI 사용은 종종 자발적인 것으로 묘사되었습니다. 그러나 참가자들은 역량 요구와 책임이 증가할 것으로 예상했습니다. 연구 결과는 AI 기반 업무 혁신에서 정체성 관련 문제를 해결하고 직원 복지를 지원하는 조직 전략의 필요성을 강조합니다.",
    "abs_tries": 0,
@@ -128707,7 +128707,7 @@
    "abstract": "How to understand and attend to material differences in race and skin color in practice is a salient issue in American dermatology. For dermatologists, it is important to understand and articulate the material bases for differences in skin color, especially as they attempt not to reproduce disparities in care and attention along racial lines. In this paper, I present three scales through which dermatologists understand skin color and race: the clinical scale, the microscopic scale, and the geographic scale. I argue that across these scales, even as dermatologists attempt to evade talking about race explicitly, racialist logics about fundamental differences between racial groups continue to undergird the stories dermatologists tell about differences in skin color. One of the predominant ways dermatologists attempt to engage with skin color more ethically is through limiting explicitly racial language. However, I argue that these approaches can end up problematizing innate differences between people rather than problematizing the racism that produces material differences in outcomes. Moreover, I suggest that racialized narratives remain durable across perceptual scales that dermatologists shift between in their daily practices and that these narratives naturalize rather than challenge racialized differences.",
    "url": "https://doi.org/10.1177/01622439261466339",
    "doi": "10.1177/01622439261466339",
-   "pdf": "https://doi.org/10.1177/01622439261466339",
+   "pdf": "https://journals.sagepub.com/doi/pdf/10.1177/01622439261466339",
    "first_seen": "2026-11-01T10:19:53+09:00",
    "abstract_ko": "실제로 인종과 피부색의 실질적인 차이를 이해하고 주의를 기울이는 방법은 미국 피부과에서 중요한 문제입니다. 피부과 전문의의 경우 피부색 차이의 물질적 기반을 이해하고 명확하게 설명하는 것이 중요합니다. 특히 인종에 따른 관리 및 관심의 차이를 재현하지 않으려고 하기 때문입니다. 본 논문에서는 피부과 전문의가 피부색과 인종을 이해하는 세 가지 척도, 즉 임상적 척도, ​​현미경적 척도, ​​지리적 척도를 제시합니다. 나는 이러한 척도 전반에 걸쳐 피부과 의사들이 인종에 대해 명시적으로 이야기하는 것을 회피하려고 시도하더라도 인종 그룹 간의 근본적인 차이에 대한 인종주의적 논리가 피부과 의사들이 피부색의 차이에 대해 말하는 이야기를 계속해서 뒷받침한다고 주장합니다. 피부과 전문의가 피부색을 보다 윤리적으로 다루려고 시도하는 주요 방법 중 하나는 명시적으로 인종적 언어를 제한하는 것입니다. 그러나 나는 이러한 접근 방식이 결국 결과의 물질적 차이를 낳는 인종차별을 문제화하기보다는 사람들 사이의 타고난 차이를 문제화하게 될 수 있다고 주장합니다. 더욱이, 나는 피부과 전문의가 일상 진료에서 전환하는 지각 척도 전반에 걸쳐 인종화된 내러티브가 지속성을 유지하고 이러한 내러티브가 인종화된 차이에 도전하기보다는 자연화한다고 제안합니다.",
    "abs_tries": 0,
@@ -137057,7 +137057,7 @@
    "abstract": "The proliferation of artificial intelligence (AI)-generated content across digital platforms has sparked urgent institutional responses, most focused on detection tools that treat synthetic content as a form of pollution—or more colloquially “slop”—requiring technical mitigation. We argue that such approaches are insufficient. Instead, we propose the analytical category SLOP, distinct from its vernacular dismissal, to name a condition rather than a class of objects: information ecosystems in which AI-generated content has reached sufficient scale and surface competence that the signals once used to evaluate quality no longer reliably do so. What has become scarce is not content but the means of judging it. Under this condition, the value and potential harm of any given artifact emerge not from properties innate to the content but from social context—who produces it, who engages with it, and with what motivations. Existing frameworks are useful but inadequate. Spam scholarship identifies the infrastructures of attention through which AI-generated content flows; misinformation research illuminates the participatory aspects of this content creation; and detection work can isolate the technical signals that mark AI use. Yet none accounts for the relational properties emerging around synthetic content, which is actively sought out by some users, unlike spam, and neither reliably false nor intended to deceive, as with misinformation. We characterize SLOP along three dimensions (production, reception, and effects), drawing on platform studies and cultural sociology to propose a research agenda spanning ethnographies of production, studies of reception, and analysis of institutional effects and governance.",
    "url": "https://doi.org/10.1177/20539517261506941",
    "doi": "10.1177/20539517261506941",
-   "pdf": "https://doi.org/10.1177/20539517261506941",
+   "pdf": "https://journals.sagepub.com/doi/pdf/10.1177/20539517261506941",
    "first_seen": "2026-11-14T11:34:25+09:00",
    "abs_tries": 0,
    "ko_tries": 0,
@@ -147351,7 +147351,7 @@
    "title": "Conformal changepoint localization",
    "authors": [
     "Rohan Hore",
-    "Aaditya Ramdas"
+    "Aaditya Kumar Ramdas"
    ],
    "journal": "Biometrika",
    "date": "2026-11-13",
@@ -151780,7 +151780,7 @@
    "title": "What Is the Long-Term Value of Reliability?",
    "authors": [
     "Chenyu Qiu",
-    "Xu Kuang",
+    "Kuang Xu",
     "Inessa Liskovich",
     "Ali Rauh",
     "Stefan Wager"
@@ -153247,7 +153247,7 @@
    "origin": "OpenAlex",
    "title": "Misconceptions of artificial intelligence: the modern seer as a synthesis of human knowledge without consciousness, emotion, or moral sill",
    "authors": [
-    "Sarfaraz Niazi",
+    "Sarfaraz K. Niazi",
     "Mikołaj Stańczak"
    ],
    "journal": "AI and Ethics",
@@ -160064,7 +160064,7 @@
     "Paula Rossi",
     "Jim Broch Skarli",
     "Maria Petrescu",
-    "Edwina Yida Zhu"
+    "Yida Zhu"
    ],
    "journal": "Public Money & Management",
    "date": "2026-11-30",
@@ -161755,7 +161755,7 @@
    "abstract": "",
    "url": "https://doi.org/10.1007/s43681-026-01534-0",
    "doi": "10.1007/s43681-026-01534-0",
-   "pdf": "https://zenodo.org/records/25040740",
+   "pdf": "https://zenodo.org/records/25040740/files/UCAB_Manuscript_BEST?download=1",
    "first_seen": "2026-12-03T02:40:53+09:00",
    "abs_tries": 3,
    "ko_tries": 0
@@ -163423,7 +163423,7 @@
    "origin": "OpenAlex",
    "title": "Introduction: The Politics of Private Health Insurance",
    "authors": [
-    "Adrianna L. McIntyre",
+    "Adrianna McIntyre",
     "Miranda Yaver"
    ],
    "journal": "Journal of Health Politics Policy and Law",
@@ -165795,7 +165795,7 @@
    "abstract": "Proximal causal inference enables identification and estimation of causal effects under unmeasured confounding by leveraging two types of observed proxies: negative control treatments and negative control outcomes. In the point exposure setting, this framework has primarily been applied to estimands comparing counterfactual outcomes under interventions that depend at most on baseline covariates. For continuous exposures, an alternative class of interventions, often called modified treatment policies (MTPs), deterministically modifies the natural exposure level in a prespecified manner. In this work, we address proximal causal inference for counterfactual means under MTPs. We study identification of mean outcomes under MTPs in the presence of unmeasured confounding, leveraging measured negative control treatments and outcomes. We propose estimation strategies based on modern debiased machine learning techniques, using nonparametric estimators of nuisance functions to avoid restrictive parametric assumptions. Our work is motivated by interest in evaluating a post-vaccination immune marker as a surrogate endpoint for subsequent COVID-19 infection using data from the vaccine arm of a vaccine efficacy trial, in which both the immune marker and infection outcome are assessed post-randomization. Because the immune marker is itself not randomized, its relationship with subsequent COVID-19 infection may be confounded by unmeasured determinants of immune response. We illustrate the applicability of our approach using data from such a trial and evaluate its finite-sample performance through simulation experiments.",
    "url": "https://doi.org/10.1093/biomtc/ujag206",
    "doi": "10.1093/biomtc/ujag206",
-   "pdf": "https://arxiv.org/pdf/2512.12038",
+   "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13836078/",
    "first_seen": "2026-12-06T12:22:07+09:00",
    "abstract_ko": "근위 인과 추론을 사용하면 두 가지 유형의 관찰된 프록시(음성 대조 치료 및 음성 대조 결과)를 활용하여 측정되지 않은 교란 하에서 인과 효과를 식별하고 추정할 수 있습니다. 포인트 노출 설정에서 이 프레임워크는 기껏해야 기준선 공변량에 의존하는 개입 하에서 반사실적 결과를 비교하는 추정에 주로 적용되었습니다. 지속적인 노출의 경우, 종종 수정된 치료 정책(MTP)이라고 불리는 대체 개입 클래스가 사전 지정된 방식으로 자연 노출 수준을 결정론적으로 수정합니다. 이 연구에서 우리는 MTP에 따른 반사실적 수단에 대한 근위 인과 추론을 다룹니다. 우리는 측정된 음성 대조 치료 및 결과를 활용하여 측정되지 않은 혼란이 있는 경우 MTP에서 평균 결과의 식별을 연구합니다. 우리는 제한적인 모수적 가정을 피하기 위해 성가신 함수의 비모수적 추정기를 사용하여 현대적인 편향이 제거된 기계 학습 기술을 기반으로 한 추정 전략을 제안합니다. 우리의 작업은 무작위 배정 후 면역 지표와 감염 결과를 모두 평가하는 백신 유효성 시험의 백신 부문에서 얻은 데이터를 사용하여 후속 코로나19 감염에 대한 대리 종료점으로 백신 접종 후 면역 지표를 평가하려는 관심에서 동기가 부여되었습니다. 면역 표지자 자체는 무작위화되어 있지 않기 때문에, 후속 코로나19 감염과의 관계는 측정되지 않은 면역 반응 결정 요인으로 인해 혼동될 수 있습니다. 우리는 앱을 설명합니다",
    "abs_tries": 0,
@@ -168267,7 +168267,7 @@
    "abstract": "Religiosity has been found to be a strong determinant of whether people volunteer. In Central European countries, however, Czechs volunteer more than their surrounding, more religious, nations. We therefore investigate what is behind this inverse relationship. Using data from a questionnaire survey of 2,034 respondents in Central Europe (Czechia, Hungary, Poland, and Slovakia), and employing the PLS-SEM model, we tested how religion affects people’s motivation to volunteer. In total, 1,356 people in our sample were involved in formal or informal volunteering at some point in the past or present. The results indicate a positive relationship between religion and formal volunteering. Nevertheless, social capital provides a stronger explanation for volunteering. Our explanation for the higher engagement of the secular nation is that social capital outweighs both the influence of religion and human capital.",
    "url": "https://doi.org/10.1017/s0957876526001002",
    "doi": "10.1017/s0957876526001002",
-   "pdf": "https://doi.org/10.1017/s0957876526001002",
+   "pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/95B2A5B3066B738995F0D8AF8BE50E6E/S0957876526001002a.pdf/div-class-title-religiosity-in-formal-volunteering-a-comparison-of-a-secular-and-religious-nations-in-central-europe-div.pdf",
    "first_seen": "2026-12-10T19:35:38+09:00",
    "abstract_ko": "종교성은 사람들의 자원봉사 여부를 결정하는 강력한 요인인 것으로 밝혀졌습니다. 그러나 중부 유럽 국가에서는 체코인들이 주변의 종교적인 국가들보다 더 많이 자원 봉사를 하고 있습니다. 그러므로 우리는 이 역관계 뒤에 무엇이 있는지 조사합니다. 중부 유럽(체코, 헝가리, 폴란드, 슬로바키아)의 응답자 2,034명을 대상으로 한 설문 조사 데이터를 사용하고 PLS-SEM 모델을 사용하여 종교가 사람들의 자원 봉사 동기에 어떤 영향을 미치는지 테스트했습니다. 우리 표본 중 총 1,356명이 과거나 현재의 특정 시점에 공식 또는 비공식 자원봉사에 참여했습니다. 결과는 종교와 공식 자원봉사 사이에 긍정적인 관계가 있음을 나타냅니다. 그럼에도 불구하고, 사회적 자본은 자원봉사에 대한 더 강력한 설명을 제공합니다. 세속 국가의 더 높은 참여에 대한 우리의 설명은 사회적 자본이 종교와 인적 자본의 영향력보다 더 크다는 것입니다.",
    "abs_tries": 0,
@@ -169194,7 +169194,7 @@
    "abstract": "The analysis of a family of tests by Bonferroni or FDR (false discovery rate) starts with the individual uncorrected p-values of each test. It then determines the p-values that deserve closer scrutiny by crossing the ordered non-decreasing sequence of p-values with a predetermined non-decreasing function of their ranks. The function is constant for the Bonferroni procedure and linearly increasing for the FDR. In this note, we consider other choices and show which error control results from them.",
    "url": "https://doi.org/10.1080/00031305.2026.2762982",
    "doi": "10.1080/00031305.2026.2762982",
-   "pdf": "",
+   "pdf": "https://infoscience.epfl.ch/handle/20.500.14299/270440",
    "first_seen": "2026-12-10T19:35:38+09:00",
    "abstract_ko": "Bonferroni 또는 FDR(잘못 발견률)에 의한 일련의 테스트 분석은 각 테스트의 수정되지 않은 개별 p-값으로 시작됩니다. 그런 다음 순서가 있는 감소하지 않는 p-값 시퀀스를 해당 순위의 미리 결정된 감소하지 않는 함수와 교차하여 자세히 조사할 가치가 있는 p-값을 결정합니다. 이 함수는 Bonferroni 절차에서는 일정하고 FDR에서는 선형적으로 증가합니다. 이 노트에서는 다른 선택 사항을 고려하고 그 선택으로 인해 어떤 오류 제어가 발생하는지 보여줍니다.",
    "abs_tries": 0,
@@ -169249,7 +169249,7 @@
    "authors": [
     "Michael Wieck-Sosa",
     "Michel Ferreira Cardia Haddad",
-    "Aaditya Ramdas"
+    "Aaditya Kumar Ramdas"
    ],
    "journal": "Journal of Business and Economic Statistics",
    "date": "2026-12-08",
@@ -169629,7 +169629,7 @@
    "abstract": "",
    "url": "https://doi.org/10.1007/s10614-026-11537-y",
    "doi": "10.1007/s10614-026-11537-y",
-   "pdf": "",
+   "pdf": "https://cronfa.swan.ac.uk/Record/cronfa73365/Download/73365__38285__90e43b1211754677b411b43259028846.pdf",
    "first_seen": "2026-12-10T19:35:38+09:00",
    "abs_tries": 3,
    "ko_tries": 0
@@ -169777,7 +169777,7 @@
    "doi": "10.1007/s10614-026-11530-5",
    "pdf": "",
    "first_seen": "2026-12-10T19:35:38+09:00",
-   "abs_tries": 2,
+   "abs_tries": 3,
    "ko_tries": 0
   },
   "oa:W7248795340": {
@@ -169795,7 +169795,7 @@
    "doi": "10.1007/s10614-026-11506-5",
    "pdf": "",
    "first_seen": "2026-12-10T19:35:38+09:00",
-   "abs_tries": 1,
+   "abs_tries": 2,
    "ko_tries": 0
   },
   "oa:W7248812078": {
@@ -169816,7 +169816,7 @@
    "doi": "10.1007/s10614-026-11522-5",
    "pdf": "",
    "first_seen": "2026-12-10T19:35:38+09:00",
-   "abs_tries": 1,
+   "abs_tries": 2,
    "ko_tries": 0
   },
   "oa:W7248832788": {
@@ -169854,7 +169854,7 @@
    "doi": "10.1007/s10614-026-11523-4",
    "pdf": "",
    "first_seen": "2026-12-10T19:35:38+09:00",
-   "abs_tries": 1,
+   "abs_tries": 2,
    "ko_tries": 0
   },
   "oa:W7248843564": {
@@ -169913,7 +169913,7 @@
    "doi": "10.1007/s43681-026-01582-6",
    "pdf": "",
    "first_seen": "2026-12-10T19:35:38+09:00",
-   "abs_tries": 1,
+   "abs_tries": 2,
    "ko_tries": 0
   },
   "oa:W7248866018": {
@@ -169932,7 +169932,7 @@
    "doi": "10.1007/s10614-026-11504-7",
    "pdf": "",
    "first_seen": "2026-12-10T19:35:38+09:00",
-   "abs_tries": 1,
+   "abs_tries": 2,
    "ko_tries": 0
   },
   "oa:W7247756254": {
@@ -169976,7 +169976,7 @@
    "doi": "10.1016/j.artint.2026.104664",
    "pdf": "https://arxiv.org/pdf/2206.00238",
    "first_seen": "2026-12-10T19:35:38+09:00",
-   "abs_tries": 1,
+   "abs_tries": 2,
    "ko_tries": 0
   },
   "oa:W7222773108": {
@@ -170100,7 +170100,7 @@
    "doi": "10.1016/j.telpol.2026.103364",
    "pdf": "",
    "first_seen": "2026-12-10T19:35:38+09:00",
-   "abs_tries": 1,
+   "abs_tries": 2,
    "ko_tries": 0
   },
   "oa:W7250069663": {
@@ -170142,7 +170142,7 @@
    "doi": "10.1016/j.telpol.2026.103377",
    "pdf": "",
    "first_seen": "2026-12-10T19:35:38+09:00",
-   "abs_tries": 1,
+   "abs_tries": 2,
    "ko_tries": 0
   },
   "oa:W7248756432": {
@@ -170344,7 +170344,7 @@
    "abstract": "Systemic approaches to democratic innovation call for a public sector open to civil society and citizens beyond episodic and piecemeal participation. Among democratic innovation practices lies collaborative governance, and, specifically, an emerging expression of it: systemic collaborative governance. Systemic collaborative governance is a subtype of collaborative governance convened by a public authority, characterised by its long-term and multi-issue orientation. This study applies Qualitative Comparative Analysis (QCA) to 13 cases of local and subregional governance in the European Union to examine how the factors behind the implementation of systemic collaborative governance interact in practice. The research describes two causal pathways leading to the implementation of this subtype of collaborative governance: a primarily supply-driven one and a demand-driven one. Findings show that prior administrative experience and the conjunction of party-system demand for participation and initial external funding are sufficient pathways to implement this form of democratic innovation, albeit with different implications.",
    "url": "https://doi.org/10.1080/03003930.2026.2774420",
    "doi": "10.1080/03003930.2026.2774420",
-   "pdf": "https://doi.org/10.1080/03003930.2026.2774420",
+   "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/03003930.2026.2774420?needAccess=true",
    "first_seen": "2026-12-11T20:39:33+09:00",
    "abstract_ko": "민주적 혁신에 대한 체계적인 접근 방식은 일시적이고 단편적인 참여를 넘어 시민 사회와 시민에게 열려 있는 공공 부문을 요구합니다. 민주적 혁신 관행 중에는 협력적 거버넌스가 있으며, 특히 이를 표현하는 체계적 협력적 거버넌스가 있습니다. 체계적인 협업 거버넌스는 공공 기관이 소집하는 협업 거버넌스의 하위 유형으로, 장기적이고 다양한 문제를 지향하는 것이 특징입니다. 본 연구에서는 유럽연합의 지방 및 소지역 거버넌스 13개 사례에 QCA(Qualitative Comparative Analysis)를 적용하여 체계적인 협업 거버넌스 구현의 요인이 실제로 어떻게 상호 작용하는지 살펴봅니다. 이 연구는 이러한 하위 유형의 협력적 거버넌스 구현으로 이어지는 두 가지 인과 경로, 즉 주로 공급 중심의 경로와 수요 중심의 경로를 설명합니다. 조사 결과에 따르면 이전 행정 경험과 정당 시스템의 참여 요구 및 초기 외부 자금 조달이 이러한 형태의 민주적 혁신을 구현하는 데 충분한 경로임이 밝혀졌습니다.",
    "abs_tries": 0,
@@ -170495,7 +170495,7 @@
    "doi": "10.1080/01900692.2026.2770187",
    "pdf": "",
    "first_seen": "2026-12-11T20:39:33+09:00",
-   "abs_tries": 1,
+   "abs_tries": 2,
    "ko_tries": 0
   },
   "oa:W7250238696": {
@@ -170573,7 +170573,7 @@
    "doi": "10.1086/743401",
    "pdf": "",
    "first_seen": "2026-12-11T20:39:33+09:00",
-   "abs_tries": 1,
+   "abs_tries": 2,
    "ko_tries": 0
   },
   "oa:W7250212486": {
@@ -170881,7 +170881,7 @@
    "abstract": "Machine learning algorithms often assume that training samples are independent. When data points are connected by a network, the induced dependency between samples is both a challenge, reducing effective sample size, and an opportunity to improve prediction by leveraging information from network neighbors. Multiple methods taking advantage of this opportunity are available, but many, including graph neural networks, are not easily interpretable, limiting their usefulness for understanding how models make predictions. Others, such as network-assisted linear regression, are interpretable but often yield worse prediction performance. We bridge this gap by proposing a family of flexible network-assisted models built upon a generalization of random forests (RF+), which achieves highly-competitive prediction accuracy and can be understood through intrinsic interpretability measures, derived directly from the model parameters and structure. In particular, we develop a suite of interpretation tools that enable researchers to both identify important features that drive model predictions and quantify the importance of the network contribution to prediction. Importantly, we provide global and local feature importances as well as sample influence measures to assess the impact of individual observations. This suite of tools broadens the scope and applicability of network-assisted machine learning for high-impact problems where interpretability and transparency are essential.",
    "url": "https://doi.org/10.1080/10618600.2026.2776102",
    "doi": "10.1080/10618600.2026.2776102",
-   "pdf": "https://doi.org/10.1080/10618600.2026.2776102",
+   "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/10618600.2026.2776102?needAccess=true",
    "first_seen": "2026-12-11T20:39:33+09:00",
    "abstract_ko": "기계 학습 알고리즘은 훈련 샘플이 독립적이라고 가정하는 경우가 많습니다. 데이터 포인트가 네트워크로 연결되면 샘플 간에 유도된 종속성은 문제가 되어 효과적인 샘플 크기를 줄이는 동시에 네트워크 이웃의 정보를 활용하여 예측을 개선할 수 있는 기회도 됩니다. 이 기회를 활용하는 여러 가지 방법을 사용할 수 있지만 그래프 신경망을 포함한 많은 방법은 쉽게 해석할 수 없어 모델이 예측하는 방법을 이해하는 데 유용성이 제한됩니다. 네트워크 지원 선형 회귀와 같은 다른 것들은 해석이 가능하지만 예측 성능이 더 나쁜 경우가 많습니다. 우리는 경쟁이 치열한 예측 정확도를 달성하고 모델 매개변수 및 구조에서 직접 파생된 본질적인 해석 가능성 측정을 통해 이해할 수 있는 랜덤 포레스트(RF+)의 일반화를 기반으로 구축된 유연한 네트워크 지원 모델 제품군을 제안하여 이러한 격차를 해소합니다. 특히, 우리는 연구자들이 모델 예측을 주도하는 중요한 특징을 식별하고 예측에 대한 네트워크 기여의 중요성을 정량화할 수 있는 일련의 해석 도구를 개발합니다. 중요한 것은 개별 관찰의 영향을 평가하기 위해 글로벌 및 로컬 기능 중요도와 샘플 영향 측정값을 제공한다는 것입니다. 이 도구 모음은 해석 가능성과 투명성이 필수적인 영향력이 큰 문제에 대한 네트워크 지원 기계 학습의 범위와 적용 가능성을 확장합니다.",
    "abs_tries": 0,
@@ -170904,7 +170904,7 @@
    "doi": "10.1007/s11222-026-11037-x",
    "pdf": "",
    "first_seen": "2026-12-11T20:39:33+09:00",
-   "abs_tries": 1,
+   "abs_tries": 2,
    "ko_tries": 0
   },
   "oa:W4410491164": {
@@ -171276,7 +171276,9 @@
    "doi": "10.1017/s0143814x26101421",
    "pdf": "https://doi.org/10.1017/s0143814x26101421",
    "first_seen": "2026-12-12T20:54:44+09:00",
-   "abstract_ko": "문제가 있다고 널리 인식되는 법의 복잡성은 (a) 법의 길이, (b) 법의 이해성, (c) 법의 상호 연결성을 비롯한 다양한 방식으로 측정되었습니다. 우리는 개별 법률 간의 상호의존성을 반영하는 경로 의존적 복잡성에 대한 시스템 수준의 통계적 측정을 제안합니다. 호주 법률 개혁 위원회의 데이터를 사용하여 우리는 입법 패턴이 1970년대 말까지 예상되는 통계적 한계를 준수함을 입증합니다. 그 기간부터 우리는 법 간의 상호의존성과 관련된 경로 의존적 강화 역학에 의해 추진되어 크고 복잡한 \"괴물 행위\"로 이어지는 복잡성의 증가를 드러냅니다. 우리는 과도한 복잡성은 경로 의존적인 시스템 수준의 문제이며, 이는 단순한 \"평범한 언어\" 법령 단순화로는 해결할 수 없는 민주적 정당성에 대한 문제를 예고한다고 주장합니다."
+   "abstract_ko": "문제가 있다고 널리 인식되는 법의 복잡성은 (a) 법의 길이, (b) 법의 이해성, (c) 법의 상호 연결성을 비롯한 다양한 방식으로 측정되었습니다. 우리는 개별 법률 간의 상호의존성을 반영하는 경로 의존적 복잡성에 대한 시스템 수준의 통계적 측정을 제안합니다. 호주 법률 개혁 위원회의 데이터를 사용하여 우리는 입법 패턴이 1970년대 말까지 예상되는 통계적 한계를 준수함을 입증합니다. 그 기간부터 우리는 법 간의 상호의존성과 관련된 경로 의존적 강화 역학에 의해 추진되어 크고 복잡한 \"괴물 행위\"로 이어지는 복잡성의 증가를 드러냅니다. 우리는 과도한 복잡성은 경로 의존적인 시스템 수준의 문제이며, 이는 단순한 \"평범한 언어\" 법령 단순화로는 해결할 수 없는 민주적 정당성에 대한 문제를 예고한다고 주장합니다.",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7133966764": {
    "id": "oa:W7133966764",
@@ -171295,7 +171297,9 @@
    "doi": "10.1007/s11077-026-09640-w",
    "pdf": "https://doi.org/10.21203/rs.3.rs-8766726/v1",
    "first_seen": "2026-12-12T20:54:44+09:00",
-   "abstract_ko": "최근 몇 년간 학제간 연구와 정책 연구에서 인과관계 체계 매핑의 사용이 증가했습니다. 인과관계 체계 맵은 일반적으로 제작에 대한 이해관계자의 의견에 의존합니다. 이는 잘 작동하지만 사용 가능한 데이터를 완전히 활용하지 못하고 시간이 많이 걸릴 수 있습니다. 대부분의 주제에는 쉽게 식별할 수 있는 학술 문헌, 회색 문헌, 정책 문서에 풍부한 텍스트 데이터가 있습니다. 인과관계 체계 매핑 연습을 지원하기 위해 이 데이터를 사용하면 연습을 더욱 포괄적이고 증거와 연결할 수 있는 잠재력이 있습니다. 본 논문에서는 문헌 텍스트를 사용하여 인과 시스템 맵을 구성하는 자연어 처리(NLP) 기반 파이프라인을 개발합니다. 전력 부문 탈탄소화 정책을 예로 사용하고 그 결과를 관련 참여 활동과 비교하여 매핑 활동 속도를 높일 수 있는 적절한 기술, 전략 및 잠재적 위험을 탐색합니다. 결과적으로 NLP로 생성된 맵은 친숙한 요소와 논리적인 개별 관계를 포착하며, 이 모두는 원본 참조를 추적할 수 있어 투명성과 검증 가능성을 보장합니다. 그러나 전반적인 구조는 근본적인 인과 메커니즘보다는 문헌의 관심 패턴을 반영하는 경향이 있으며, 더 길고 현실적인 인과 관계보다는 정책과 결과 사이의 직접적 연결을 지나치게 강조합니다. 대조적으로, 참여 지도는 더 명확하고 목적 중심적인 구조를 가지고 있습니다."
+   "abstract_ko": "최근 몇 년간 학제간 연구와 정책 연구에서 인과관계 체계 매핑의 사용이 증가했습니다. 인과관계 체계 맵은 일반적으로 제작에 대한 이해관계자의 의견에 의존합니다. 이는 잘 작동하지만 사용 가능한 데이터를 완전히 활용하지 못하고 시간이 많이 걸릴 수 있습니다. 대부분의 주제에는 쉽게 식별할 수 있는 학술 문헌, 회색 문헌, 정책 문서에 풍부한 텍스트 데이터가 있습니다. 인과관계 체계 매핑 연습을 지원하기 위해 이 데이터를 사용하면 연습을 더욱 포괄적이고 증거와 연결할 수 있는 잠재력이 있습니다. 본 논문에서는 문헌 텍스트를 사용하여 인과 시스템 맵을 구성하는 자연어 처리(NLP) 기반 파이프라인을 개발합니다. 전력 부문 탈탄소화 정책을 예로 사용하고 그 결과를 관련 참여 활동과 비교하여 매핑 활동 속도를 높일 수 있는 적절한 기술, 전략 및 잠재적 위험을 탐색합니다. 결과적으로 NLP로 생성된 맵은 친숙한 요소와 논리적인 개별 관계를 포착하며, 이 모두는 원본 참조를 추적할 수 있어 투명성과 검증 가능성을 보장합니다. 그러나 전반적인 구조는 근본적인 인과 메커니즘보다는 문헌의 관심 패턴을 반영하는 경향이 있으며, 더 길고 현실적인 인과 관계보다는 정책과 결과 사이의 직접적 연결을 지나치게 강조합니다. 대조적으로, 참여 지도는 더 명확하고 목적 중심적인 구조를 가지고 있습니다.",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7250336447": {
    "id": "oa:W7250336447",
@@ -171313,7 +171317,9 @@
    "doi": "10.1017/s0143814x26101469",
    "pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/9FD02C74D580D87F9DC38D0E81387173/S0143814X26101469a.pdf/div-class-title-restoring-the-policy-cycle-the-case-of-the-ex-ante-feasibility-test-div.pdf",
    "first_seen": "2026-12-12T20:54:44+09:00",
-   "abstract_ko": "EAFT(사전 타당성 테스트)에는 구현을 담당할 기관이 새로운 정책 제안의 타당성, 효율성 및 영향에 대한 사전 평가를 수반합니다. 기관은 EAFT를 통해 어느 정도까지 정책 영향력을 행사할 수 있나요? 네덜란드 고용보험청(Dutch Employee Insurance Agency)이 수행한 4개의 EAFT를 분석하여 다양한 수준(전략적, 운영적, 전술적) 및 정책 주기의 여러 단계에서 기관의 정책 영향력을 결정합니다. 조사 결과에 따르면 영향력은 대부분 운영 및 전술적 수준에 있지만 놀랍게도 정책 주기 초기에 나타납니다. 모부처는 EAFT를 사용하여 의회 정책 서류의 일부로 EAFT의 긍정적인 결과를 목표로 정책 수립에 해당 기관을 참여시킵니다. 따라서 EAFT는 정책 결정 과정에서 기관의 역할을 강화하고 기관을 서로 거리를 두어 단절된 정책 주기를 복원할 수 있습니다."
+   "abstract_ko": "EAFT(사전 타당성 테스트)에는 구현을 담당할 기관이 새로운 정책 제안의 타당성, 효율성 및 영향에 대한 사전 평가를 수반합니다. 기관은 EAFT를 통해 어느 정도까지 정책 영향력을 행사할 수 있나요? 네덜란드 고용보험청(Dutch Employee Insurance Agency)이 수행한 4개의 EAFT를 분석하여 다양한 수준(전략적, 운영적, 전술적) 및 정책 주기의 여러 단계에서 기관의 정책 영향력을 결정합니다. 조사 결과에 따르면 영향력은 대부분 운영 및 전술적 수준에 있지만 놀랍게도 정책 주기 초기에 나타납니다. 모부처는 EAFT를 사용하여 의회 정책 서류의 일부로 EAFT의 긍정적인 결과를 목표로 정책 수립에 해당 기관을 참여시킵니다. 따라서 EAFT는 정책 결정 과정에서 기관의 역할을 강화하고 기관을 서로 거리를 두어 단절된 정책 주기를 복원할 수 있습니다.",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7250344569": {
    "id": "oa:W7250344569",
@@ -171330,7 +171336,9 @@
    "doi": "10.1002/app5.70113",
    "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/app5.70113",
    "first_seen": "2026-12-12T20:54:44+09:00",
-   "abstract_ko": "중국의 지역 질서는 여전히 논쟁의 대상이며, 기존 문헌에서는 모순된 견해를 제시하고 있습니다. 이 문제를 해결하기 위해 본 논문에서는 지역안보복합체 이론을 활용하고 천하주의 관점을 도입하여 이론적 틀을 구축했다. 그런 다음 이 프레임워크를 적용하여 일대일로 이니셔티브(BRI), ASEAN-RCEP, 상하이협력기구(SCO) 등 세 가지 주요 사례를 통해 중국의 지역 참여를 분석합니다. 이 프레임워크 내에서 두 가지 차원인 천하(Tianxia)와 권력(Power)은 경쟁적 천하(Competitive Tianxia), 실용적 천하(Pragmatic Tianxia), 단일 천하(Uniary Tianxia), 공통 천하(Common Tianxia)라는 4가지 이상형 지역 질서를 생성합니다. 본 연구는 현대 중국의 지역 정치 참여가 천하와 권력의 균형을 이루는 '공통 천하' 질서를 향해 나아가고 있음을 발견했다. 이 연구는 중국의 지역 정치 분석에 기여할 뿐만 아니라 지역 조직을 조사하는 데 천하주의 관점을 제공합니다. 중국의 부상이라는 맥락에서 일방적인 지배 없이 비패권적 부상을 이론화하는 것이 중요하다. 천하주의와 지역 역학 사이의 상호 작용은 중요한 통찰력을 제공합니다. 권력은 지역 질서를 형성하는 중국의 능력을 설명하는 반면, 톈샤는 그 질서가 관계적으로 수용되는 정도를 설명합니다."
+   "abstract_ko": "중국의 지역 질서는 여전히 논쟁의 대상이며, 기존 문헌에서는 모순된 견해를 제시하고 있습니다. 이 문제를 해결하기 위해 본 논문에서는 지역안보복합체 이론을 활용하고 천하주의 관점을 도입하여 이론적 틀을 구축했다. 그런 다음 이 프레임워크를 적용하여 일대일로 이니셔티브(BRI), ASEAN-RCEP, 상하이협력기구(SCO) 등 세 가지 주요 사례를 통해 중국의 지역 참여를 분석합니다. 이 프레임워크 내에서 두 가지 차원인 천하(Tianxia)와 권력(Power)은 경쟁적 천하(Competitive Tianxia), 실용적 천하(Pragmatic Tianxia), 단일 천하(Uniary Tianxia), 공통 천하(Common Tianxia)라는 4가지 이상형 지역 질서를 생성합니다. 본 연구는 현대 중국의 지역 정치 참여가 천하와 권력의 균형을 이루는 '공통 천하' 질서를 향해 나아가고 있음을 발견했다. 이 연구는 중국의 지역 정치 분석에 기여할 뿐만 아니라 지역 조직을 조사하는 데 천하주의 관점을 제공합니다. 중국의 부상이라는 맥락에서 일방적인 지배 없이 비패권적 부상을 이론화하는 것이 중요하다. 천하주의와 지역 역학 사이의 상호 작용은 중요한 통찰력을 제공합니다. 권력은 지역 질서를 형성하는 중국의 능력을 설명하는 반면, 톈샤는 그 질서가 관계적으로 수용되는 정도를 설명합니다.",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7250348835": {
    "id": "oa:W7250348835",
@@ -171350,7 +171358,9 @@
    "doi": "10.1111/spol.70143",
    "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/spol.70143",
    "first_seen": "2026-12-12T20:54:44+09:00",
-   "abstract_ko": "정부는 실직에 대한 보호를 강화하고 고용주가 연령에 따른 차별을 방지함으로써 근로자가 은퇴를 연기하도록 장려하려고 노력해 왔습니다. 늦은 경력 변경과 사회 정책 및 제도가 어떻게 50세 이상의 근로자가 가치 있는 제2의 경력을 확보할 수 있게 하거나 제한하는지에 대해서는 관심이 덜 쏠렸습니다. 우리는 두 가지 대조적인 제도적 시스템을 비교합니다. 영국은 낮은 직업 보호, 연령 차별법, 개방적인 고용 시장을 특징으로 하며, 일본은 의무적 퇴직을 규정하고 있지만 높은 직업 안정성과 50세 이상 노인을 위한 경력 지원에 대한 국가 및 고용주 투자를 중년부터 퇴직 후까지 확장하는 특징을 가지고 있습니다. 50세 이후에 직업을 바꾼 사람들과의 30번의 인터뷰를 바탕으로 Sen의 역량 접근 방식과 제도 이론을 결합한 이 기사에서는 고령 근로자의 선택이 제도적으로 어떻게 조정되는지 보여줌으로써 기관 불평등을 식별합니다. 50세 이상의 일본인 직업 변경자는 고용주가 구성한 진로의 제약을 받는 반면, 영어 대응자는 고령 구직자에게 여전히 적대적인 취업 시장으로 인해 제한을 받습니다."
+   "abstract_ko": "정부는 실직에 대한 보호를 강화하고 고용주가 연령에 따른 차별을 방지함으로써 근로자가 은퇴를 연기하도록 장려하려고 노력해 왔습니다. 늦은 경력 변경과 사회 정책 및 제도가 어떻게 50세 이상의 근로자가 가치 있는 제2의 경력을 확보할 수 있게 하거나 제한하는지에 대해서는 관심이 덜 쏠렸습니다. 우리는 두 가지 대조적인 제도적 시스템을 비교합니다. 영국은 낮은 직업 보호, 연령 차별법, 개방적인 고용 시장을 특징으로 하며, 일본은 의무적 퇴직을 규정하고 있지만 높은 직업 안정성과 50세 이상 노인을 위한 경력 지원에 대한 국가 및 고용주 투자를 중년부터 퇴직 후까지 확장하는 특징을 가지고 있습니다. 50세 이후에 직업을 바꾼 사람들과의 30번의 인터뷰를 바탕으로 Sen의 역량 접근 방식과 제도 이론을 결합한 이 기사에서는 고령 근로자의 선택이 제도적으로 어떻게 조정되는지 보여줌으로써 기관 불평등을 식별합니다. 50세 이상의 일본인 직업 변경자는 고용주가 구성한 진로의 제약을 받는 반면, 영어 대응자는 고령 구직자에게 여전히 적대적인 취업 시장으로 인해 제한을 받습니다.",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7250361880": {
    "id": "oa:W7250361880",
@@ -171370,7 +171380,9 @@
    "doi": "10.1017/bpp.2026.10053",
    "pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/ADEA248B0A986A58BC46E6A00CDE5B13/S2398063X26100530a.pdf/div-class-title-feeling-the-friction-developing-and-validating-text-classifiers-for-sludge-in-consumer-complaints-div.pdf",
    "first_seen": "2026-12-12T20:54:44+09:00",
-   "abstract_ko": "사람들의 목표 달성을 방해하는 과도한 마찰인 슬러지는 소비자의 리뷰와 불만 사항을 통해 매일 설명됩니다. 그러나 검증된 척도는 소비자가 설명하는 경험을 포착하지 못합니다. 우리는 미국 소비자 금융 보호국(n = 971)에 제출된 자연적으로 발생하는 소비자 불만 내러티브에서 슬러지의 주관적인 경험을 식별하기 위한 텍스트 분류기를 개발하고 검증합니다. 체계적인 방법을 사용하여 프로세스 슬러지(작업 장벽)와 정보 슬러지(인지 장벽)의 두 가지 슬러지 유형에 대해 미세 조정된 RoBERTa(Robustly Optimized BERT [BiDirectional Encoder Representations from Transformers] 사전 훈련 접근 방식) 분류기를 훈련했습니다. 프로세스 슬러지 분류기는 수렴 검증을 생성하는 프론티어 대형 언어 모델 분류기를 사용하여 강력한 성능(Matthews Correlation Coefficient [MCC] = 0.80)과 정보 슬러지 분류기 보통 성능(MCC = 0.62)을 달성했습니다. 민원의 1/3 이상이 슬러지를 포함하고 있었습니다. RoBERTa 분류기는 슬러지 측정에 대한 확장 가능한 수요 측 접근 방식을 제공하여 정책 입안자가 소비자가 실제로 경험하는 부담을 모니터링하고 마찰을 겪는 사람들의 목소리로 기존 공급 측 감사를 보완할 수 있도록 합니다."
+   "abstract_ko": "사람들의 목표 달성을 방해하는 과도한 마찰인 슬러지는 소비자의 리뷰와 불만 사항을 통해 매일 설명됩니다. 그러나 검증된 척도는 소비자가 설명하는 경험을 포착하지 못합니다. 우리는 미국 소비자 금융 보호국(n = 971)에 제출된 자연적으로 발생하는 소비자 불만 내러티브에서 슬러지의 주관적인 경험을 식별하기 위한 텍스트 분류기를 개발하고 검증합니다. 체계적인 방법을 사용하여 프로세스 슬러지(작업 장벽)와 정보 슬러지(인지 장벽)의 두 가지 슬러지 유형에 대해 미세 조정된 RoBERTa(Robustly Optimized BERT [BiDirectional Encoder Representations from Transformers] 사전 훈련 접근 방식) 분류기를 훈련했습니다. 프로세스 슬러지 분류기는 수렴 검증을 생성하는 프론티어 대형 언어 모델 분류기를 사용하여 강력한 성능(Matthews Correlation Coefficient [MCC] = 0.80)과 정보 슬러지 분류기 보통 성능(MCC = 0.62)을 달성했습니다. 민원의 1/3 이상이 슬러지를 포함하고 있었습니다. RoBERTa 분류기는 슬러지 측정에 대한 확장 가능한 수요 측 접근 방식을 제공하여 정책 입안자가 소비자가 실제로 경험하는 부담을 모니터링하고 마찰을 겪는 사람들의 목소리로 기존 공급 측 감사를 보완할 수 있도록 합니다.",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7250362449": {
    "id": "oa:W7250362449",
@@ -171391,7 +171403,9 @@
    "doi": "10.1080/14719037.2026.2771990",
    "pdf": "",
    "first_seen": "2026-12-12T20:54:44+09:00",
-   "abstract_ko": "이 연구는 거리 수준 관료(SLB)의 친사회적 규칙 위반(PSRB) 행동과 공공 ​​의료의 긴장과 경쟁 논리에 대응할 때 전문 조직에서 자신의 행동을 통제하는 관리 행위자의 행동을 조사합니다. 이 연구는 프랑스 공립병원 사례 연구의 질적 데이터를 사용하여 의료 데이터의 자발적인 잘못된 보고인 '업코딩'을 조사합니다. 결과는 PSRB가 전문적 논리와 관리적 논리 사이의 역설을 탐색하는 전문가를 위한 대처 메커니즘 역할을 한다는 것을 나타냅니다. PSRB는 의사(SLB)와 내부 통제자, 관리 행위자 및 그들의 행동을 용인하거나 촉진하는 외부 감사자 간의 상호 작용을 통해 유지됩니다. 연구 결과에 따르면 공공 관리자는 일선 직원이 공공 서비스 임무를 유지하기 위해 PSRB를 사용하는 방법을 더 잘 이해하기 위해 제도적 복잡성과 상충되는 논리의 영향을 인정해야 합니다."
+   "abstract_ko": "이 연구는 거리 수준 관료(SLB)의 친사회적 규칙 위반(PSRB) 행동과 공공 ​​의료의 긴장과 경쟁 논리에 대응할 때 전문 조직에서 자신의 행동을 통제하는 관리 행위자의 행동을 조사합니다. 이 연구는 프랑스 공립병원 사례 연구의 질적 데이터를 사용하여 의료 데이터의 자발적인 잘못된 보고인 '업코딩'을 조사합니다. 결과는 PSRB가 전문적 논리와 관리적 논리 사이의 역설을 탐색하는 전문가를 위한 대처 메커니즘 역할을 한다는 것을 나타냅니다. PSRB는 의사(SLB)와 내부 통제자, 관리 행위자 및 그들의 행동을 용인하거나 촉진하는 외부 감사자 간의 상호 작용을 통해 유지됩니다. 연구 결과에 따르면 공공 관리자는 일선 직원이 공공 서비스 임무를 유지하기 위해 PSRB를 사용하는 방법을 더 잘 이해하기 위해 제도적 복잡성과 상충되는 논리의 영향을 인정해야 합니다.",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7250364176": {
    "id": "oa:W7250364176",
@@ -171411,7 +171425,9 @@
    "doi": "10.1017/s0957876526001130",
    "pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/A2C3676D4643C8B6D90137E71DDA9D66/S0957876526001130a.pdf/div-class-title-exploring-community-logic-in-the-leadership-behaviors-of-community-based-social-enterprises-insights-from-china-and-japan-div.pdf",
    "first_seen": "2026-12-12T20:54:44+09:00",
-   "abstract_ko": "지역사회 기반 사회적 기업(CBSE)은 지역사회에 지속적인 가치를 제공하기 위해 전술적 리더십 행동이 필요합니다. 기존 연구는 주로 리더십 스타일, 전략, 상황 및 진화에 중점을 두었지만 CBSE 리더십 행동을 체계적으로 조사하거나 제도적으로 어떻게 형성되는지 설명하는 연구는 거의 없습니다. 본 연구는 리더십 행동의 계층적 분류를 분석 틀로, 커뮤니티 논리를 이론적 렌즈로 활용하여 주제별 분석을 통해 중국과 일본의 9개 질적 사례 연구를 통해 CBSE 리더십 행동을 조사합니다. 연구 결과에 따르면 리더는 커뮤니티 솔루션을 맞춤화하고, 부가 가치 비즈니스를 공식화하고, 가치 조정 및 참여 관리를 촉진하고, 협업 및 외부 옹호를 탐색하고, 조직 변화를 주도하는 것으로 나타났습니다. 더욱이, CBSE의 장소 기반 특성에서 등장한 제도적 논리인 커뮤니티 논리는 지역 내재성, 집단 정체성, 제도적 복잡성 및 커뮤니티 중심 적응성을 통해 이러한 행동의 구성에 영향을 미치는 형성 메커니즘을 형성합니다. 이 연구는 동아시아의 CBSE 관행에 대한 실증적 증거를 풍부하게 하고 리더십 및 제도 이론에 대한 새로운 통찰력을 제공합니다."
+   "abstract_ko": "지역사회 기반 사회적 기업(CBSE)은 지역사회에 지속적인 가치를 제공하기 위해 전술적 리더십 행동이 필요합니다. 기존 연구는 주로 리더십 스타일, 전략, 상황 및 진화에 중점을 두었지만 CBSE 리더십 행동을 체계적으로 조사하거나 제도적으로 어떻게 형성되는지 설명하는 연구는 거의 없습니다. 본 연구는 리더십 행동의 계층적 분류를 분석 틀로, 커뮤니티 논리를 이론적 렌즈로 활용하여 주제별 분석을 통해 중국과 일본의 9개 질적 사례 연구를 통해 CBSE 리더십 행동을 조사합니다. 연구 결과에 따르면 리더는 커뮤니티 솔루션을 맞춤화하고, 부가 가치 비즈니스를 공식화하고, 가치 조정 및 참여 관리를 촉진하고, 협업 및 외부 옹호를 탐색하고, 조직 변화를 주도하는 것으로 나타났습니다. 더욱이, CBSE의 장소 기반 특성에서 등장한 제도적 논리인 커뮤니티 논리는 지역 내재성, 집단 정체성, 제도적 복잡성 및 커뮤니티 중심 적응성을 통해 이러한 행동의 구성에 영향을 미치는 형성 메커니즘을 형성합니다. 이 연구는 동아시아의 CBSE 관행에 대한 실증적 증거를 풍부하게 하고 리더십 및 제도 이론에 대한 새로운 통찰력을 제공합니다.",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7250367822": {
    "id": "oa:W7250367822",
@@ -171429,7 +171445,9 @@
    "doi": "10.1080/14719037.2026.2774336",
    "pdf": "",
    "first_seen": "2026-12-12T20:54:44+09:00",
-   "abstract_ko": "소수민족(EM)은 디지털 공공 서비스에 대한 공평한 접근이 부족한 경우가 많습니다. 소셜 미디어가 이러한 격차를 해소하는 데 도움이 될 수 있지만, 정부가 제공하는 것과 EM 커뮤니티가 스스로 공급하기를 선호하는 것 사이의 경계를 재구성하는 방법은 아직 연구가 부족합니다. 사회적 정체성과 사회적 자본 이론을 바탕으로 이 연구는 소셜 미디어 노출이 신흥국의 일반 디지털 공공 서비스 참여를 촉진하는 동시에 네트워크 확장과 온라인 정보에 대한 신뢰를 통해 사회 포용 서비스 사용을 억제한다고 주장합니다. 우리의 가설은 중국 이외의 신흥 신흥국과 신흥 신흥국 및 디지털 거버넌스 이해관계자의 포커스 그룹에 대한 설문 조사를 결합한 홍콩의 혼합 방법 접근 방식을 사용하여 테스트되었습니다. 본 연구는 비공식적 시민 인프라로서의 소셜 미디어가 신흥국의 일반 디지털 공공 서비스 참여를 촉진하는 동시에 특히 비서구적 맥락에서 포괄적인 디지털 공공 서비스 전달을 안내하는 공식적으로 설계된 사회 통합 서비스를 대체한다고 제안함으로써 디지털 거버넌스의 사회적 형평성에 대한 이론적 논쟁을 진전시킵니다."
+   "abstract_ko": "소수민족(EM)은 디지털 공공 서비스에 대한 공평한 접근이 부족한 경우가 많습니다. 소셜 미디어가 이러한 격차를 해소하는 데 도움이 될 수 있지만, 정부가 제공하는 것과 EM 커뮤니티가 스스로 공급하기를 선호하는 것 사이의 경계를 재구성하는 방법은 아직 연구가 부족합니다. 사회적 정체성과 사회적 자본 이론을 바탕으로 이 연구는 소셜 미디어 노출이 신흥국의 일반 디지털 공공 서비스 참여를 촉진하는 동시에 네트워크 확장과 온라인 정보에 대한 신뢰를 통해 사회 포용 서비스 사용을 억제한다고 주장합니다. 우리의 가설은 중국 이외의 신흥 신흥국과 신흥 신흥국 및 디지털 거버넌스 이해관계자의 포커스 그룹에 대한 설문 조사를 결합한 홍콩의 혼합 방법 접근 방식을 사용하여 테스트되었습니다. 본 연구는 비공식적 시민 인프라로서의 소셜 미디어가 신흥국의 일반 디지털 공공 서비스 참여를 촉진하는 동시에 특히 비서구적 맥락에서 포괄적인 디지털 공공 서비스 전달을 안내하는 공식적으로 설계된 사회 통합 서비스를 대체한다고 제안함으로써 디지털 거버넌스의 사회적 형평성에 대한 이론적 논쟁을 진전시킵니다.",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7250369444": {
    "id": "oa:W7250369444",
@@ -171446,7 +171464,9 @@
    "doi": "10.1111/puar.70246",
    "pdf": "",
    "first_seen": "2026-12-12T20:54:44+09:00",
-   "abstract_ko": "게리맨더링은 유권자가 대표자를 선택하는 대신 대표자가 유권자를 선택할 수 있도록 허용함으로써 미국식 사고를 뒤집는 것입니다. 이는 일종의 민주적 퇴행입니다. 공정한 대안은 공공 서비스와 투자를 요구하고 소비하는 정치 공동체를 기반으로 하는 중첩된 입법 및 행정 구역 시스템입니다. 중첩은 주민들에게 누가 자신을 대표하는지에 대한 시민의 명확성을 제공하고 주의 공공 행정 지리에 맞는 구역 패턴을 통해 대표의 무결성을 보장합니다. 공공 행정, 공공 재정, 정치 및 경제 지리학을 바탕으로 9개의 순서 규칙은 공공 서비스 제공의 지리학, 가정 및 직장의 경제 지리학을 대표에 연결하여 게리맨더링을 지방자치단체에서 미국 하원 지구까지 구축하는 계층 구조로 대체합니다. 아이오와의 선거구 재조정 절차를 기반으로 초당파 기관과 사법적 지원이 이 규칙을 적용합니다. 중첩은 입법자가 공공 서비스와 그 구성원 간의 책임 있는 중개자가 되도록 함으로써 게리맨더링의 정치적 비용을 높입니다."
+   "abstract_ko": "게리맨더링은 유권자가 대표자를 선택하는 대신 대표자가 유권자를 선택할 수 있도록 허용함으로써 미국식 사고를 뒤집는 것입니다. 이는 일종의 민주적 퇴행입니다. 공정한 대안은 공공 서비스와 투자를 요구하고 소비하는 정치 공동체를 기반으로 하는 중첩된 입법 및 행정 구역 시스템입니다. 중첩은 주민들에게 누가 자신을 대표하는지에 대한 시민의 명확성을 제공하고 주의 공공 행정 지리에 맞는 구역 패턴을 통해 대표의 무결성을 보장합니다. 공공 행정, 공공 재정, 정치 및 경제 지리학을 바탕으로 9개의 순서 규칙은 공공 서비스 제공의 지리학, 가정 및 직장의 경제 지리학을 대표에 연결하여 게리맨더링을 지방자치단체에서 미국 하원 지구까지 구축하는 계층 구조로 대체합니다. 아이오와의 선거구 재조정 절차를 기반으로 초당파 기관과 사법적 지원이 이 규칙을 적용합니다. 중첩은 입법자가 공공 서비스와 그 구성원 간의 책임 있는 중개자가 되도록 함으로써 게리맨더링의 정치적 비용을 높입니다.",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7250369807": {
    "id": "oa:W7250369807",
@@ -171465,7 +171485,9 @@
    "doi": "10.1017/s0047279426101883",
    "pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/1469355915A720BFED63B4756AB8290A/S0047279426101883a.pdf/div-class-title-who-supports-social-investment-and-why-measuring-multi-dimensional-preferences-for-welfare-programmes-among-japanese-voters-div.pdf",
    "first_seen": "2026-12-12T20:54:44+09:00",
-   "abstract_ko": "본 연구는 일본에서 실시된 원본 설문조사의 데이터를 사용하여 사회적 투자(SI)와 사회적 소비/보상(SC) 정책에 대한 대중 선호도를 조사합니다. 주로 서유럽 사례를 기반으로 한 이전 연구에서는 SI 지원이 보편주의적 가치 지향 및 유리한 사회적 지위와 연관되어 있음을 시사합니다. 그러나 정당 경쟁이 사회 문화적 지향과 복지 정책 입장을 묶지 못하는 상황에서 이러한 관계가 어떻게 적용되는지는 여전히 불분명합니다. 일본을 이러한 사례로 활용하여 우리는 사회적 지위와 보편주의적-특수주의적 가치가 복지 프로그램 전반에 걸쳐 정책 입장과 우선순위를 어떻게 형성하는지 평가하기 위해 구조 방정식 모델링과 결합 실험을 결합했습니다. 우리는 인지된 미래 경제적 기회와 정치적 신뢰를 강조하는 시간간 신뢰 설명을 추가로 테스트했지만 이러한 요소가 일본에서 SI-SC 위치 또는 우선순위를 구성한다는 제한된 증거를 발견했습니다. 우리는 강력한 가치 패턴을 발견했습니다. 보편주의적 지향을 가진 개인은 SI 프로그램을 지지할 가능성이 더 높은 반면, 특정 지향적 지향을 가진 개인은 SC 프로그램을 선호하는 경향이 있습니다. 대조적으로, 일본의 증거는 교육과 직업 계층이 보편주의적-특수주의적 가치의 형성을 통해 복지 선호를 형성하는 사회 구조적 경로에 대해 제한적인 지지를 제공했습니다."
+   "abstract_ko": "본 연구는 일본에서 실시된 원본 설문조사의 데이터를 사용하여 사회적 투자(SI)와 사회적 소비/보상(SC) 정책에 대한 대중 선호도를 조사합니다. 주로 서유럽 사례를 기반으로 한 이전 연구에서는 SI 지원이 보편주의적 가치 지향 및 유리한 사회적 지위와 연관되어 있음을 시사합니다. 그러나 정당 경쟁이 사회 문화적 지향과 복지 정책 입장을 묶지 못하는 상황에서 이러한 관계가 어떻게 적용되는지는 여전히 불분명합니다. 일본을 이러한 사례로 활용하여 우리는 사회적 지위와 보편주의적-특수주의적 가치가 복지 프로그램 전반에 걸쳐 정책 입장과 우선순위를 어떻게 형성하는지 평가하기 위해 구조 방정식 모델링과 결합 실험을 결합했습니다. 우리는 인지된 미래 경제적 기회와 정치적 신뢰를 강조하는 시간간 신뢰 설명을 추가로 테스트했지만 이러한 요소가 일본에서 SI-SC 위치 또는 우선순위를 구성한다는 제한된 증거를 발견했습니다. 우리는 강력한 가치 패턴을 발견했습니다. 보편주의적 지향을 가진 개인은 SI 프로그램을 지지할 가능성이 더 높은 반면, 특정 지향적 지향을 가진 개인은 SC 프로그램을 선호하는 경향이 있습니다. 대조적으로, 일본의 증거는 교육과 직업 계층이 보편주의적-특수주의적 가치의 형성을 통해 복지 선호를 형성하는 사회 구조적 경로에 대해 제한적인 지지를 제공했습니다.",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7250410021": {
    "id": "oa:W7250410021",
@@ -171485,7 +171507,9 @@
    "doi": "10.1017/s0957876526001166",
    "pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/83642713E635D270D8AF881C6552DD82/S0957876526001166a.pdf/div-class-title-the-influence-of-local-institutional-logics-on-linguistic-conformity-with-headquarters-expectations-the-case-of-the-united-way-system-div.pdf",
    "first_seen": "2026-12-12T20:54:44+09:00",
-   "abstract_ko": "본 연구에서는 세 가지 지역 논리(공동체, 시장 및 정부)가 연합 비영리 시스템에서 본부(HQ) 기대치에 대한 계열사의 언어적 일치성을 어떻게 형성하는지 조사합니다. 우리는 본사가 계열사를 기금 모금 중개자에서 지역사회 리더로 재브랜딩하기 위해 지역사회 영향 모델(CIM)을 홍보하는 United Way에 중점을 두고 있습니다. 우리는 본사의 선교 언어와 약 1000개 계열사 각각의 언어 간의 유사성을 언어적 일치성으로 측정합니다. 우리는 시장 논리가 HQ 언어에 대한 언어적 순응과 긍정적인 연관이 있는 반면, 공동체주의 논리는 부정적인 연관이 있음을 발견했습니다. 정부 논리에 대한 증거는 일관성이 떨어집니다. 시장 및 공동체적 연합은 지위가 낮은 계열사에서 더욱 강력합니다. 이러한 발견은 지역적 논리가 본부 기대치와의 호환성에 따라 언어적 적합성을 증폭시키거나 약화시킨다는 우리의 주장과 일치합니다. 계열사-본사 언어 정렬에 호환성 추론을 적용하고 조직 상태를 조절 조건으로 식별함으로써 제도 이론에 기여합니다."
+   "abstract_ko": "본 연구에서는 세 가지 지역 논리(공동체, 시장 및 정부)가 연합 비영리 시스템에서 본부(HQ) 기대치에 대한 계열사의 언어적 일치성을 어떻게 형성하는지 조사합니다. 우리는 본사가 계열사를 기금 모금 중개자에서 지역사회 리더로 재브랜딩하기 위해 지역사회 영향 모델(CIM)을 홍보하는 United Way에 중점을 두고 있습니다. 우리는 본사의 선교 언어와 약 1000개 계열사 각각의 언어 간의 유사성을 언어적 일치성으로 측정합니다. 우리는 시장 논리가 HQ 언어에 대한 언어적 순응과 긍정적인 연관이 있는 반면, 공동체주의 논리는 부정적인 연관이 있음을 발견했습니다. 정부 논리에 대한 증거는 일관성이 떨어집니다. 시장 및 공동체적 연합은 지위가 낮은 계열사에서 더욱 강력합니다. 이러한 발견은 지역적 논리가 본부 기대치와의 호환성에 따라 언어적 적합성을 증폭시키거나 약화시킨다는 우리의 주장과 일치합니다. 계열사-본사 언어 정렬에 호환성 추론을 적용하고 조직 상태를 조절 조건으로 식별함으로써 제도 이론에 기여합니다.",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7250335217": {
    "id": "oa:W7250335217",
@@ -171504,7 +171528,9 @@
    "doi": "10.1080/17516234.2026.2775590",
    "pdf": "",
    "first_seen": "2026-12-12T20:54:44+09:00",
-   "abstract_ko": "중국의 코로나19 대응은 중앙 집중화된 권한과 상향 책임을 국가 및 비국가 행위자 간의 조정과 결합했습니다. 이러한 패턴은 중요한 질문을 제기합니다. 즉, 공공 행정학은 전국적인 위기 대응 과정에서 다양한 네트워크를 통한 계층 구조의 작동을 어떻게 설명합니까? 우리는 관계형 렌즈를 통해 이 질문을 해결합니다. 100개의 실증적 기사(2020~2025)를 체계적으로 검토하고 코딩하여 중앙-로컬 네트워크, 로컬 구현 네트워크 및 4가지 위기 단계에 걸쳐 이를 중재하는 디지털 인프라 전반에 걸쳐 문서화된 관계 배열의 구성, 진화, 용량 및 한계를 조사합니다. 연구 결과에 따르면 이러한 관계형 아키텍처는 중앙 우선순위 설정 및 조정을 통해 계층적으로 활성화되고 주의를 집중시키며, 중앙에서 설계되었지만 영토 관리 및 사회적 참여를 통해 지역적으로 구현되고, 행위자를 연결하고 거버넌스 시스템 전반에 걸쳐 행정 통제를 강화하는 시스템을 통해 디지털 방식으로 조정되는 것으로 특징지어집니다. 이러한 조치는 동원과 일상적인 조정을 가능하게 했지만, 장기화되고 강화되면 지역 유연성이 제한되고 일선 부담이 증가하며 행정적, 사회적 긴장이 발생했습니다. 우리는 또한 불균등한 학문적 범위를 확인하고 아직 탐구되지 않은 관계와 단계에 대한 추가 조사를 요구합니다. 전반적으로, 이 검토는 중국 정치 행정의 위기 관리에 대한 이해를 향상시킵니다."
+   "abstract_ko": "중국의 코로나19 대응은 중앙 집중화된 권한과 상향 책임을 국가 및 비국가 행위자 간의 조정과 결합했습니다. 이러한 패턴은 중요한 질문을 제기합니다. 즉, 공공 행정학은 전국적인 위기 대응 과정에서 다양한 네트워크를 통한 계층 구조의 작동을 어떻게 설명합니까? 우리는 관계형 렌즈를 통해 이 질문을 해결합니다. 100개의 실증적 기사(2020~2025)를 체계적으로 검토하고 코딩하여 중앙-로컬 네트워크, 로컬 구현 네트워크 및 4가지 위기 단계에 걸쳐 이를 중재하는 디지털 인프라 전반에 걸쳐 문서화된 관계 배열의 구성, 진화, 용량 및 한계를 조사합니다. 연구 결과에 따르면 이러한 관계형 아키텍처는 중앙 우선순위 설정 및 조정을 통해 계층적으로 활성화되고 주의를 집중시키며, 중앙에서 설계되었지만 영토 관리 및 사회적 참여를 통해 지역적으로 구현되고, 행위자를 연결하고 거버넌스 시스템 전반에 걸쳐 행정 통제를 강화하는 시스템을 통해 디지털 방식으로 조정되는 것으로 특징지어집니다. 이러한 조치는 동원과 일상적인 조정을 가능하게 했지만, 장기화되고 강화되면 지역 유연성이 제한되고 일선 부담이 증가하며 행정적, 사회적 긴장이 발생했습니다. 우리는 또한 불균등한 학문적 범위를 확인하고 아직 탐구되지 않은 관계와 단계에 대한 추가 조사를 요구합니다. 전반적으로, 이 검토는 중국 정치 행정의 위기 관리에 대한 이해를 향상시킵니다.",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7250410013": {
    "id": "oa:W7250410013",
@@ -171519,9 +171545,11 @@
    "abstract": "Policy Points The population health workforce needs ongoing attention to define, track, and assess their effectiveness. Recent threats and actual cuts to state and federal programs along with changes in social policies may negatively impact the supply of the population health workforce. CONTEXT: Improving population health requires a broad workforce able to address the social, economic, environmental, and policy factors that shape health. METHODS: Synthesis of existing research, workforce data, policy initiatives, and recent federal and state actions to describe the population health workforce, its support needs, and emerging challenges. FINDINGS: The population health workforce when broadly defined includes public health and health care professionals, community health workers, doulas, social workers, and workers in sectors such as housing, transportation, and child care. Evidence about workforce size, roles, and effectiveness remains fragmented, and links between workforce characteristics and health outcomes are limited. These workforces lack clarity in roles and career pathways, and face similar challenges such as low pay and lack of incentives to work across sectors. Policy initiatives and investments have expanded some roles and training opportunities, while funding reductions, educational costs, and immigration-related barriers are threats to the population health workforce capacity. CONCLUSIONS: Supporting the workforce to address population health requires better data, clarity in roles and career advancement opportunities, and sustained support for cross-sector collaboration and community engagement. Policies that stabilize funding and address workers' financial and social needs are also important to maintaining a capable workforce to improve population health.",
    "url": "https://doi.org/10.1111/1468-0009.70148",
    "doi": "10.1111/1468-0009.70148",
-   "pdf": "https://doi.org/10.1111/1468-0009.70148",
+   "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1468-0009.70148",
    "first_seen": "2026-12-12T20:54:44+09:00",
-   "abstract_ko": "정책 포인트 인구 보건 인력은 효율성을 정의, 추적 및 평가하기 위해 지속적인 관심을 기울여야 합니다. 사회 정책의 변화와 함께 주 및 연방 프로그램에 대한 최근의 위협과 실제 삭감은 인구 보건 인력의 공급에 부정적인 영향을 미칠 수 있습니다. 맥락: 인구 건강을 개선하려면 건강을 형성하는 사회적, 경제적, 환경적, 정책적 요인을 다룰 수 있는 광범위한 인력이 필요합니다. 방법: 기존 연구, 인력 데이터, 정책 이니셔티브, 최근 연방 및 주정부 조치를 종합하여 인구 보건 인력, 지원 요구 사항 및 새로운 과제를 설명합니다. 조사 결과: 광범위하게 정의된 집단 보건 인력에는 공중 보건 및 보건 전문가, 지역사회 보건 종사자, doulas, 사회 복지사, 주택, 교통, 보육과 같은 부문의 근로자가 포함됩니다. 인력 규모, 역할 및 효율성에 대한 증거는 여전히 단편적이며 인력 특성과 건강 결과 간의 연관성은 제한적입니다. 이러한 인력은 역할과 경력 경로에 대한 명확성이 부족하고, 낮은 임금, 여러 분야에 걸쳐 일할 인센티브 부족과 같은 유사한 문제에 직면해 있습니다. 정책 이니셔티브와 투자는 일부 역할과 훈련 기회를 확대했으며, 자금 삭감, 교육 비용, 이민 관련 장벽은 인구 보건 인력 역량에 위협이 되고 있습니다. 결론: 인구 건강 문제를 해결하기 위해 인력을 지원하려면 더 나은 데이터가 필요합니다."
+   "abstract_ko": "정책 포인트 인구 보건 인력은 효율성을 정의, 추적 및 평가하기 위해 지속적인 관심을 기울여야 합니다. 사회 정책의 변화와 함께 주 및 연방 프로그램에 대한 최근의 위협과 실제 삭감은 인구 보건 인력의 공급에 부정적인 영향을 미칠 수 있습니다. 맥락: 인구 건강을 개선하려면 건강을 형성하는 사회적, 경제적, 환경적, 정책적 요인을 다룰 수 있는 광범위한 인력이 필요합니다. 방법: 기존 연구, 인력 데이터, 정책 이니셔티브, 최근 연방 및 주정부 조치를 종합하여 인구 보건 인력, 지원 요구 사항 및 새로운 과제를 설명합니다. 조사 결과: 광범위하게 정의된 집단 보건 인력에는 공중 보건 및 보건 전문가, 지역사회 보건 종사자, doulas, 사회 복지사, 주택, 교통, 보육과 같은 부문의 근로자가 포함됩니다. 인력 규모, 역할 및 효율성에 대한 증거는 여전히 단편적이며 인력 특성과 건강 결과 간의 연관성은 제한적입니다. 이러한 인력은 역할과 경력 경로에 대한 명확성이 부족하고, 낮은 임금, 여러 분야에 걸쳐 일할 인센티브 부족과 같은 유사한 문제에 직면해 있습니다. 정책 이니셔티브와 투자는 일부 역할과 훈련 기회를 확대했으며, 자금 삭감, 교육 비용, 이민 관련 장벽은 인구 보건 인력 역량에 위협이 되고 있습니다. 결론: 인구 건강 문제를 해결하기 위해 인력을 지원하려면 더 나은 데이터가 필요합니다.",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7250343664": {
    "id": "oa:W7250343664",
@@ -171538,7 +171566,9 @@
    "doi": "10.1017/psy.2026.10166",
    "pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/6238286037E7A8471A8F23201BCE32DC/S0033312326101665a.pdf/div-class-title-how-psychometrics-can-augment-fairness-assessments-in-machine-learning-commentary-on-cheng-div.pdf",
    "first_seen": "2026-12-12T20:54:44+09:00",
-   "abstract_ko": "이 논평은 최종 선택 단계가 아닌 전체 작업 및 데이터 체인의 속성으로 테스트 공정성의 프레임을 승인하고 확장합니다. 이 주석에서는 Cheng의 초점 기사를 확장하는 세 가지 측면이 강조됩니다. 첫째, 측정 불변성은 심리 측정학과 기계 학습 모두에서 공정성 평가의 기초가 되는 기본 속성으로 간주될 수 있습니다. 둘째, 공정성 위반이 발견되면 그 유형을 진단하여 가능한 원인과 해결방안을 찾는 것이 필수적이다. 셋째, 심리측정학은 공정성을 역동적인 속성으로 다루기 위한 다양한 방법을 제공합니다. 이것은 Psychometrika에 대한 \"사전 증명\"으로 승인된 기사입니다."
+   "abstract_ko": "이 논평은 최종 선택 단계가 아닌 전체 작업 및 데이터 체인의 속성으로 테스트 공정성의 프레임을 승인하고 확장합니다. 이 주석에서는 Cheng의 초점 기사를 확장하는 세 가지 측면이 강조됩니다. 첫째, 측정 불변성은 심리 측정학과 기계 학습 모두에서 공정성 평가의 기초가 되는 기본 속성으로 간주될 수 있습니다. 둘째, 공정성 위반이 발견되면 그 유형을 진단하여 가능한 원인과 해결방안을 찾는 것이 필수적이다. 셋째, 심리측정학은 공정성을 역동적인 속성으로 다루기 위한 다양한 방법을 제공합니다. 이것은 Psychometrika에 대한 \"사전 증명\"으로 승인된 기사입니다.",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7250379284": {
    "id": "oa:W7250379284",
@@ -171555,7 +171585,9 @@
    "doi": "10.1017/pan.2026.10076",
    "pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/AEBC85B619E60404D8AE7089CFA60F35/S104719872610076Xa.pdf/div-class-title-using-issue-attitudes-as-group-level-predictors-to-measure-opinion-in-districts-and-cities-with-small-surveys-div.pdf",
    "first_seen": "2026-12-12T20:54:44+09:00",
-   "abstract_ko": "이 기사에서는 MRP 모델의 지리적 그룹 수준 예측 변수로서 지역 및 도시 수준의 문제 태도에 대한 설문 조사 파생 측정값을 포함하고 올가미 정규화를 사용하면 의견 추정의 정확성이 향상된다는 것을 보여줍니다. 나는 이 접근법을 Lasso MRP+i라고 부릅니다. 또한, 나는 대상 문제의 분열성(민주당과 공화당 사이의 절대적 지지 격차)과 계층적 모델의 Brier 점수가 이 접근 방식의 성과를 예측하는 데 유용한 지침을 제공한다는 것을 입증합니다. 이 기사의 실증적 결과는 학자들이 Cooperative Election Study 또는 Nationscape와 같은 공개적으로 이용 가능한 대규모 의견 조사와 결합하여 Lasso MRP+i를 사용하여 표본 크기가 1,000인 의회 선거구의 의견, 표본 크기가 2,500인 주 상원 선거구의 의견, 표본 크기가 5,000인 주 하원 선거구 및 도시의 의견을 추정할 수 있음을 시사합니다."
+   "abstract_ko": "이 기사에서는 MRP 모델의 지리적 그룹 수준 예측 변수로서 지역 및 도시 수준의 문제 태도에 대한 설문 조사 파생 측정값을 포함하고 올가미 정규화를 사용하면 의견 추정의 정확성이 향상된다는 것을 보여줍니다. 나는 이 접근법을 Lasso MRP+i라고 부릅니다. 또한, 나는 대상 문제의 분열성(민주당과 공화당 사이의 절대적 지지 격차)과 계층적 모델의 Brier 점수가 이 접근 방식의 성과를 예측하는 데 유용한 지침을 제공한다는 것을 입증합니다. 이 기사의 실증적 결과는 학자들이 Cooperative Election Study 또는 Nationscape와 같은 공개적으로 이용 가능한 대규모 의견 조사와 결합하여 Lasso MRP+i를 사용하여 표본 크기가 1,000인 의회 선거구의 의견, 표본 크기가 2,500인 주 상원 선거구의 의견, 표본 크기가 5,000인 주 하원 선거구 및 도시의 의견을 추정할 수 있음을 시사합니다.",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7250393238": {
    "id": "oa:W7250393238",
@@ -171573,7 +171605,9 @@
    "doi": "10.1017/psy.2026.10165",
    "pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/67A1B2792F99A1C29E8087AC433D1930/S0033312326101653a.pdf/div-class-title-deep-variational-cognitive-diagnosis-a-scalable-and-monotonic-generative-framework-for-the-additive-log-linear-generalized-diagnostic-model-div.pdf",
    "first_seen": "2026-12-12T20:54:44+09:00",
-   "abstract_ko": "인지 진단 모델은 교육 및 심리적 측정에 있어서 개별 잠재 변수 모델입니다. 속성 K의 수가 증가함에 따라 고차원 속성 공간으로 동시에 확장 가능한 단일 추정기는 새로운 응답자에 대해 상각된 실시간 추론이 가능하고 해석 가능한 생성 측정 모델에 충실합니다. 한계 가능성 및 베이지안 추정기는 모든 2K 패턴을 열거하고 확장되지 않습니다. 확장 가능한 결합 최대 가능성 추정기는 열거를 피하지만 상각 추론을 제공하지 않습니다. 딥 러닝 접근 방식은 확장 가능하지만 해석 가능한 생성 모델을 희생합니다. 우리는 가산적 주효과와 세 가지 모두를 통합하는 상각 변이 추정기인 로그 선형 링크를 갖춘 중요도 가중 변이 자동 인코더 기반 일반화 진단 모델(IW-VAE-GDM)을 제안합니다. 인코더는 한 번의 순방향 패스에서 각 응답자의 점수를 매깁니다. 디코더는 완전히 해석 가능한 항목 매개변수를 포함하는 생성 측정 모델 자체입니다. 학습 가능한 고차 사전은 O(K) 매개변수를 사용하여 속성 종속성을 포착합니다. 훈련은 엄격하게 이산된 샘플에 대한 중요도 가중치 변이 추론을 사용합니다. 최대 K = 25의 시뮬레이션과 강력한 속성 의존성 하에서 IW-VAE-GDM은 항목 매개변수 복구 및 분류의 정확한 우도 벤치마크를 샘플링 오류 내로 일치시키고 두 가지 실제 평가로 확장됩니다. 왜냐하면 이것은 Psychometrika에 대한 \"사전 증명\"으로 승인된 기사이기 때문입니다."
+   "abstract_ko": "인지 진단 모델은 교육 및 심리적 측정에 있어서 개별 잠재 변수 모델입니다. 속성 K의 수가 증가함에 따라 고차원 속성 공간으로 동시에 확장 가능한 단일 추정기는 새로운 응답자에 대해 상각된 실시간 추론이 가능하고 해석 가능한 생성 측정 모델에 충실합니다. 한계 가능성 및 베이지안 추정기는 모든 2K 패턴을 열거하고 확장되지 않습니다. 확장 가능한 결합 최대 가능성 추정기는 열거를 피하지만 상각 추론을 제공하지 않습니다. 딥 러닝 접근 방식은 확장 가능하지만 해석 가능한 생성 모델을 희생합니다. 우리는 가산적 주효과와 세 가지 모두를 통합하는 상각 변이 추정기인 로그 선형 링크를 갖춘 중요도 가중 변이 자동 인코더 기반 일반화 진단 모델(IW-VAE-GDM)을 제안합니다. 인코더는 한 번의 순방향 패스에서 각 응답자의 점수를 매깁니다. 디코더는 완전히 해석 가능한 항목 매개변수를 포함하는 생성 측정 모델 자체입니다. 학습 가능한 고차 사전은 O(K) 매개변수를 사용하여 속성 종속성을 포착합니다. 훈련은 엄격하게 이산된 샘플에 대한 중요도 가중치 변이 추론을 사용합니다. 최대 K = 25의 시뮬레이션과 강력한 속성 의존성 하에서 IW-VAE-GDM은 항목 매개변수 복구 및 분류의 정확한 우도 벤치마크를 샘플링 오류 내로 일치시키고 두 가지 실제 평가로 확장됩니다. 왜냐하면 이것은 Psychometrika에 대한 \"사전 증명\"으로 승인된 기사이기 때문입니다.",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7250330009": {
    "id": "oa:W7250330009",
@@ -171594,7 +171628,8 @@
    "doi": "10.1016/j.jeconom.2026.106366",
    "pdf": "",
    "first_seen": "2026-12-12T20:54:44+09:00",
-   "abs_tries": 1
+   "abs_tries": 2,
+   "ko_tries": 0
   },
   "oa:W7250335764": {
    "id": "oa:W7250335764",
@@ -171610,7 +171645,9 @@
    "url": "https://doi.org/10.1016/j.jeconom.2026.106367",
    "doi": "10.1016/j.jeconom.2026.106367",
    "pdf": "",
-   "first_seen": "2026-12-12T20:54:44+09:00"
+   "first_seen": "2026-12-12T20:54:44+09:00",
+   "abs_tries": 1,
+   "ko_tries": 0
   },
   "oa:W7250358485": {
    "id": "oa:W7250358485",
@@ -171631,7 +171668,9 @@
    "doi": "10.1080/07350015.2026.2730503",
    "pdf": "",
    "first_seen": "2026-12-12T20:54:44+09:00",
-   "abstract_ko": "이진 분류 문제에 사용되는 일반적인 성능 척도인 ROC 곡선 아래 영역(AUC)과 관련된 통계 절차의 형식적 속성을 도출합니다. 우리는 성향 점수가 잘못 지정되었을 때와 AUC와 다른 기준 함수를 최적화하여 해당 매개 변수를 추정한 경우 성향 점수의 매개 변수 추정으로 인한 추가 분산을 설명하기 위해 AUC에 대한 추론을 조정하는 것이 중요할 수 있음을 보여줍니다. 비교하는 두 모델의 AUC 차이를 기반으로 한 테스트 통계를 사용하여 쌍별 모델 선택 테스트를 공식화합니다. 경험적 응용 프로그램에서는 쌍별 AUC 모델 선택 테스트를 사용하여 인터넷 도메인 이름이 판매될지 여부를 예측하는 다양한 방법을 비교합니다."
+   "abstract_ko": "이진 분류 문제에 사용되는 일반적인 성능 척도인 ROC 곡선 아래 영역(AUC)과 관련된 통계 절차의 형식적 속성을 도출합니다. 우리는 성향 점수가 잘못 지정되었을 때와 AUC와 다른 기준 함수를 최적화하여 해당 매개 변수를 추정한 경우 성향 점수의 매개 변수 추정으로 인한 추가 분산을 설명하기 위해 AUC에 대한 추론을 조정하는 것이 중요할 수 있음을 보여줍니다. 비교하는 두 모델의 AUC 차이를 기반으로 한 테스트 통계를 사용하여 쌍별 모델 선택 테스트를 공식화합니다. 경험적 응용 프로그램에서는 쌍별 AUC 모델 선택 테스트를 사용하여 인터넷 도메인 이름이 판매될지 여부를 예측하는 다양한 방법을 비교합니다.",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7250362341": {
    "id": "oa:W7250362341",
@@ -171651,7 +171690,9 @@
    "doi": "10.1080/01621459.2026.2769529",
    "pdf": "",
    "first_seen": "2026-12-12T20:54:44+09:00",
-   "abstract_ko": "최근 신경영상 기술의 발전은 다중 영상 기법 및 인지 상태와 같은 다양한 관점을 통합하여 뇌 연결체를 포괄적으로 매핑할 수 있는 전례 없는 기회를 제공합니다. 이러한 다중 뷰 접근 방식을 활용하면 뇌의 복잡한 네트워크 조직을 보다 포괄적이고 정확하게 특성화할 수 있어 신경과학 연구와 임상 응용이 모두 향상됩니다. 그러나 다중 뷰 뇌 연결 데이터를 분석하는 것은 높은 차원성, 복잡한 잠재 구조 및 다양한 뷰에 걸친 고유한 이질성으로 인해 여전히 어려운 과제로 남아 있습니다. 이러한 문제를 해결하기 위해 우리는 다중 뷰 뇌 연결체 데이터의 효율적이고 안정적인 공동 분해를 위해 설계된 새로운 잠재 소스 분리 방법인 균일 희소성을 통한 다중 뷰 저순위 연결 분해(Multi-View LOCUS)를 제안합니다. 이 접근 방식은 희박하고 순위가 낮으며 해석 가능한 잠재 연결 소스를 추출하여 뷰에서 공유되는 신경 회로와 각 뷰에 고유한 고유한 회로를 모두 찾아냅니다. Philadelphia Neurodevelopmental Cohort(PNC) 연구의 다중 모드 기능 MRI(fMRI) 및 확산 MRI(dMRI) 데이터에 Multi-View LOCUS를 적용하여 응집력 있는 구조적 및 기능적 상호 작용이 있는 여러 잠재 소스를 식별하여 해부학적 구조에 기반을 둔 기능적 연결의 보급을 보여줍니다. 또한, 우리는 기능적 커넥톰에 특정한 소스를 식별하여 메커니즘에서 발생하는 기능적 연결을 드러냅니다."
+   "abstract_ko": "최근 신경영상 기술의 발전은 다중 영상 기법 및 인지 상태와 같은 다양한 관점을 통합하여 뇌 연결체를 포괄적으로 매핑할 수 있는 전례 없는 기회를 제공합니다. 이러한 다중 뷰 접근 방식을 활용하면 뇌의 복잡한 네트워크 조직을 보다 포괄적이고 정확하게 특성화할 수 있어 신경과학 연구와 임상 응용이 모두 향상됩니다. 그러나 다중 뷰 뇌 연결 데이터를 분석하는 것은 높은 차원성, 복잡한 잠재 구조 및 다양한 뷰에 걸친 고유한 이질성으로 인해 여전히 어려운 과제로 남아 있습니다. 이러한 문제를 해결하기 위해 우리는 다중 뷰 뇌 연결체 데이터의 효율적이고 안정적인 공동 분해를 위해 설계된 새로운 잠재 소스 분리 방법인 균일 희소성을 통한 다중 뷰 저순위 연결 분해(Multi-View LOCUS)를 제안합니다. 이 접근 방식은 희박하고 순위가 낮으며 해석 가능한 잠재 연결 소스를 추출하여 뷰에서 공유되는 신경 회로와 각 뷰에 고유한 고유한 회로를 모두 찾아냅니다. Philadelphia Neurodevelopmental Cohort(PNC) 연구의 다중 모드 기능 MRI(fMRI) 및 확산 MRI(dMRI) 데이터에 Multi-View LOCUS를 적용하여 응집력 있는 구조적 및 기능적 상호 작용이 있는 여러 잠재 소스를 식별하여 해부학적 구조에 기반을 둔 기능적 연결의 보급을 보여줍니다. 또한, 우리는 기능적 커넥톰에 특정한 소스를 식별하여 메커니즘에서 발생하는 기능적 연결을 드러냅니다.",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7250365907": {
    "id": "oa:W7250365907",
@@ -171670,7 +171711,9 @@
    "doi": "10.1080/10618600.2026.2776094",
    "pdf": "",
    "first_seen": "2026-12-12T20:54:44+09:00",
-   "abstract_ko": "초고차원 오른쪽 관측 중단된 데이터에 대한 특징 선별은 특히 높은 관측 중단 비율에서 상당한 과제를 제시합니다. 대부분의 기존 주변 선별 방법은 반응 변수와 강한 주변 연관성이 있는 예측 변수를 식별하도록 설계되었습니다. 그러나 이러한 접근 방식은 반응에 대한 강한 조건부 의존성을 나타내는 활성 예측 변수를 탐지하지 못하는 경우가 많으며 검열 비율이 증가함에 따라 성능이 저하되는 경향이 있습니다. 본 논문에서는 반응 변수와 주변적으로 또는 조건적으로 연관된 활성 예측 변수를 효과적으로 식별하는 두 가지 새로운 거리 상관 기반 충분한 변수 선별 프레임워크를 제안합니다. 각 프레임워크 내에서 우리는 하나의 한계 변수 선별 절차와 두 개의 충분 변수 선별 절차를 개발합니다. 이러한 모델 없는 스크리닝 방법은 버클리-제임스 대치(Buckley-James Imputation)를 통해 검열 정보를 통합하여 높은 검열률에서도 우수한 성능을 달성합니다. 우리는 제안된 모든 절차에 대해 확실한 선별 속성과 순위 일관성을 설정합니다. 이 방법의 효과와 장점은 광범위한 시뮬레이션 연구와 실제 데이터 세트 분석을 통해 입증되었습니다."
+   "abstract_ko": "초고차원 오른쪽 관측 중단된 데이터에 대한 특징 선별은 특히 높은 관측 중단 비율에서 상당한 과제를 제시합니다. 대부분의 기존 주변 선별 방법은 반응 변수와 강한 주변 연관성이 있는 예측 변수를 식별하도록 설계되었습니다. 그러나 이러한 접근 방식은 반응에 대한 강한 조건부 의존성을 나타내는 활성 예측 변수를 탐지하지 못하는 경우가 많으며 검열 비율이 증가함에 따라 성능이 저하되는 경향이 있습니다. 본 논문에서는 반응 변수와 주변적으로 또는 조건적으로 연관된 활성 예측 변수를 효과적으로 식별하는 두 가지 새로운 거리 상관 기반 충분한 변수 선별 프레임워크를 제안합니다. 각 프레임워크 내에서 우리는 하나의 한계 변수 선별 절차와 두 개의 충분 변수 선별 절차를 개발합니다. 이러한 모델 없는 스크리닝 방법은 버클리-제임스 대치(Buckley-James Imputation)를 통해 검열 정보를 통합하여 높은 검열률에서도 우수한 성능을 달성합니다. 우리는 제안된 모든 절차에 대해 확실한 선별 속성과 순위 일관성을 설정합니다. 이 방법의 효과와 장점은 광범위한 시뮬레이션 연구와 실제 데이터 세트 분석을 통해 입증되었습니다.",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7250400432": {
    "id": "oa:W7250400432",
@@ -171688,7 +171731,9 @@
    "doi": "10.1080/07474938.2026.2766464",
    "pdf": "",
    "first_seen": "2026-12-12T20:54:44+09:00",
-   "abstract_ko": "본 논문에서는 바람직한 이중 견고성 속성을 갖춘 새로운 비모수적 유의성 테스트를 제안합니다. 테스트 통계는 널 아래의 비모수적 잔차를 기반으로 하는 제곱 밀도 가중 경험적 프로세스의 연속 함수로 구성됩니다. 그들은 파라메트릭 수렴 속도, 고정된 대안에 대한 일관성, 파라메트릭 속도에서 null로 수렴하는 로컬 대안에 대한 중요하지 않은 힘을 포함하여 유리한 점근적 특성을 나타냅니다. 임계값은 추가 가정 없이 직관적으로 매력적이고 계산적으로 편리한 승수 부트스트랩을 통해 얻습니다. Monte Carlo 시뮬레이션은 향상된 소표본 성능을 보여 이론적 이점에 대한 수치적 지원을 제공합니다. 경제적 적용에서 우리는 경제 성장을 위한 전통적인 솔로우 결정요인과 교육 기간의 중요성을 조사합니다. 우리는 학교 교육이 저개발 경제에서 전통적인 솔로우 결정 요인을 넘어 추가적인 설명 정보를 제공하는 반면, 특히 25세 이상 여성 교육은 선진국에서도 어느 정도 중요한 증거를 보여준다는 것을 발견했습니다. 이러한 연구 결과는 학교 교육이 경제 성장에 대해 제공하는 뚜렷한 정보와 교육 수준과 인구통계학적 그룹에 따라 교육의 설명 역할이 어떻게 다른지를 강조합니다. 마지막으로, 조건부 독립성 가정에 대한 이중 강건 테스트를 구성하기 위해 이중 강건 유의성 테스트 프레임워크가 확장되었습니다."
+   "abstract_ko": "본 논문에서는 바람직한 이중 견고성 속성을 갖춘 새로운 비모수적 유의성 테스트를 제안합니다. 테스트 통계는 널 아래의 비모수적 잔차를 기반으로 하는 제곱 밀도 가중 경험적 프로세스의 연속 함수로 구성됩니다. 그들은 파라메트릭 수렴 속도, 고정된 대안에 대한 일관성, 파라메트릭 속도에서 null로 수렴하는 로컬 대안에 대한 중요하지 않은 힘을 포함하여 유리한 점근적 특성을 나타냅니다. 임계값은 추가 가정 없이 직관적으로 매력적이고 계산적으로 편리한 승수 부트스트랩을 통해 얻습니다. Monte Carlo 시뮬레이션은 향상된 소표본 성능을 보여 이론적 이점에 대한 수치적 지원을 제공합니다. 경제적 적용에서 우리는 경제 성장을 위한 전통적인 솔로우 결정요인과 교육 기간의 중요성을 조사합니다. 우리는 학교 교육이 저개발 경제에서 전통적인 솔로우 결정 요인을 넘어 추가적인 설명 정보를 제공하는 반면, 특히 25세 이상 여성 교육은 선진국에서도 어느 정도 중요한 증거를 보여준다는 것을 발견했습니다. 이러한 연구 결과는 학교 교육이 경제 성장에 대해 제공하는 뚜렷한 정보와 교육 수준과 인구통계학적 그룹에 따라 교육의 설명 역할이 어떻게 다른지를 강조합니다. 마지막으로, 조건부 독립성 가정에 대한 이중 강건 테스트를 구성하기 위해 이중 강건 유의성 테스트 프레임워크가 확장되었습니다.",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W4406448968": {
    "id": "oa:W4406448968",
@@ -171706,9 +171751,11 @@
    "abstract": "Multi-Agent Path Finding in Continuous Time (MAPFR) extends the classical MAPF problem by allowing agents to operate in continuous time. Conflict-Based Search with Continuous Time (CCBS) is a foundational algorithm for solving MAPFR optimally. In this paper, we revisit the theoretical claims of CCBS and show the algorithm is incomplete, due to an uncountably infinite state space created by continuous wait durations. We then prove that the constraint generation method employed by CCBS inherently leads to incompleteness (i.e., there is no simple fix). For further insight into these issues, we consider a related sub-problem, MAPFR-DT, which restricts wait durations to fixed amounts, and show that it is optimally solvable, including by CCBS. It remains an open question whether MAPFR, which allows arbitrary wait durations, is optimally solvable.",
    "url": "https://doi.org/10.1613/jair.1.19338",
    "doi": "10.1613/jair.1.19338",
-   "pdf": "https://doi.org/10.1613/jair.1.19338",
+   "pdf": "https://www.jair.org/index.php/jair/article/download/19338/27392",
    "first_seen": "2026-12-12T20:54:44+09:00",
-   "abstract_ko": "MAPFR(Multi-Agent Path Finding in Continuous Time)은 에이전트가 연속 시간에 작동할 수 있도록 하여 기존 MAPF 문제를 확장합니다. CCBS(Contribute-Based Search with Continuous Time)는 MAPFR을 최적으로 해결하기 위한 기본 알고리즘입니다. 본 논문에서는 CCBS의 이론적 주장을 재검토하고 지속적인 대기 기간으로 인해 생성된 셀 수 없이 무한한 상태 공간으로 인해 알고리즘이 불완전하다는 것을 보여줍니다. 그런 다음 CCBS에서 사용하는 제약 조건 생성 방법이 본질적으로 불완전성을 초래한다는 것을 증명합니다(즉, 간단한 수정이 없음). 이러한 문제에 대한 추가 통찰력을 얻기 위해 대기 시간을 고정된 양으로 제한하고 CCBS를 포함하여 최적으로 해결 가능함을 보여주는 관련 하위 문제인 MAPFR-DT를 고려합니다. 임의의 대기 시간을 허용하는 MAPFR이 최적으로 해결 가능한지 여부는 아직 공개된 질문으로 남아 있습니다."
+   "abstract_ko": "MAPFR(Multi-Agent Path Finding in Continuous Time)은 에이전트가 연속 시간에 작동할 수 있도록 하여 기존 MAPF 문제를 확장합니다. CCBS(Contribute-Based Search with Continuous Time)는 MAPFR을 최적으로 해결하기 위한 기본 알고리즘입니다. 본 논문에서는 CCBS의 이론적 주장을 재검토하고 지속적인 대기 기간으로 인해 생성된 셀 수 없이 무한한 상태 공간으로 인해 알고리즘이 불완전하다는 것을 보여줍니다. 그런 다음 CCBS에서 사용하는 제약 조건 생성 방법이 본질적으로 불완전성을 초래한다는 것을 증명합니다(즉, 간단한 수정이 없음). 이러한 문제에 대한 추가 통찰력을 얻기 위해 대기 시간을 고정된 양으로 제한하고 CCBS를 포함하여 최적으로 해결 가능함을 보여주는 관련 하위 문제인 MAPFR-DT를 고려합니다. 임의의 대기 시간을 허용하는 MAPFR이 최적으로 해결 가능한지 여부는 아직 공개된 질문으로 남아 있습니다.",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7250337786": {
    "id": "oa:W7250337786",
@@ -171720,11 +171767,14 @@
    ],
    "journal": "Harvard Data Science Review",
    "date": "2026-12-11",
-   "abstract": "",
+   "abstract": "AI presents no shortage of threats to democracy: generating and propagating misinformation online, enhancing the power of authoritarians to administrate surveillance states, and concentrating the power and wealth of tech oligarchs. And yet, many around the world are also demonstrating how AI can be used to advance the traditional pillars of democracy, including informed representation, civic participation, and public policy deliberation. Perhaps the most significant impacts of those uses of AI will be felt at the subnational level, where the impact of constituent participation in democracy is greatest. This article provides a perspective on how to use AI within an open democracy to build power and shape public policy at the state and local level. This article offers a survey of global case studies in civil society, organizations leveraging AI to democratize access to information, scale civic participation, and automate sensemaking from large scale public input. To go deeper on the real implementation paths and challenges for such projects, it draws on work with two particular US civic technology projects grounded in local and state politics, the Massachusetts Platform for Legislative Engagement and the Legal Barriers to Equity project of Health Resources in Action. The article generalizes from these experiences to offer lessons for data scientists and AI developers seeking to understand the democratic applications of natural language modeling and collective intelligence innovations, as well as practitioners in political organizing and government seeking guidance on how to leverage emerging technologies in their work on participatory policymaking.",
    "url": "https://doi.org/10.1162/99608f92.e0167cef",
    "doi": "10.1162/99608f92.e0167cef",
-   "pdf": "https://doi.org/10.1162/99608f92.e0167cef",
-   "first_seen": "2026-12-12T20:54:44+09:00"
+   "pdf": "https://hdsr.mitpress.mit.edu/pub/xqadkzbc/download/pdf",
+   "first_seen": "2026-12-12T20:54:44+09:00",
+   "abs_tries": 0,
+   "ko_tries": 0,
+   "abstract_ko": "AI는 민주주의에 대한 위협이 부족하지 않습니다. 온라인에서 잘못된 정보를 생성 및 전파하고, 감시 국가를 관리하는 권위주의의 힘을 강화하고, 기술 과두제의 권력과 부를 집중시킵니다. 그럼에도 불구하고 전 세계의 많은 사람들은 정보에 입각한 대표성, 시민 참여, 공공 정책 심의 등 민주주의의 전통적인 기둥을 발전시키는 데 AI가 어떻게 사용될 수 있는지 보여주고 있습니다. 아마도 AI 사용의 가장 중요한 영향은 민주주의에 대한 유권자 참여의 영향이 가장 큰 하위 국가 수준에서 느껴질 것입니다. 이 기사는 개방형 민주주의 내에서 AI를 사용하여 주 및 지방 수준에서 권력을 구축하고 공공 정책을 형성하는 방법에 대한 관점을 제공합니다. 이 기사에서는 시민 사회, 정보에 대한 접근을 민주화하고 시민 참여를 확대하며 대규모 대중 의견을 바탕으로 센스메이킹을 자동화하기 위해 AI를 활용하는 조직의 글로벌 사례 연구에 대한 설문조사를 제공합니다. 이러한 프로젝트의 실제 구현 경로와 과제에 대해 더 자세히 알아보기 위해 지역 및 주 정치에 기반을 둔 두 가지 특정 미국 시민 기술 프로젝트인 입법 참여를 위한 매사추세츠 플랫폼과 의료 자원의 형평성에 대한 법적 장벽 프로젝트를 활용합니다. 이 기사는 이러한 경험을 일반화하여 자연어 모델링 및 집단 지능 혁신의 민주적 적용을 이해하려는 데이터 과학자 및 AI 개발자에게 교훈을 제공합니다."
   },
   "oa:W4387389835": {
    "id": "oa:W4387389835",
@@ -171748,7 +171798,9 @@
    "doi": "10.1109/tpami.2026.3762017",
    "pdf": "https://arxiv.org/pdf/2310.02492",
    "first_seen": "2026-12-12T20:54:44+09:00",
-   "abstract_ko": "의료용 AI의 형평성은 인간의 행복에 직접적인 영향을 미치기 때문에 매우 중요합니다. 2차원(2D) 의료 영상 공정성의 발전에도 불구하고 3D 모델의 공정성은 3차원(3D) 공정성 데이터 세트의 작은 크기로 인해 아직 연구가 부족합니다. 임상 진단에서는 3D 영상이 2D 영상을 능가하기 때문에 이러한 3D 모델의 공정성을 이해하는 것이 중요합니다. 이러한 연구 격차를 해결하기 위해 우리는 여러 보호 속성에 걸쳐 3D 의료 영상 모델의 공정성에 대한 포괄적인 연구를 수행합니다. 우리의 조사는 2D 및 3D 모델을 모두 포괄하고 세 가지 일반적인 안과 질환에 대한 다섯 가지 아키텍처에 걸쳐 공정성을 평가하여 인종, 성별, 민족에 따른 심각한 편견을 드러냅니다. 이러한 편향을 완화하기 위해 우리는 다양한 최첨단 공정성 방법보다 성능이 뛰어나 전반적인 성능과 공정성을 모두 향상시키는 새로운 FIS(Fair Identity Scaling) 방법을 제안합니다. 또한 우리는 2D 및 3D 이미징 데이터와 6가지 인구통계학적 신원 속성을 모두 갖춘 30,000명의 피험자를 포함하는 대규모 의료 공정성 데이터 세트인 Harvard-FairVision을 출시합니다. Harvard-FairVision은 전 세계적으로 약 3억 8천만 명에게 영향을 미치는 세 가지 주요 안과 질환에 대한 라벨을 제공하며 2D 및 3D 공정성 학습을 위한 귀중한 리소스 역할을 합니다."
+   "abstract_ko": "의료용 AI의 형평성은 인간의 행복에 직접적인 영향을 미치기 때문에 매우 중요합니다. 2차원(2D) 의료 영상 공정성의 발전에도 불구하고 3D 모델의 공정성은 3차원(3D) 공정성 데이터 세트의 작은 크기로 인해 아직 연구가 부족합니다. 임상 진단에서는 3D 영상이 2D 영상을 능가하기 때문에 이러한 3D 모델의 공정성을 이해하는 것이 중요합니다. 이러한 연구 격차를 해결하기 위해 우리는 여러 보호 속성에 걸쳐 3D 의료 영상 모델의 공정성에 대한 포괄적인 연구를 수행합니다. 우리의 조사는 2D 및 3D 모델을 모두 포괄하고 세 가지 일반적인 안과 질환에 대한 다섯 가지 아키텍처에 걸쳐 공정성을 평가하여 인종, 성별, 민족에 따른 심각한 편견을 드러냅니다. 이러한 편향을 완화하기 위해 우리는 다양한 최첨단 공정성 방법보다 성능이 뛰어나 전반적인 성능과 공정성을 모두 향상시키는 새로운 FIS(Fair Identity Scaling) 방법을 제안합니다. 또한 우리는 2D 및 3D 이미징 데이터와 6가지 인구통계학적 신원 속성을 모두 갖춘 30,000명의 피험자를 포함하는 대규모 의료 공정성 데이터 세트인 Harvard-FairVision을 출시합니다. Harvard-FairVision은 전 세계적으로 약 3억 8천만 명에게 영향을 미치는 세 가지 주요 안과 질환에 대한 라벨을 제공하며 2D 및 3D 공정성 학습을 위한 귀중한 리소스 역할을 합니다.",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7148954046": {
    "id": "oa:W7148954046",
@@ -171770,7 +171822,9 @@
    "doi": "10.1109/tpami.2026.3761762",
    "pdf": "https://arxiv.org/pdf/2604.01259",
    "first_seen": "2026-12-12T20:54:44+09:00",
-   "abstract_ko": "VLM(비전 언어 모델)의 등장으로 자율 주행(VLM4AD) 애플리케이션이 큰 주목을 받았습니다. 한편, 자율주행에서는 폐쇄루프 평가가 누적오차 및 분포를 벗어난 입력 하에서 모델의 성능을 평가할 수 있기 때문에 개방루프 평가보다 더 신뢰할 수 있는 검증 방법으로 널리 인식되고 있습니다. 그러나 기존 VLM4AD 벤치마크는 개방 루프, 즉 정적 질문 답변(QA) 데이터 세트를 통해 모델의 장면 이해 능력을 평가합니다. 이러한 종류의 평가는 사람이 수집한 데이터 세트에 거의 나타나지 않는 배포 상태에서 VLM의 성능을 평가하지 못합니다. 이를 위해 우리는 VLM 기반 주행에 폐쇄 루프 평가를 제공하는 Bench2Drive의 확장인 Bench2Drive-VL을 제시합니다. (1) 이전에 시뮬레이션에서 평가할 수 없었던 심각한 오프로드 및 오프로드 편차를 포함하여 CARLA의 모든 운전 상황에 대해 다양한 행동 기반 질문-답변 쌍을 자동으로 생성하는 폐쇄 루프 생성기인 DriveCommenter. (2) 최신 VLM을 Bench2Drive 폐쇄 루프 환경에 직접 연결하여 기존 에이전트와 비교할 수 있는 통합 프로토콜 및 인터페이스입니다. (3) 다양한 형식의 시각적 입력과 구성 가능한 그래프 기반 사고 사슬 실행을 지원하는 유연한 추론 및 제어 프레임워크입니다. (4) 완전한 개발 생태계. 이러한 구성 요소는 함께 VLM4AD에 대한 포괄적인 폐쇄 루프 벤치마크를 형성합니다."
+   "abstract_ko": "VLM(비전 언어 모델)의 등장으로 자율 주행(VLM4AD) 애플리케이션이 큰 주목을 받았습니다. 한편, 자율주행에서는 폐쇄루프 평가가 누적오차 및 분포를 벗어난 입력 하에서 모델의 성능을 평가할 수 있기 때문에 개방루프 평가보다 더 신뢰할 수 있는 검증 방법으로 널리 인식되고 있습니다. 그러나 기존 VLM4AD 벤치마크는 개방 루프, 즉 정적 질문 답변(QA) 데이터 세트를 통해 모델의 장면 이해 능력을 평가합니다. 이러한 종류의 평가는 사람이 수집한 데이터 세트에 거의 나타나지 않는 배포 상태에서 VLM의 성능을 평가하지 못합니다. 이를 위해 우리는 VLM 기반 주행에 폐쇄 루프 평가를 제공하는 Bench2Drive의 확장인 Bench2Drive-VL을 제시합니다. (1) 이전에 시뮬레이션에서 평가할 수 없었던 심각한 오프로드 및 오프로드 편차를 포함하여 CARLA의 모든 운전 상황에 대해 다양한 행동 기반 질문-답변 쌍을 자동으로 생성하는 폐쇄 루프 생성기인 DriveCommenter. (2) 최신 VLM을 Bench2Drive 폐쇄 루프 환경에 직접 연결하여 기존 에이전트와 비교할 수 있는 통합 프로토콜 및 인터페이스입니다. (3) 다양한 형식의 시각적 입력과 구성 가능한 그래프 기반 사고 사슬 실행을 지원하는 유연한 추론 및 제어 프레임워크입니다. (4) 완전한 개발 생태계. 이러한 구성 요소는 함께 VLM4AD에 대한 포괄적인 폐쇄 루프 벤치마크를 형성합니다.",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7250198802": {
    "id": "oa:W7250198802",
@@ -171790,7 +171844,9 @@
    "doi": "10.1109/tpami.2026.3757651",
    "pdf": "",
    "first_seen": "2026-12-12T20:54:44+09:00",
-   "abstract_ko": "다중 뷰 준지도 분류는 여러 뷰의 정보를 동시에 통합하고 레이블이 지정되지 않은 데이터 양에 숨겨진 외부 감독을 활용하여 성능을 향상시키는 것을 목표로 합니다. 그러나 다중 뷰 데이터에는 실제로 뷰와 라벨이 모두 누락된 상태로 제공되는 경우가 많습니다. 이러한 관점과 레이블의 동시 부재에 대한 학습은 중요하지만 거의 연구되지 않습니다. 본 논문에서는 PULMAGE(Adaptive Graphs rEgularization)를 사용하여 불완전한 다중 뷰 준감독 분류의 새롭고 통합된 접근 방식을 제안하여 이 문제를 해결합니다. 로컬 구조를 효과적으로 캡처하기 위해 PULMAGE는 적응형 p차 루트 뷰 기반 융합 전략을 통해 앵커 기반 부분 그래프 구성과 2단계 강력한 레이블 전파를 통합하는 공동 학습 프레임워크를 구축합니다. 또한, 라벨 전파에 대한 강화된 감독 정보는 데이터의 지역적 유사성 구조를 최적화할 수 있으며, 정제된 부분 그래프는 상호 강화 주기를 통해 소프트 라벨의 품질을 향상시킵니다. 또한 제안된 비볼록 목표를 해결하기 위해 입증된 수렴 특성을 갖춘 효율적인 반복 알고리즘을 개발합니다. 광범위한 실험 결과는 암 하위 유형 인식 적용에 대한 효율성과 함께 최첨단 방법과 비교하여 PULMAGE의 효율성을 입증합니다. 우리 코드는 https://github.com/HorizonAILab/PULMAGE에서 확인할 수 있습니다."
+   "abstract_ko": "다중 뷰 준지도 분류는 여러 뷰의 정보를 동시에 통합하고 레이블이 지정되지 않은 데이터 양에 숨겨진 외부 감독을 활용하여 성능을 향상시키는 것을 목표로 합니다. 그러나 다중 뷰 데이터에는 실제로 뷰와 라벨이 모두 누락된 상태로 제공되는 경우가 많습니다. 이러한 관점과 레이블의 동시 부재에 대한 학습은 중요하지만 거의 연구되지 않습니다. 본 논문에서는 PULMAGE(Adaptive Graphs rEgularization)를 사용하여 불완전한 다중 뷰 준감독 분류의 새롭고 통합된 접근 방식을 제안하여 이 문제를 해결합니다. 로컬 구조를 효과적으로 캡처하기 위해 PULMAGE는 적응형 p차 루트 뷰 기반 융합 전략을 통해 앵커 기반 부분 그래프 구성과 2단계 강력한 레이블 전파를 통합하는 공동 학습 프레임워크를 구축합니다. 또한, 라벨 전파에 대한 강화된 감독 정보는 데이터의 지역적 유사성 구조를 최적화할 수 있으며, 정제된 부분 그래프는 상호 강화 주기를 통해 소프트 라벨의 품질을 향상시킵니다. 또한 제안된 비볼록 목표를 해결하기 위해 입증된 수렴 특성을 갖춘 효율적인 반복 알고리즘을 개발합니다. 광범위한 실험 결과는 암 하위 유형 인식 적용에 대한 효율성과 함께 최첨단 방법과 비교하여 PULMAGE의 효율성을 입증합니다. 우리 코드는 https://github.com/HorizonAILab/PULMAGE에서 확인할 수 있습니다.",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7250200384": {
    "id": "oa:W7250200384",
@@ -171814,7 +171870,9 @@
    "doi": "10.1109/tpami.2026.3761932",
    "pdf": "",
    "first_seen": "2026-12-12T20:54:44+09:00",
-   "abstract_ko": "심층 신경망은 작은 적대적 교란에 여전히 취약하며, 적대적 훈련은 종종 깨끗한 정확도를 희생하면서 견고성을 향상시킵니다. 본 논문에서는 정보 기하학의 관점에서 이러한 깨끗하고 견고한 균형을 연구합니다. 가우스 통계 좌표를 통해 자연 및 적대적 입력의 네트워크 표현을 설명합니다. 우리는 가우스 통계의 거짓말 대수 좌표를 사용하여 쌍을 이루는 자연적 표현과 적대적 표현의 위치와 규모를 설명하는 IG-AT(Information Geometry-aware Adversarial Training)를 제안합니다. 현재 공격 결과에 따라 해당 기하학적 용어의 기여도가 결정됩니다. 개별 분류 결과는 샘플 가중치를 차별화하는 반면, 배치 수준 공격 결과는 배치 평균 기하 가중치를 추가로 조정하여 통계적 제약 조건을 현재 훈련 상태에 연결합니다. 아키텍처 전반에 걸친 구성요소 제거, 목표 비교 및 ​​평가는 이 목표의 깨끗하고 견고한 성능을 보여줍니다. FGSM, PGD, MIM 및 AutoAttack에 따른 평가는 테스트된 데이터 세트 및 아키텍처 전반에 걸쳐 깨끗하고 견고한 균형을 특징으로 합니다. CIFAR-10, CIFAR-100 및 ImageNet에 적용된 기존의 강력한 체크포인트에 대한 로컬 AutoAttack 평가에서는 경쟁력 있는 정확성을 유지하면서 견고성이 지속적으로 향상되는 것을 보여줍니다."
+   "abstract_ko": "심층 신경망은 작은 적대적 교란에 여전히 취약하며, 적대적 훈련은 종종 깨끗한 정확도를 희생하면서 견고성을 향상시킵니다. 본 논문에서는 정보 기하학의 관점에서 이러한 깨끗하고 견고한 균형을 연구합니다. 가우스 통계 좌표를 통해 자연 및 적대적 입력의 네트워크 표현을 설명합니다. 우리는 가우스 통계의 거짓말 대수 좌표를 사용하여 쌍을 이루는 자연적 표현과 적대적 표현의 위치와 규모를 설명하는 IG-AT(Information Geometry-aware Adversarial Training)를 제안합니다. 현재 공격 결과에 따라 해당 기하학적 용어의 기여도가 결정됩니다. 개별 분류 결과는 샘플 가중치를 차별화하는 반면, 배치 수준 공격 결과는 배치 평균 기하 가중치를 추가로 조정하여 통계적 제약 조건을 현재 훈련 상태에 연결합니다. 아키텍처 전반에 걸친 구성요소 제거, 목표 비교 및 ​​평가는 이 목표의 깨끗하고 견고한 성능을 보여줍니다. FGSM, PGD, MIM 및 AutoAttack에 따른 평가는 테스트된 데이터 세트 및 아키텍처 전반에 걸쳐 깨끗하고 견고한 균형을 특징으로 합니다. CIFAR-10, CIFAR-100 및 ImageNet에 적용된 기존의 강력한 체크포인트에 대한 로컬 AutoAttack 평가에서는 경쟁력 있는 정확성을 유지하면서 견고성이 지속적으로 향상되는 것을 보여줍니다.",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7250218843": {
    "id": "oa:W7250218843",
@@ -171837,7 +171895,9 @@
    "doi": "10.1109/tpami.2026.3759443",
    "pdf": "",
    "first_seen": "2026-12-12T20:54:44+09:00",
-   "abstract_ko": "단안 3D 객체 감지는 원근 투영 시 고유한 정보 손실로 인해 어려움을 겪습니다. 모델이 2D 이미지에서 3D 단서를 적절하게 캡처하지 못하는 이유를 조사하기 위해 이미징 관점 투영의 물리적 본질로 돌아갑니다. 우리는 깊이 단서의 중요한 소스를 구성하는 물체의 PLS(투영 측면 표면)의 관찰 가능한 영역이 물체의 측면 위치에 따라 선형적으로 부분적으로 감소한다는 것을 분석적으로 보여줍니다. 결정적으로, 주요 지점 근처의 PLS 감쇠는 저하의 일부에 대한 물리적 설명을 제공합니다. 이에 영감을 받아 우리는 3개 축을 따라 정보 감쇠를 적극적으로 보상하는 원근 기하학 기반 검출기인 MonoAGP를 제안합니다. 공간 적응형 측면 변조는 수평 위치에 따라 기능을 향상시킵니다. 방향 인식 차원 균형 조정은 요 각도를 기준으로 치수의 가중치를 재조정합니다. 깊이 적응형 프로그레시브 파티셔닝(Depth-adaptive Progressive Partitioning)은 깊이 저장소를 거친 것에서 미세한 것까지 세분화합니다. 함께 물리적 이미징에서 기능 학습까지의 명시적인 매핑을 설정합니다. KITTI 및 Rope3D에 대한 실험은 최첨단 기술을 달성하여 원근 기하학을 주의 메커니즘에 통합하면 단안 3D 객체 감지를 효과적으로 향상시킬 수 있음을 보여줍니다. 코드: https://github.com/RuobinGao/MonoAGP."
+   "abstract_ko": "단안 3D 객체 감지는 원근 투영 시 고유한 정보 손실로 인해 어려움을 겪습니다. 모델이 2D 이미지에서 3D 단서를 적절하게 캡처하지 못하는 이유를 조사하기 위해 이미징 관점 투영의 물리적 본질로 돌아갑니다. 우리는 깊이 단서의 중요한 소스를 구성하는 물체의 PLS(투영 측면 표면)의 관찰 가능한 영역이 물체의 측면 위치에 따라 선형적으로 부분적으로 감소한다는 것을 분석적으로 보여줍니다. 결정적으로, 주요 지점 근처의 PLS 감쇠는 저하의 일부에 대한 물리적 설명을 제공합니다. 이에 영감을 받아 우리는 3개 축을 따라 정보 감쇠를 적극적으로 보상하는 원근 기하학 기반 검출기인 MonoAGP를 제안합니다. 공간 적응형 측면 변조는 수평 위치에 따라 기능을 향상시킵니다. 방향 인식 차원 균형 조정은 요 각도를 기준으로 치수의 가중치를 재조정합니다. 깊이 적응형 프로그레시브 파티셔닝(Depth-adaptive Progressive Partitioning)은 깊이 저장소를 거친 것에서 미세한 것까지 세분화합니다. 함께 물리적 이미징에서 기능 학습까지의 명시적인 매핑을 설정합니다. KITTI 및 Rope3D에 대한 실험은 최첨단 기술을 달성하여 원근 기하학을 주의 메커니즘에 통합하면 단안 3D 객체 감지를 효과적으로 향상시킬 수 있음을 보여줍니다. 코드: https://github.com/RuobinGao/MonoAGP.",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W4414770877": {
    "id": "oa:W4414770877",
@@ -171852,9 +171912,11 @@
    "abstract": "NSGA-III is a prominent algorithm in evolutionary many-objective optimization. It is particularly well suited for optimizing problems with more than three objectives, distinguishing it from the classical NSGA-II. However, theoretical understanding of when and why NSGA-III performs well is still at an early stage. In this paper, we contribute to closing this gap by conducting rigorous runtime analyses on the classical many-objective benchmark problems d - LeadingOnesTrailingZeros ( d -LOTZ), d - CountingOnesCountingZeros ( d -COCZ), d - OneMinMax ( d -OMM), and d - OneJumpZeroJump ( d -OJZJ) for arbitrary numbers of objectives d . In particular, we improve upon previous results from [1,2] when the population size is asymptotically larger than the size of the Pareto front. Notably, in the bi-objective case, the derived upper runtime bounds are asymptotically tighter than those known for NSGA-II. For the problems 2-OMM and 2-OJZJ, NSGA-III even outperforms NSGA-II in terms of expected runtime for suitable population sizes μ . Further, we show that a stochastic population update mechanism proposed in [3] provably yields an exponential speedup in the expected runtime on many-objective problems such as d - OJZJ , as well as on the function d - RR MO introduced in [4], for certain parameter regimes. To complement our analysis, we also establish tight runtime bounds for NSGA-III on 2- OJZJ and 4- OJZJ . In particular, the result for 4-OJZJ provides, to the best of our knowledge, the first lower bound for NSGA-III on a classical benchmark problem with more than two objectives. Deriving these bounds requires a substantially deeper analysis of the population dynamics of NSGA-III than has been achieved in previous work.",
    "url": "https://doi.org/10.1016/j.artint.2026.104675",
    "doi": "10.1016/j.artint.2026.104675",
-   "pdf": "https://doi.org/10.1016/j.artint.2026.104675",
+   "pdf": "https://www.sciencedirect.com/science/article/pii/S0004370226002018/pdf",
    "first_seen": "2026-12-12T20:54:44+09:00",
-   "abstract_ko": "NSGA-III는 진화적 다목적 최적화에서 탁월한 알고리즘입니다. 특히 기존 NSGA-II와 구별되는 세 가지 이상의 목표가 있는 문제를 최적화하는 데 매우 적합합니다. 그러나 NSGA-III가 언제, 왜 잘 수행되는지에 대한 이론적 이해는 아직 초기 단계에 있습니다. 이 문서에서는 임의 개수의 목표 d에 대해 기존의 다객관적 벤치마크 문제 d - LeadingOnesTrailingZeros( d -LOTZ), d - CountingOnesCountingZeros( d -COCZ), d - OneMinMax( d -OMM) 및 d - OneJumpZeroJump( d -OJZJ)에 대한 엄격한 런타임 분석을 수행하여 이러한 격차를 줄이는 데 기여합니다. 특히 인구 규모가 파레토 전선의 크기보다 점근적으로 클 때 [1,2]의 이전 결과를 개선합니다. 특히, 양 목표의 경우 파생된 런타임 상한은 NSGA-II에 대해 알려진 것보다 점근적으로 더 엄격합니다. 2-OMM 및 2-OJZJ 문제의 경우 NSGA-III는 적절한 인구 규모 μ에 대한 예상 런타임 측면에서 NSGA-II보다 성능이 뛰어납니다. 또한, 우리는 [3]에서 제안된 확률론적 모집단 업데이트 메커니즘이 특정 매개변수 체계에 대해 d - OJZJ와 같은 다객관적 문제뿐만 아니라 [4]에서 소개된 함수 d - RR MO에 대해 예상 런타임에서 기하급수적인 속도 향상을 제공한다는 것을 입증했습니다. 분석을 보완하기 위해 2-OJZJ 및 4-OJZJ에서 NSGA-III에 대한 엄격한 런타임 경계도 설정합니다. 특히, 4-OJZJ에 대한 결과는 우리가 아는 한 다음을 제공합니다."
+   "abstract_ko": "NSGA-III는 진화적 다목적 최적화에서 탁월한 알고리즘입니다. 특히 기존 NSGA-II와 구별되는 세 가지 이상의 목표가 있는 문제를 최적화하는 데 매우 적합합니다. 그러나 NSGA-III가 언제, 왜 잘 수행되는지에 대한 이론적 이해는 아직 초기 단계에 있습니다. 이 문서에서는 임의 개수의 목표 d에 대해 기존의 다객관적 벤치마크 문제 d - LeadingOnesTrailingZeros( d -LOTZ), d - CountingOnesCountingZeros( d -COCZ), d - OneMinMax( d -OMM) 및 d - OneJumpZeroJump( d -OJZJ)에 대한 엄격한 런타임 분석을 수행하여 이러한 격차를 줄이는 데 기여합니다. 특히 인구 규모가 파레토 전선의 크기보다 점근적으로 클 때 [1,2]의 이전 결과를 개선합니다. 특히, 양 목표의 경우 파생된 런타임 상한은 NSGA-II에 대해 알려진 것보다 점근적으로 더 엄격합니다. 2-OMM 및 2-OJZJ 문제의 경우 NSGA-III는 적절한 인구 규모 μ에 대한 예상 런타임 측면에서 NSGA-II보다 성능이 뛰어납니다. 또한, 우리는 [3]에서 제안된 확률론적 모집단 업데이트 메커니즘이 특정 매개변수 체계에 대해 d - OJZJ와 같은 다객관적 문제뿐만 아니라 [4]에서 소개된 함수 d - RR MO에 대해 예상 런타임에서 기하급수적인 속도 향상을 제공한다는 것을 입증했습니다. 분석을 보완하기 위해 2-OJZJ 및 4-OJZJ에서 NSGA-III에 대한 엄격한 런타임 경계도 설정합니다. 특히, 4-OJZJ에 대한 결과는 우리가 아는 한 다음을 제공합니다.",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7250328076": {
    "id": "oa:W7250328076",
@@ -171871,7 +171933,9 @@
    "doi": "10.1016/j.patter.2026.101721",
    "pdf": "https://doi.org/10.1016/j.patter.2026.101721",
    "first_seen": "2026-12-12T20:54:44+09:00",
-   "abstract_ko": "Du 등의 패턴에 대한 새로운 연구. 1 1. Du, C. ∙ Sun, Y. ∙ Wang, J. ... 종간 수지상 형태에 대한 통찰력은 생물학적으로 그럴듯한 의사결정 패턴에 영감을 주었습니다. 2026; 12, 101691 Google Scholar는 종 간 수지상 통합을 훈련 가능한 선형-비선형 중재 메커니즘으로 추상화하여 3개 구획 스파이크 뉴런이 인간 유래 통합 비율에 가장 가깝게 정착하고 강화 학습 성능을 향상시킬 수 있음을 보여줍니다."
+   "abstract_ko": "Du 등의 패턴에 대한 새로운 연구. 1 1. Du, C. ∙ Sun, Y. ∙ Wang, J. ... 종간 수지상 형태에 대한 통찰력은 생물학적으로 그럴듯한 의사결정 패턴에 영감을 주었습니다. 2026; 12, 101691 Google Scholar는 종 간 수지상 통합을 훈련 가능한 선형-비선형 중재 메커니즘으로 추상화하여 3개 구획 스파이크 뉴런이 인간 유래 통합 비율에 가장 가깝게 정착하고 강화 학습 성능을 향상시킬 수 있음을 보여줍니다.",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7250348705": {
    "id": "oa:W7250348705",
@@ -171890,7 +171954,9 @@
    "url": "https://doi.org/10.1016/j.artint.2026.104676",
    "doi": "10.1016/j.artint.2026.104676",
    "pdf": "",
-   "first_seen": "2026-12-12T20:54:44+09:00"
+   "first_seen": "2026-12-12T20:54:44+09:00",
+   "abs_tries": 1,
+   "ko_tries": 0
   },
   "oa:W7250360211": {
    "id": "oa:W7250360211",
@@ -171909,7 +171975,9 @@
    "doi": "10.1016/j.patter.2026.101717",
    "pdf": "https://doi.org/10.1016/j.patter.2026.101717",
    "first_seen": "2026-12-12T20:54:44+09:00",
-   "abstract_ko": "Patterns의 최근 간행물에서 1 1. Sahil, M. ∙ Ahalawat, N. ∙ Mondal, J. 단백질 구조적 풍경 패턴의 해석 가능한 표현 분석을 위한 감독되지 않은 무작위 숲. 2026; 7 , 101659 전체 텍스트 전체 텍스트(PDF) Scopus (0) Google Scholar 저자는 라벨이 없는 단백질 시뮬레이션에서 해석 가능하고 유익한 특징을 식별하기 위해 감독되지 않은 랜덤 포레스트의 용도를 변경했습니다."
+   "abstract_ko": "Patterns의 최근 간행물에서 1 1. Sahil, M. ∙ Ahalawat, N. ∙ Mondal, J. 단백질 구조적 풍경 패턴의 해석 가능한 표현 분석을 위한 감독되지 않은 무작위 숲. 2026; 7 , 101659 전체 텍스트 전체 텍스트(PDF) Scopus (0) Google Scholar 저자는 라벨이 없는 단백질 시뮬레이션에서 해석 가능하고 유익한 특징을 식별하기 위해 감독되지 않은 랜덤 포레스트의 용도를 변경했습니다.",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7250365020": {
    "id": "oa:W7250365020",
@@ -171927,7 +171995,9 @@
    "doi": "10.1016/j.patter.2026.101730",
    "pdf": "https://doi.org/10.1016/j.patter.2026.101730",
    "first_seen": "2026-12-12T20:54:44+09:00",
-   "abstract_ko": "연구자들에게 게놈 언어 모델(gLM)은 설득력 있는 제안을 제공합니다. DNA가 서열이라면 아마도 다음 뉴클레오티드를 예측하도록 훈련된 모델은 생물학적으로 의미 있는 새로운 게놈을 생성하기 위한 기본 규칙을 충분히 학습할 수 있을 것입니다. 패턴 1에 발표된 최근 연구 1. Tzanakakis, A. ∙ Mouratidis, I. ∙ Georgakopoulos-Soares, I. 현실적인 서열 생성 패턴을 위한 게놈 언어 모델의 한계. 2026; 7 , 101682 전체 텍스트 전체 텍스트(PDF) Scopus (0) Google Scholar는 gLM이 실제 게놈 서열을 생성할 수 있는지 여부를 직접 테스트합니다."
+   "abstract_ko": "연구자들에게 게놈 언어 모델(gLM)은 설득력 있는 제안을 제공합니다. DNA가 서열이라면 아마도 다음 뉴클레오티드를 예측하도록 훈련된 모델은 생물학적으로 의미 있는 새로운 게놈을 생성하기 위한 기본 규칙을 충분히 학습할 수 있을 것입니다. 패턴 1에 발표된 최근 연구 1. Tzanakakis, A. ∙ Mouratidis, I. ∙ Georgakopoulos-Soares, I. 현실적인 서열 생성 패턴을 위한 게놈 언어 모델의 한계. 2026; 7 , 101682 전체 텍스트 전체 텍스트(PDF) Scopus (0) Google Scholar는 gLM이 실제 게놈 서열을 생성할 수 있는지 여부를 직접 테스트합니다.",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7250371241": {
    "id": "oa:W7250371241",
@@ -171945,7 +172015,9 @@
    "doi": "10.1016/j.patter.2026.101723",
    "pdf": "https://doi.org/10.1016/j.patter.2026.101723",
    "first_seen": "2026-12-12T20:54:44+09:00",
-   "abstract_ko": "Patterns 출판물에서 1 1. Santhosh, A. ∙ Narayanan, R. 인지 작업 패턴을 수행하는 반복 네트워크에 대한 이질성이 미치는 영향의 다양성. 2026; 7 , 101685 전체 텍스트 전체 텍스트(PDF) Scopus (0) Google Scholar 저자는 네트워크 모집단 접근 방식을 사용하여 회로 기능의 다양한 측면에 대한 등급화된 신경 회로 이질성의 영향을 탐구합니다. 그들의 결과는 개별 구성요소나 그 안의 이질성보다는 구성요소의 전체적 구조와 이를 구성하는 동적 원리에서 신경 회로의 집단적 기능에 대한 설명을 모색할 필요성을 강조합니다."
+   "abstract_ko": "Patterns 출판물에서 1 1. Santhosh, A. ∙ Narayanan, R. 인지 작업 패턴을 수행하는 반복 네트워크에 대한 이질성이 미치는 영향의 다양성. 2026; 7 , 101685 전체 텍스트 전체 텍스트(PDF) Scopus (0) Google Scholar 저자는 네트워크 모집단 접근 방식을 사용하여 회로 기능의 다양한 측면에 대한 등급화된 신경 회로 이질성의 영향을 탐구합니다. 그들의 결과는 개별 구성요소나 그 안의 이질성보다는 구성요소의 전체적 구조와 이를 구성하는 동적 원리에서 신경 회로의 집단적 기능에 대한 설명을 모색할 필요성을 강조합니다.",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7250374098": {
    "id": "oa:W7250374098",
@@ -171960,9 +172032,11 @@
    "abstract": "We introduce a representation that places drawings and symbolic music in a shared perceptual space. Extracted marks and notated musical gestures are described by the same six qualities—energy, flow, oscillation, impulse, weight, and tension—each applicable to both a visual mark and a sound. Comparing the resulting distributions makes cross-medium resemblance measurable. We demonstrate the approach in a study centered on Van Gogh, who described his mark-making in musical terms. The analysis gives this intuition measurable form: the music most analogous to his drawings consistently comes from composers within a common harmonic lineage.",
    "url": "https://doi.org/10.1016/j.patter.2026.101689",
    "doi": "10.1016/j.patter.2026.101689",
-   "pdf": "https://doi.org/10.1016/j.patter.2026.101689",
+   "pdf": "https://www.cell.com/patterns/pdf/S2666-3899(26)00198-4.pdf",
    "first_seen": "2026-12-12T20:54:44+09:00",
-   "abstract_ko": "공유된 지각 공간에 그림과 상징적인 음악을 배치한 표현을 소개합니다. 추출된 표시와 기보된 음악적 제스처는 시각적 표시와 소리 모두에 적용되는 동일한 6가지 특성(에너지, 흐름, 진동, 충동, 무게 및 긴장)으로 설명됩니다. 결과 분포를 비교하면 매체 간 유사성을 측정할 수 있습니다. 우리는 자신의 업적을 음악적 용어로 묘사한 반 고흐를 중심으로 한 연구에서 이러한 접근 방식을 보여줍니다. 분석은 이러한 직관에 측정 가능한 형태를 제공합니다. 그의 그림과 가장 유사한 음악은 공통 화성 계통의 작곡가로부터 지속적으로 나옵니다."
+   "abstract_ko": "공유된 지각 공간에 그림과 상징적인 음악을 배치한 표현을 소개합니다. 추출된 표시와 기보된 음악적 제스처는 시각적 표시와 소리 모두에 적용되는 동일한 6가지 특성(에너지, 흐름, 진동, 충동, 무게 및 긴장)으로 설명됩니다. 결과 분포를 비교하면 매체 간 유사성을 측정할 수 있습니다. 우리는 자신의 업적을 음악적 용어로 묘사한 반 고흐를 중심으로 한 연구에서 이러한 접근 방식을 보여줍니다. 분석은 이러한 직관에 측정 가능한 형태를 제공합니다. 그의 그림과 가장 유사한 음악은 공통 화성 계통의 작곡가로부터 지속적으로 나옵니다.",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7250409755": {
    "id": "oa:W7250409755",
@@ -171979,7 +172053,9 @@
    "doi": "10.1016/j.patter.2026.101695",
    "pdf": "https://doi.org/10.1016/j.patter.2026.101695",
    "first_seen": "2026-12-12T20:54:44+09:00",
-   "abstract_ko": "Singh은 과학 화학 문헌이 실패를 생략하고 실험실에서 발생하는 즉석 작업을 거의 완전히 건너뛰는 기계 학습을 위한 체계적으로 필터링된 훈련 자료로 기능한다고 주장합니다. 그는 이러한 필터링의 결과가 저소득 및 중간 소득 연구 경제에 가장 크게 영향을 미친다고 주장합니다. Singh은 실험실 실패가 어떻게 기탁 가능하고 인용 가능한 데이터로 구축될 수 있는지에 대한 자신의 견해를 공유합니다."
+   "abstract_ko": "Singh은 과학 화학 문헌이 실패를 생략하고 실험실에서 발생하는 즉석 작업을 거의 완전히 건너뛰는 기계 학습을 위한 체계적으로 필터링된 훈련 자료로 기능한다고 주장합니다. 그는 이러한 필터링의 결과가 저소득 및 중간 소득 연구 경제에 가장 크게 영향을 미친다고 주장합니다. Singh은 실험실 실패가 어떻게 기탁 가능하고 인용 가능한 데이터로 구축될 수 있는지에 대한 자신의 견해를 공유합니다.",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W4402427586": {
    "id": "oa:W4402427586",
@@ -171999,7 +172075,9 @@
    "doi": "10.1109/tpami.2026.3752601",
    "pdf": "https://arxiv.org/pdf/2408.07694",
    "first_seen": "2026-12-12T20:54:44+09:00",
-   "abstract_ko": "일반 인공지능(AGI)으로 나아가는 과정에서 기계의 인지 능력을 향상시키기 위해서는 인간의 애정을 이해하는 것이 필수적이다. 보다 감각적인 인간-AI ​​상호 작용을 달성하기 위해 인간이 말하는 비디오의 MAC(Multimodal Affective Computing)이 점점 더 주목받고 있습니다. 그러나 이전 방법은 주로 다중 모드 융합 알고리즘을 설계하는 데 사용되었으며, 두 가지 문제, 즉 다양한 수준의 단봉 애정 관련 정보로 인한 의미 불균형과 다중 모드 지상 진실과 비교하여 서로 다른 양식에 포함된 일관되지 않은 감정 상태로 인해 발생하는 의미 불일치라는 두 가지 문제를 겪고 있습니다. 게다가 수동 기능 추출기를 사용하면 여러 MAC 다운스트림 작업을 위한 엔드투엔드 파이프라인을 구축하는 데 실패하게 됩니다. 위의 과제를 해결하기 위해 우리는 인간이 말하는 비디오에 대한 다중 모드 의미 중심 표현을 학습하기 위한 Semantic MAC이라는 새로운 엔드투엔드 프레임워크를 제안합니다. 우리는 먼저 다중 모드 데이터 전처리에 사전 훈련된 Transformer 모델을 사용하고 단일 모드 감정 정보를 캡처하기 위해 Affective Perceiver 모듈을 설계합니다. 또한 게이트 기능 상호 작용, 다중 작업 의사 레이블 생성, 샘플 내/샘플 간 대조 학습을 포함한 세 가지 방법으로 다중 모달 표현 학습을 통합하기 위한 의미 중심 접근 방식을 제시합니다. 마지막으로 SemanticMAC은 의미 중심 레이블의 지침에서 특정 및 공유 의미 표현을 효과적으로 학습합니다. 광범위한 실험 결과는 우리가"
+   "abstract_ko": "일반 인공지능(AGI)으로 나아가는 과정에서 기계의 인지 능력을 향상시키기 위해서는 인간의 애정을 이해하는 것이 필수적이다. 보다 감각적인 인간-AI ​​상호 작용을 달성하기 위해 인간이 말하는 비디오의 MAC(Multimodal Affective Computing)이 점점 더 주목받고 있습니다. 그러나 이전 방법은 주로 다중 모드 융합 알고리즘을 설계하는 데 사용되었으며, 두 가지 문제, 즉 다양한 수준의 단봉 애정 관련 정보로 인한 의미 불균형과 다중 모드 지상 진실과 비교하여 서로 다른 양식에 포함된 일관되지 않은 감정 상태로 인해 발생하는 의미 불일치라는 두 가지 문제를 겪고 있습니다. 게다가 수동 기능 추출기를 사용하면 여러 MAC 다운스트림 작업을 위한 엔드투엔드 파이프라인을 구축하는 데 실패하게 됩니다. 위의 과제를 해결하기 위해 우리는 인간이 말하는 비디오에 대한 다중 모드 의미 중심 표현을 학습하기 위한 Semantic MAC이라는 새로운 엔드투엔드 프레임워크를 제안합니다. 우리는 먼저 다중 모드 데이터 전처리에 사전 훈련된 Transformer 모델을 사용하고 단일 모드 감정 정보를 캡처하기 위해 Affective Perceiver 모듈을 설계합니다. 또한 게이트 기능 상호 작용, 다중 작업 의사 레이블 생성, 샘플 내/샘플 간 대조 학습을 포함한 세 가지 방법으로 다중 모달 표현 학습을 통합하기 위한 의미 중심 접근 방식을 제시합니다. 마지막으로 SemanticMAC은 의미 중심 레이블의 지침에서 특정 및 공유 의미 표현을 효과적으로 학습합니다. 광범위한 실험 결과는 우리가",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W4414989013": {
    "id": "oa:W4414989013",
@@ -172020,7 +172098,9 @@
    "doi": "10.1109/tpami.2026.3750924",
    "pdf": "https://arxiv.org/pdf/2506.20293",
    "first_seen": "2026-12-12T20:54:44+09:00",
-   "abstract_ko": "등록되지 않은 초분광 이미지(HSI)와 다중 스펙트럼 이미지(MSI)의 블라인드 융합이 최근 주목을 받고 있습니다. 등록 문제를 해결하기 위해 대부분의 기존 방법은 HSI에서 공간 변환을 사용하여 MSI와의 정렬을 달성합니다. 그러나 이미지의 공간 해상도의 상당한 차이로 인해 이러한 방법의 성능은 종종 만족스럽지 않습니다. 더욱이, 원격탐사에서 대형 이미지를 처리할 때 등록 프로세스에 시간이 많이 걸리는 경향이 있습니다. 이러한 문제를 해결하기 위해 스펙트럼 도메인의 등록 문제를 해결할 것을 제안합니다. 처음에는 HSI에서 스펙트럼 특징을 추출하고 MSI의 스펙트럼 분해능을 향상시키기 위해 경량 SPL(Spectral Prior Learning) 네트워크가 개발되었습니다. 그 후, 획득된 이미지는 등록된 HSI를 생성하기 위해 공간적 다운샘플링을 거칩니다. 이 프로세스에서는 획득된 등록된 HSI의 스펙트럼 정확도를 향상시키기 위해 부분 공간 표현과 순환 훈련 전략이 사용됩니다. 다음으로, 그룹 희소성 정규화를 활용하여 이미지의 낮은 순위를 동등하게 향상시키는 BSF(Blind Sparse Fusion) 방법을 제안합니다. 이 접근 방식은 순위 추정의 필요성을 피할 뿐만 아니라 계산 복잡성도 줄여줍니다. 그런 다음 PAO(Proximal Alternating Optimization) 알고리즘을 사용하여 BSF 모델을 해결하고 수렴 분석을 제시합니다. 마지막으로 시뮬레이션된 데이터세트와 실제 데이터세트에 대한 광범위한 수치 실험이 이루어졌습니다."
+   "abstract_ko": "등록되지 않은 초분광 이미지(HSI)와 다중 스펙트럼 이미지(MSI)의 블라인드 융합이 최근 주목을 받고 있습니다. 등록 문제를 해결하기 위해 대부분의 기존 방법은 HSI에서 공간 변환을 사용하여 MSI와의 정렬을 달성합니다. 그러나 이미지의 공간 해상도의 상당한 차이로 인해 이러한 방법의 성능은 종종 만족스럽지 않습니다. 더욱이, 원격탐사에서 대형 이미지를 처리할 때 등록 프로세스에 시간이 많이 걸리는 경향이 있습니다. 이러한 문제를 해결하기 위해 스펙트럼 도메인의 등록 문제를 해결할 것을 제안합니다. 처음에는 HSI에서 스펙트럼 특징을 추출하고 MSI의 스펙트럼 분해능을 향상시키기 위해 경량 SPL(Spectral Prior Learning) 네트워크가 개발되었습니다. 그 후, 획득된 이미지는 등록된 HSI를 생성하기 위해 공간적 다운샘플링을 거칩니다. 이 프로세스에서는 획득된 등록된 HSI의 스펙트럼 정확도를 향상시키기 위해 부분 공간 표현과 순환 훈련 전략이 사용됩니다. 다음으로, 그룹 희소성 정규화를 활용하여 이미지의 낮은 순위를 동등하게 향상시키는 BSF(Blind Sparse Fusion) 방법을 제안합니다. 이 접근 방식은 순위 추정의 필요성을 피할 뿐만 아니라 계산 복잡성도 줄여줍니다. 그런 다음 PAO(Proximal Alternating Optimization) 알고리즘을 사용하여 BSF 모델을 해결하고 수렴 분석을 제시합니다. 마지막으로 시뮬레이션된 데이터세트와 실제 데이터세트에 대한 광범위한 수치 실험이 이루어졌습니다.",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W4417529974": {
    "id": "oa:W4417529974",
@@ -172041,7 +172121,9 @@
    "doi": "10.1109/tpami.2026.3750371",
    "pdf": "https://arxiv.org/pdf/2512.16313",
    "first_seen": "2026-12-12T20:54:44+09:00",
-   "abstract_ko": "올인원 비디오 복원은 단일 통합 모델 내에서 여러 유형의 저하를 해결하는 것을 목표로 합니다. 그 가능성에도 불구하고 기존 방법은 주로 시간적 모델링에서 간과된 성능 저하 간섭 문제로 인해 시간적으로 변하는 성능 저하에 취약한 상태로 남아 있습니다. 특히 성능 저하 아티팩트가 시간적 표현을 지배하여 모델이 기본 장면 콘텐츠가 아닌 성능 저하 관련 패턴을 캡처하게 만들 수 있습니다. 이러한 문제를 해결하기 위해 우리는 선택적 전파 메커니즘을 갖춘 경량 올인원 비디오 복원 네트워크인 LaverNet을 제안합니다. 제안된 메커니즘은 프레임 전체에서 성능 저하에 구애받지 않는 기능만 적응적으로 식별하고 전파하여 성능 저하 아티팩트에서 글링 장면 콘텐츠를 효과적으로 분리합니다. 362K 매개변수(최신 ViWSNet의 ~0.6%)만 사용하여 LaverNet은 놀라운 효율성을 유지하면서 여러 벤치마크에서 유사하거나 심지어 우수한 성능을 달성합니다. 이러한 결과는 무차별적인 모델 확장보다는 원칙적인 아키텍처 설계를 통해 강력한 올인원 비디오 복원을 달성할 수 있음을 보여줍니다."
+   "abstract_ko": "올인원 비디오 복원은 단일 통합 모델 내에서 여러 유형의 저하를 해결하는 것을 목표로 합니다. 그 가능성에도 불구하고 기존 방법은 주로 시간적 모델링에서 간과된 성능 저하 간섭 문제로 인해 시간적으로 변하는 성능 저하에 취약한 상태로 남아 있습니다. 특히 성능 저하 아티팩트가 시간적 표현을 지배하여 모델이 기본 장면 콘텐츠가 아닌 성능 저하 관련 패턴을 캡처하게 만들 수 있습니다. 이러한 문제를 해결하기 위해 우리는 선택적 전파 메커니즘을 갖춘 경량 올인원 비디오 복원 네트워크인 LaverNet을 제안합니다. 제안된 메커니즘은 프레임 전체에서 성능 저하에 구애받지 않는 기능만 적응적으로 식별하고 전파하여 성능 저하 아티팩트에서 글링 장면 콘텐츠를 효과적으로 분리합니다. 362K 매개변수(최신 ViWSNet의 ~0.6%)만 사용하여 LaverNet은 놀라운 효율성을 유지하면서 여러 벤치마크에서 유사하거나 심지어 우수한 성능을 달성합니다. 이러한 결과는 무차별적인 모델 확장보다는 원칙적인 아키텍처 설계를 통해 강력한 올인원 비디오 복원을 달성할 수 있음을 보여줍니다.",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7225175740": {
    "id": "oa:W7225175740",
@@ -172063,7 +172145,9 @@
    "doi": "10.1109/tpami.2026.3750373",
    "pdf": "https://arxiv.org/pdf/2611.02769",
    "first_seen": "2026-12-12T20:54:44+09:00",
-   "abstract_ko": "다중 작업 밀집 예측은 차별적인 의미 인식과 정규화된 기하학적/구조적 추론을 동시에 지원하는 일관된 단일 표현을 추구합니다. 비전 기반 모델의 경우 사전 훈련된 의미론적 불변성은 조밀한 목표의 빈도 및 부드러움 편향과 충돌합니다. 따라서 공동 미세 조정 및 단일 경로 어댑터는 경쟁 경사도를 하나의 업데이트 채널로 압축하여 부정적인 전송과 불안정한 교차 작업 일치를 유발합니다. 우리는 이를 두 가지 수준의 적응, 즉 사전을 보존하는 작업 일반 정렬과 후기 단계 충돌을 해결하는 작업 인식 전문화로 구성합니다. 이 원칙을 기반으로 우리는 고정된 DINOv3 백본 내에서 이러한 역할을 명시적으로 분해하는 작업 어댑터 혼합인 D2MoE를 ​​제안합니다. D2MoE는 안정적인 공유 적응 채널을 제공하기 위해 네트워크 전체의 주의 예측에 TG-LoRA(작업 일반 저순위 적응)를 도입하고, 각 단계의 최종 주의 블록에만 주입된 TA-MoE(작업 적응형 전문가 혼합)를 도입하여 단일 전달 패스에서 토큰 혼합의 희박하고 작업 조건에 따른 교란을 제정합니다. Semantic Prior Injector는 경계 및 구조적 충실도를 유지하면서 의미론적 일관성을 강화하기 위해 고정된 기초 사전과 함께 다중 레벨 작업 기능을 추가로 결합합니다. 다양한 벤치마크에 대한 실험은 이 구조화된 인수분해가 훈련 가능한 작은 공간으로 강력한 다중 작업 개선을 제공하여 원칙과 규모를 확립한다는 것을 입증합니다."
+   "abstract_ko": "다중 작업 밀집 예측은 차별적인 의미 인식과 정규화된 기하학적/구조적 추론을 동시에 지원하는 일관된 단일 표현을 추구합니다. 비전 기반 모델의 경우 사전 훈련된 의미론적 불변성은 조밀한 목표의 빈도 및 부드러움 편향과 충돌합니다. 따라서 공동 미세 조정 및 단일 경로 어댑터는 경쟁 경사도를 하나의 업데이트 채널로 압축하여 부정적인 전송과 불안정한 교차 작업 일치를 유발합니다. 우리는 이를 두 가지 수준의 적응, 즉 사전을 보존하는 작업 일반 정렬과 후기 단계 충돌을 해결하는 작업 인식 전문화로 구성합니다. 이 원칙을 기반으로 우리는 고정된 DINOv3 백본 내에서 이러한 역할을 명시적으로 분해하는 작업 어댑터 혼합인 D2MoE를 ​​제안합니다. D2MoE는 안정적인 공유 적응 채널을 제공하기 위해 네트워크 전체의 주의 예측에 TG-LoRA(작업 일반 저순위 적응)를 도입하고, 각 단계의 최종 주의 블록에만 주입된 TA-MoE(작업 적응형 전문가 혼합)를 도입하여 단일 전달 패스에서 토큰 혼합의 희박하고 작업 조건에 따른 교란을 제정합니다. Semantic Prior Injector는 경계 및 구조적 충실도를 유지하면서 의미론적 일관성을 강화하기 위해 고정된 기초 사전과 함께 다중 레벨 작업 기능을 추가로 결합합니다. 다양한 벤치마크에 대한 실험은 이 구조화된 인수분해가 훈련 가능한 작은 공간으로 강력한 다중 작업 개선을 제공하여 원칙과 규모를 확립한다는 것을 입증합니다.",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7225245400": {
    "id": "oa:W7225245400",
@@ -172082,7 +172166,9 @@
    "doi": "10.1109/tpami.2026.3750313",
    "pdf": "",
    "first_seen": "2026-12-12T20:54:44+09:00",
-   "abstract_ko": "Transformer는 비전, 비디오 및 다중 모드 작업에 탁월하지만 표준 self-attention에는 2차 복잡성과 제한되지 않은 전역 혼합이 있어 중요한 차이점을 모호하게 만들 수 있습니다. 학습 가능한 멀티그리드 계층 내에서 소프트맥스 어텐션을 PDE 기반 이방성 확산 연산자로 대체합니다. MGDT는 토큰 그래프에서 가장자리 보존 확산으로 주의를 수행하여 로컬 세부 정보를 유지하면서 전역 컨텍스트를 효율적으로 전파합니다. 우리는 토큰 그래프, 연속 PDE에서 파생된 이방성 확산 그래프, 확산 기반 주의를 위한 다중 그리드 솔버를 통해 MGDT를 공식화합니다. 이상적인 코어 확산 연산자에 대해 표준 그래프/PDE 가정 하에서 궤적의 자세성, 질량 보존, 안정적인 정규화 업데이트, 조건부 PDE 일관성, 고정 연산자 스펙트럼 평활화, 조건부 경계 보존 및 다중 그리드 수렴을 증명합니다. 우리는 이러한 보장을 데이터 종속 그래프 구성, 유한 V-주기 및 Transformer 구성 요소가 경험적으로 검증된 완전 학습된 MGDT 계층에서 명시적으로 분리합니다. ImageNet-1 K, Kinetics-400/700, ADE20 K, COCO-Captions, Ego4D-NLQ, Cityscapes 및 LRA-Text에 대한 실험에서는 MGDT가 계산 복잡성이 낮은 표준 Transformers 및 기타 방법보다 지속적으로 뛰어난 성능을 보여줍니다. 이러한 결과는 이미지 분류, 비디오 이해, 의미론적 분할, 이미지 캡션, 긴 컨텍스트 시간 기반, 고해상도 밀도 예측 및 긴 시퀀스 텍스트 전반에 걸쳐 MGDT를 검증합니다."
+   "abstract_ko": "Transformer는 비전, 비디오 및 다중 모드 작업에 탁월하지만 표준 self-attention에는 2차 복잡성과 제한되지 않은 전역 혼합이 있어 중요한 차이점을 모호하게 만들 수 있습니다. 학습 가능한 멀티그리드 계층 내에서 소프트맥스 어텐션을 PDE 기반 이방성 확산 연산자로 대체합니다. MGDT는 토큰 그래프에서 가장자리 보존 확산으로 주의를 수행하여 로컬 세부 정보를 유지하면서 전역 컨텍스트를 효율적으로 전파합니다. 우리는 토큰 그래프, 연속 PDE에서 파생된 이방성 확산 그래프, 확산 기반 주의를 위한 다중 그리드 솔버를 통해 MGDT를 공식화합니다. 이상적인 코어 확산 연산자에 대해 표준 그래프/PDE 가정 하에서 궤적의 자세성, 질량 보존, 안정적인 정규화 업데이트, 조건부 PDE 일관성, 고정 연산자 스펙트럼 평활화, 조건부 경계 보존 및 다중 그리드 수렴을 증명합니다. 우리는 이러한 보장을 데이터 종속 그래프 구성, 유한 V-주기 및 Transformer 구성 요소가 경험적으로 검증된 완전 학습된 MGDT 계층에서 명시적으로 분리합니다. ImageNet-1 K, Kinetics-400/700, ADE20 K, COCO-Captions, Ego4D-NLQ, Cityscapes 및 LRA-Text에 대한 실험에서는 MGDT가 계산 복잡성이 낮은 표준 Transformers 및 기타 방법보다 지속적으로 뛰어난 성능을 보여줍니다. 이러한 결과는 이미지 분류, 비디오 이해, 의미론적 분할, 이미지 캡션, 긴 컨텍스트 시간 기반, 고해상도 밀도 예측 및 긴 시퀀스 텍스트 전반에 걸쳐 MGDT를 검증합니다.",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7221687797": {
    "id": "oa:W7221687797",
@@ -172107,7 +172193,9 @@
    "doi": "10.1109/tpami.2026.3743025",
    "pdf": "",
    "first_seen": "2026-12-12T20:54:44+09:00",
-   "abstract_ko": "구현된 에이전트가 자연어 지침을 따르도록 하는 것은 지능형 로봇을 구축하는 데 있어 핵심 과제입니다. 이 영역에서 핵심은 인간의 지시로부터 효과적인 작업 표현을 추출하는 방법에 있습니다. 이전 방법에서는 LLM(대형 언어 모델)을 사용하여 작업 관련 표현을 학습하려고 시도했지만 사전 수집된 작업 데이터에 크게 의존하거나 추가 교육 절차가 필요하다는 점에서 제한됩니다. 본 연구에서는 LLM의 내부 지식을 활용하여 효과적인 작업 표현을 추출하는 새로운 접근 방식을 탐색하고 작업 표현(InCLET) 방법으로 상황 내 학습 임베딩을 제안합니다. InCLET는 궤적을 사용한 LLM 상황 내 학습이 작업을 표현하는 데 크게 도움이 될 수 있다는 근본적인 발견을 기반으로 합니다. 따라서 우리는 먼저 LLM을 사용하여 자연어 교육에 따른 작업 궤적을 상상합니다. 그런 다음 LLM의 상황 내 학습을 사용하여 작업 표현을 생성합니다. 마지막으로, 작업 표현은 강화 학습을 통해 인간의 지시를 따르는 에이전트를 훈련하는 데 자연스럽게 사용될 수 있습니다. 시뮬레이션과 실제 로봇을 모두 다루는 다양한 구현 제어 시나리오에 대한 실험을 수행합니다. FrankaKitchen 및 CLEVR-Robot 시뮬레이터에 대한 실험을 통해 InCLET이 효과적인 작업 표현을 생성하고 정책 성능을 향상시키는 것을 제시합니다. 게다가 이 표현은 기본 방법에 비해 훈련 효율성을 크게 향상시킬 수 있습니다. 실제 ALOHA 로봇에 대한 실험, 우리는 sh"
+   "abstract_ko": "구현된 에이전트가 자연어 지침을 따르도록 하는 것은 지능형 로봇을 구축하는 데 있어 핵심 과제입니다. 이 영역에서 핵심은 인간의 지시로부터 효과적인 작업 표현을 추출하는 방법에 있습니다. 이전 방법에서는 LLM(대형 언어 모델)을 사용하여 작업 관련 표현을 학습하려고 시도했지만 사전 수집된 작업 데이터에 크게 의존하거나 추가 교육 절차가 필요하다는 점에서 제한됩니다. 본 연구에서는 LLM의 내부 지식을 활용하여 효과적인 작업 표현을 추출하는 새로운 접근 방식을 탐색하고 작업 표현(InCLET) 방법으로 상황 내 학습 임베딩을 제안합니다. InCLET는 궤적을 사용한 LLM 상황 내 학습이 작업을 표현하는 데 크게 도움이 될 수 있다는 근본적인 발견을 기반으로 합니다. 따라서 우리는 먼저 LLM을 사용하여 자연어 교육에 따른 작업 궤적을 상상합니다. 그런 다음 LLM의 상황 내 학습을 사용하여 작업 표현을 생성합니다. 마지막으로, 작업 표현은 강화 학습을 통해 인간의 지시를 따르는 에이전트를 훈련하는 데 자연스럽게 사용될 수 있습니다. 시뮬레이션과 실제 로봇을 모두 다루는 다양한 구현 제어 시나리오에 대한 실험을 수행합니다. FrankaKitchen 및 CLEVR-Robot 시뮬레이터에 대한 실험을 통해 InCLET이 효과적인 작업 표현을 생성하고 정책 성능을 향상시키는 것을 제시합니다. 게다가 이 표현은 기본 방법에 비해 훈련 효율성을 크게 향상시킬 수 있습니다. 실제 ALOHA 로봇에 대한 실험, 우리는 sh",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7221088466": {
    "id": "oa:W7221088466",
@@ -172128,7 +172216,9 @@
    "doi": "10.1109/tpami.2026.3736318",
    "pdf": "https://arxiv.org/pdf/2403.01430",
    "first_seen": "2026-12-12T20:54:44+09:00",
-   "abstract_ko": "본 연구에서는 3차원 구조 생성과 관련된 SE(3) 불변 다양체의 확산 과정을 수학적으로 설명합니다. 여러 가지 방법이 분자 및 점 구름과 같은 3D 엔터티를 경험적 및 경험적으로 생성하는 데 성공했지만 SE(3) 불변 다양체의 정교한 기하학으로 인해 확산 메커니즘을 완전히 이해하는 데 방해가 되었습니다. 이 연구 노력은 특히 미분기하학의 프리즘을 통해 조사된 좌표와 점간 거리 다양체 사이의 복잡한 관계에 초점을 맞춰 이러한 지식 격차를 해소하려고 합니다. 이 분석적 접근 방식을 활용하여 처음으로 투영 없는 확산 방법과 함께 거리 행렬에 대한 SE(3) 불변 다양체의 폐쇄형 역 SDE 및 ODE를 소개합니다. 이러한 발전은 발전 성능을 유지하면서 LD에 비해 샘플링 효율성을 향상시킬 수 있는 잠재력을 제공합니다. 동시에, 이번 연구 결과는 SE(3) 불변성을 유지하는 시스템의 확장된 이해력과 적용에 대한 귀중한 통찰력을 제시합니다. 우리의 방법은 엄격한 기하학적 제약과 SE(3)-불변이 필수적인 분자 형태 및 연결 구조와 같은 중간 규모의 SE(3)-불변 생성 작업에 특히 효과적입니다."
+   "abstract_ko": "본 연구에서는 3차원 구조 생성과 관련된 SE(3) 불변 다양체의 확산 과정을 수학적으로 설명합니다. 여러 가지 방법이 분자 및 점 구름과 같은 3D 엔터티를 경험적 및 경험적으로 생성하는 데 성공했지만 SE(3) 불변 다양체의 정교한 기하학으로 인해 확산 메커니즘을 완전히 이해하는 데 방해가 되었습니다. 이 연구 노력은 특히 미분기하학의 프리즘을 통해 조사된 좌표와 점간 거리 다양체 사이의 복잡한 관계에 초점을 맞춰 이러한 지식 격차를 해소하려고 합니다. 이 분석적 접근 방식을 활용하여 처음으로 투영 없는 확산 방법과 함께 거리 행렬에 대한 SE(3) 불변 다양체의 폐쇄형 역 SDE 및 ODE를 소개합니다. 이러한 발전은 발전 성능을 유지하면서 LD에 비해 샘플링 효율성을 향상시킬 수 있는 잠재력을 제공합니다. 동시에, 이번 연구 결과는 SE(3) 불변성을 유지하는 시스템의 확장된 이해력과 적용에 대한 귀중한 통찰력을 제시합니다. 우리의 방법은 엄격한 기하학적 제약과 SE(3)-불변이 필수적인 분자 형태 및 연결 구조와 같은 중간 규모의 SE(3)-불변 생성 작업에 특히 효과적입니다.",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7221125946": {
    "id": "oa:W7221125946",
@@ -172149,7 +172239,9 @@
    "doi": "10.1109/tpami.2026.3741928",
    "pdf": "",
    "first_seen": "2026-12-12T20:54:44+09:00",
-   "abstract_ko": "효과적인 템플릿 일치는 시각적 개체 추적에 있어 가장 중요한 과제로 남아 있습니다. 이 분야의 최근 발전은 변압기 기술의 채택에 기인합니다. 전류 변환기의 기존 self-attention 모듈은 각 채널의 실제 기여도를 고려하지 않고 내적을 사용하여 토큰 간 유사성을 측정합니다. 대조적으로, 우리는 템플릿 검색 영역 상호 작용 동안 각 채널의 중요성을 적응적으로 평가하기 위해 주의 모듈에서 채널 메트릭 학습을 제안합니다. 더욱이 최신 변환기 기반 추적 프레임워크는 현재 템플릿을 사용하여 대상에 대한 최신 단서를 제공하지만 초기 프레임과 최근 프레임의 템플릿 토큰은 대상에 대한 동일한 깊이의 설명을 제공하므로 현재 검색 프레임을 기반으로 템플릿을 동적으로 수정할 가능성을 무시합니다. 이러한 관찰을 바탕으로 우리는 온라인 추적을 위한 조화로운 상호 작용 전략을 제안합니다. 따라서 초기 템플릿은 대상 속성을 보존하기 위해 고정된 상태로 유지되는 반면, 현재 템플릿은 적응형 조화를 달성하기 위해 초기 템플릿과 검색 영역 모두의 기능 토큰과 상호 작용하도록 만들어집니다. 이러한 혁신 덕분에 대상 설명을 주어진 시나리오에 맞게 조정하여 성능을 향상시킬 수 있습니다. Got10k, TrackingNet 및 LaSOT와 같은 여러 벤치마크에서 얻은 실험 결과는 채널 인식의 효율성을 보여줍니다."
+   "abstract_ko": "효과적인 템플릿 일치는 시각적 개체 추적에 있어 가장 중요한 과제로 남아 있습니다. 이 분야의 최근 발전은 변압기 기술의 채택에 기인합니다. 전류 변환기의 기존 self-attention 모듈은 각 채널의 실제 기여도를 고려하지 않고 내적을 사용하여 토큰 간 유사성을 측정합니다. 대조적으로, 우리는 템플릿 검색 영역 상호 작용 동안 각 채널의 중요성을 적응적으로 평가하기 위해 주의 모듈에서 채널 메트릭 학습을 제안합니다. 더욱이 최신 변환기 기반 추적 프레임워크는 현재 템플릿을 사용하여 대상에 대한 최신 단서를 제공하지만 초기 프레임과 최근 프레임의 템플릿 토큰은 대상에 대한 동일한 깊이의 설명을 제공하므로 현재 검색 프레임을 기반으로 템플릿을 동적으로 수정할 가능성을 무시합니다. 이러한 관찰을 바탕으로 우리는 온라인 추적을 위한 조화로운 상호 작용 전략을 제안합니다. 따라서 초기 템플릿은 대상 속성을 보존하기 위해 고정된 상태로 유지되는 반면, 현재 템플릿은 적응형 조화를 달성하기 위해 초기 템플릿과 검색 영역 모두의 기능 토큰과 상호 작용하도록 만들어집니다. 이러한 혁신 덕분에 대상 설명을 주어진 시나리오에 맞게 조정하여 성능을 향상시킬 수 있습니다. Got10k, TrackingNet 및 LaSOT와 같은 여러 벤치마크에서 얻은 실험 결과는 채널 인식의 효율성을 보여줍니다.",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7214712886": {
    "id": "oa:W7214712886",
@@ -172167,7 +172259,9 @@
    "doi": "10.1109/tpami.2026.3738559",
    "pdf": "",
    "first_seen": "2026-12-12T20:54:44+09:00",
-   "abstract_ko": "도메인 간 적응 중 성능 저하는 빠르게 진화하는 딥 러닝 기반 시선 추정 기술의 실제 배포에 주요 장애물로 남아 있습니다. 현재 딥러닝 시선 추정 방법은 일반적으로 과적합되기 쉬운 시선 매핑을 위해 과도하게 매개변수화된 데이터 기반 선형 레이어에 의존하여 해석 가능한 기하학적 구조 없이 고차원 시선 특징을 추출합니다. 본 논문에서는 3D 공간에서 안구 방향의 구형 ​​구조에 맞춰 정렬되는 Canonical Gaze Embedding을 구축하여 동형 매핑을 통해 해석 가능하고 매핑 효율적인 시선 추정을 가능하게 하는 시선 일반화를 위한 GazeManifold 프레임워크를 제안합니다. 광범위한 실험을 통해 다양한 데이터 세트 및 백본 모델 전반에 걸쳐 도메인 간 시선 추정 정확도에서 Gaze-Manifold의 일관된 우수성이 입증되었습니다. 또한 핵심 아이디어와 GazeManifold 구현에 대한 철저한 분석을 수행하는 동시에 실시간 개인화와 같은 새로운 애플리케이션은 실용적인 다양성을 더욱 잘 보여줍니다."
+   "abstract_ko": "도메인 간 적응 중 성능 저하는 빠르게 진화하는 딥 러닝 기반 시선 추정 기술의 실제 배포에 주요 장애물로 남아 있습니다. 현재 딥러닝 시선 추정 방법은 일반적으로 과적합되기 쉬운 시선 매핑을 위해 과도하게 매개변수화된 데이터 기반 선형 레이어에 의존하여 해석 가능한 기하학적 구조 없이 고차원 시선 특징을 추출합니다. 본 논문에서는 3D 공간에서 안구 방향의 구형 ​​구조에 맞춰 정렬되는 Canonical Gaze Embedding을 구축하여 동형 매핑을 통해 해석 가능하고 매핑 효율적인 시선 추정을 가능하게 하는 시선 일반화를 위한 GazeManifold 프레임워크를 제안합니다. 광범위한 실험을 통해 다양한 데이터 세트 및 백본 모델 전반에 걸쳐 도메인 간 시선 추정 정확도에서 Gaze-Manifold의 일관된 우수성이 입증되었습니다. 또한 핵심 아이디어와 GazeManifold 구현에 대한 철저한 분석을 수행하는 동시에 실시간 개인화와 같은 새로운 애플리케이션은 실용적인 다양성을 더욱 잘 보여줍니다.",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7214745487": {
    "id": "oa:W7214745487",
@@ -172187,7 +172281,9 @@
    "doi": "10.1109/tpami.2026.3738650",
    "pdf": "",
    "first_seen": "2026-12-12T20:54:44+09:00",
-   "abstract_ko": "뇌 활동으로부터 시각적 경험을 재구성하는 것은 뇌-컴퓨터 인터페이스 및 시각적 이해에 광범위한 영향을 미치면서 인지 모델링과 신경 신호 해석의 교차점에서 강력한 도전 과제를 제시합니다. fMRI-이미지 재구성에 대한 기존 접근 방식은 일반적으로 각 피험자에 대해 독립적으로 훈련된 피험자별 모델을 사용하므로 확장성을 제한하고 피험자 간 신경 규칙성을 간과합니다. 본 논문에서는 공유 재구성 백본을 사용하여 다중 대상 fMRI의 이미지를 재구성하기 위한 만능 프레임워크인 Psychometry를 제안합니다. 인구 수준의 신경 패턴과 개인의 다양성을 모두 모델링하기 위해 Psychometry는 공유된 하위 전문가와 주제 인식 라우팅 및 융합을 결합하는 Omni MoE 모듈을 통합합니다. 뇌의 지각 기억 메커니즘에서 영감을 받은 Psychometry는 검색 증강 추론 전략인 Ecphory를 추가로 통합하여 주제별 메모리 뱅크에서 검색된 관련 시각적 경험으로 저하된 신경 표현을 보완합니다. 이렇게 검색된 신호는 주의 기반 융합을 통해 통합되어 재구성 중에 의미 충실도를 향상시킵니다. 피험자 간의 자극 이질성을 해결하기 위해 Psychometry는 임의의 시각적 입력에 대한 fMRI 응답을 합성하는 피험자 간 생성 정렬 전략을 도입하여 통합 이미지-fMRI 데이터 세트를 구축할 수 있습니다. 이 통합 데이터 세트를 사용하면 신경 임베딩이 공유 및 주제 사양으로 인수분해됩니다."
+   "abstract_ko": "뇌 활동으로부터 시각적 경험을 재구성하는 것은 뇌-컴퓨터 인터페이스 및 시각적 이해에 광범위한 영향을 미치면서 인지 모델링과 신경 신호 해석의 교차점에서 강력한 도전 과제를 제시합니다. fMRI-이미지 재구성에 대한 기존 접근 방식은 일반적으로 각 피험자에 대해 독립적으로 훈련된 피험자별 모델을 사용하므로 확장성을 제한하고 피험자 간 신경 규칙성을 간과합니다. 본 논문에서는 공유 재구성 백본을 사용하여 다중 대상 fMRI의 이미지를 재구성하기 위한 만능 프레임워크인 Psychometry를 제안합니다. 인구 수준의 신경 패턴과 개인의 다양성을 모두 모델링하기 위해 Psychometry는 공유된 하위 전문가와 주제 인식 라우팅 및 융합을 결합하는 Omni MoE 모듈을 통합합니다. 뇌의 지각 기억 메커니즘에서 영감을 받은 Psychometry는 검색 증강 추론 전략인 Ecphory를 추가로 통합하여 주제별 메모리 뱅크에서 검색된 관련 시각적 경험으로 저하된 신경 표현을 보완합니다. 이렇게 검색된 신호는 주의 기반 융합을 통해 통합되어 재구성 중에 의미 충실도를 향상시킵니다. 피험자 간의 자극 이질성을 해결하기 위해 Psychometry는 임의의 시각적 입력에 대한 fMRI 응답을 합성하는 피험자 간 생성 정렬 전략을 도입하여 통합 이미지-fMRI 데이터 세트를 구축할 수 있습니다. 이 통합 데이터 세트를 사용하면 신경 임베딩이 공유 및 주제 사양으로 인수분해됩니다.",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7250348243": {
    "id": "oa:W7250348243",
@@ -172204,7 +172300,9 @@
    "doi": "10.1080/01972243.2026.2766060",
    "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/01972243.2026.2766060?needAccess=true",
    "first_seen": "2026-12-12T20:54:44+09:00",
-   "abstract_ko": "이 기사에서는 합성 데이터와 가상 환경을 사용하여 인간 및 인간이 아닌 시장 참가자가 딥 페이크와 가짜 뉴스를 통한 시장 조작 위험에 대비할 수 있도록 제안하는 Accenture의 2022 FTV(연방 기술 비전)를 분석합니다. 나는 Accenture 2022 FTV가 IT 컨설턴트와 기술 제공업체가 어떻게 선제적인 세상 만들기에 참여하고 있는지를 예시한다고 주장합니다. 위기 이야기를 활용하고 제로 트러스트 정책을 권장함으로써 그들은 스스로를 시장과 그 너머에서 사실과 가치에 대한 필수적인 중재자로 자리매김합니다. 저는 이 전략이 역사적 편견을 체계적으로 설계된 합성 실제 정보로 대체하고 궁극적으로 IT 컨설턴트와 기술 제공업체의 손에 권한을 통합하므로 새로운 위험을 모호하게 한다고 주장합니다."
+   "abstract_ko": "이 기사에서는 합성 데이터와 가상 환경을 사용하여 인간 및 인간이 아닌 시장 참가자가 딥 페이크와 가짜 뉴스를 통한 시장 조작 위험에 대비할 수 있도록 제안하는 Accenture의 2022 FTV(연방 기술 비전)를 분석합니다. 나는 Accenture 2022 FTV가 IT 컨설턴트와 기술 제공업체가 어떻게 선제적인 세상 만들기에 참여하고 있는지를 예시한다고 주장합니다. 위기 이야기를 활용하고 제로 트러스트 정책을 권장함으로써 그들은 스스로를 시장과 그 너머에서 사실과 가치에 대한 필수적인 중재자로 자리매김합니다. 저는 이 전략이 역사적 편견을 체계적으로 설계된 합성 실제 정보로 대체하고 궁극적으로 IT 컨설턴트와 기술 제공업체의 손에 권한을 통합하므로 새로운 위험을 모호하게 한다고 주장합니다.",
+   "abs_tries": 0,
+   "ko_tries": 0
   },
   "oa:W7214326065": {
    "id": "oa:W7214326065",
@@ -172221,7 +172319,114 @@
    "doi": "10.14763/2026.3.2109",
    "pdf": "https://policyreview.info/pdf/policyreview-2026-3-2109.pdf",
    "first_seen": "2026-12-12T20:54:44+09:00",
-   "abstract_ko": "이 문서에서는 가상 공공 공간(VPS)의 출현이 온라인 공공 영역에서 저작권의 공정한 균형 유지와 관련하여 플랫폼 거버넌스에 대한 기존 EU 법적 프레임워크에 어떻게 도전하는지 탐구합니다. 주요 질문은 다음과 같습니다. 몰입형, 지속성 및 상호 운용 가능한 VPS가 비몰입형 소셜 미디어 플랫폼용으로 설계된 플랫폼 거버넌스에 대한 EU 법적 프레임워크에 어떻게 적합합니까? VPS는 DSM 지침 [2019] 17조에 따라 온라인 콘텐츠 공유 서비스 제공업체(OCSSP)로 지정될 수 있나요? 콘텐츠 거버넌스 및 저작권 집행에 대한 중앙 집중식 제어를 행사할 수 있는 식별 가능한 실체의 존재에 의존하는 기존 거버넌스 전략이 분산형 및 분산형 거버넌스 모델을 배포하는 VPS를 어떻게 처리할 수 있습니까? 이 논문은 VPS에 대한 저작권의 공정한 균형을 유지하고 강력한 민주적 담론을 조성하는 온라인 공간 역할을 할 수 있는 능력을 보장하기 위해 배포할 수 있는 가능한 법률 및 거버넌스 전략에 대해 간략하게 성찰함으로써 결론을 내립니다."
+   "abstract_ko": "이 문서에서는 가상 공공 공간(VPS)의 출현이 온라인 공공 영역에서 저작권의 공정한 균형 유지와 관련하여 플랫폼 거버넌스에 대한 기존 EU 법적 프레임워크에 어떻게 도전하는지 탐구합니다. 주요 질문은 다음과 같습니다. 몰입형, 지속성 및 상호 운용 가능한 VPS가 비몰입형 소셜 미디어 플랫폼용으로 설계된 플랫폼 거버넌스에 대한 EU 법적 프레임워크에 어떻게 적합합니까? VPS는 DSM 지침 [2019] 17조에 따라 온라인 콘텐츠 공유 서비스 제공업체(OCSSP)로 지정될 수 있나요? 콘텐츠 거버넌스 및 저작권 집행에 대한 중앙 집중식 제어를 행사할 수 있는 식별 가능한 실체의 존재에 의존하는 기존 거버넌스 전략이 분산형 및 분산형 거버넌스 모델을 배포하는 VPS를 어떻게 처리할 수 있습니까? 이 논문은 VPS에 대한 저작권의 공정한 균형을 유지하고 강력한 민주적 담론을 조성하는 온라인 공간 역할을 할 수 있는 능력을 보장하기 위해 배포할 수 있는 가능한 법률 및 거버넌스 전략에 대해 간략하게 성찰함으로써 결론을 내립니다.",
+   "abs_tries": 0,
+   "ko_tries": 0
+  },
+  "oa:W7250709919": {
+   "id": "oa:W7250709919",
+   "topic": "ai-ml",
+   "origin": "OpenAlex",
+   "title": "The verification paradox: why privacy-preserving AI challenges AI accountability",
+   "authors": [
+    "Wakuma Jifar"
+   ],
+   "journal": "AI and Ethics",
+   "date": "2026-12-12",
+   "abstract": "",
+   "url": "https://doi.org/10.1007/s43681-026-01590-6",
+   "doi": "10.1007/s43681-026-01590-6",
+   "pdf": "",
+   "first_seen": "2026-12-13T18:43:33+09:00",
+   "abs_tries": 1
+  },
+  "oa:W7250728111": {
+   "id": "oa:W7250728111",
+   "topic": "ai-ml",
+   "origin": "OpenAlex",
+   "title": "Beyond intended use: a psychiatric safety floor for general-purpose conversational AI",
+   "authors": [
+    "Jonathan Alarcón Covarrubias"
+   ],
+   "journal": "AI and Ethics",
+   "date": "2026-12-12",
+   "abstract": "",
+   "url": "https://doi.org/10.1007/s43681-026-01578-2",
+   "doi": "10.1007/s43681-026-01578-2",
+   "pdf": "",
+   "first_seen": "2026-12-13T18:43:33+09:00",
+   "abs_tries": 1
+  },
+  "oa:W7250728481": {
+   "id": "oa:W7250728481",
+   "topic": "ai-ml",
+   "origin": "OpenAlex",
+   "title": "Assessing the consistency of AI detection tools: evidence from scholarly publishing",
+   "authors": [
+    "Gordon Amidu"
+   ],
+   "journal": "AI and Ethics",
+   "date": "2026-12-12",
+   "abstract": "Academic publishers and institutions increasingly use AI detection tools to determine whether text was written with generative AI. The consistency of detector scores is both a technical and an ethical issue because these scores can influence judgments about authors. In this exploratory study, six publicly available AI detection tools (Paperpal, Phrasly, Scribbr, Decopy, Reilaa, and Detect Gemini) scored the same 250 published abstracts, equally sampled from five biomedical and health disciplines in PubMed between 2022 and 2025. A two-way mixed analysis of variance revealed that the largest share of variation in scores came from the detector used (partial η 2 = 0.606), with only minor differences between disciplines (partial η 2 = 0.046). Fourteen out of 15 pairs of detectors showed significant differences, with average scores on identical text ranging from 0.07% (Reilaa) to 48.80% (Decopy). A minor interaction between detector and discipline appeared to be concentrated in two tools, Scribbr and Decopy. These results demonstrate that the detectors gave substantially different scores for the same texts, not which tool, if any, is accurate, because the true authorship of the abstracts was unknown. The results raise questions about fairness and accountability in academic publishing and imply that AI detectors may not yet be consistent enough to serve as tools for determining authorship, at least for English-language biomedical and health abstracts.",
+   "url": "https://doi.org/10.1007/s43681-026-01591-5",
+   "doi": "10.1007/s43681-026-01591-5",
+   "pdf": "https://doi.org/10.1007/s43681-026-01591-5",
+   "first_seen": "2026-12-13T18:43:33+09:00",
+   "abstract_ko": "학술 출판사와 기관에서는 텍스트가 생성 AI로 작성되었는지 확인하기 위해 AI 감지 도구를 점점 더 많이 사용하고 있습니다. 탐지 점수의 일관성은 기술적인 문제이자 윤리적인 문제입니다. 이러한 점수는 저자에 대한 판단에 영향을 미칠 수 있기 때문입니다. 이 탐색적 연구에서 공개적으로 사용 가능한 6개의 AI 탐지 도구(Paperpal, Phrasly, Scribbr, Decopy, Reilaa 및 Detect Gemini)는 2022년부터 2025년까지 PubMed의 5개 생물의학 및 건강 분야에서 동일하게 샘플링된 동일한 250개의 게시된 초록을 채점했습니다. 분산에 대한 양방향 혼합 분석을 통해 점수 변동의 가장 큰 부분이 사용된 탐지기에서 나온 것으로 나타났습니다(부분 θ 2 = 0.606), 분야 간에는 사소한 차이만 있습니다(부분 eta 2 = 0.046). 15쌍의 탐지기 중 14쌍은 유의미한 차이를 보였으며, 동일한 텍스트에 대한 평균 점수는 0.07%(Reilaa)에서 48.80%(Decopy) 범위였습니다. 감지기와 규율 간의 사소한 상호 작용은 Scribbr과 Decopy라는 두 도구에 집중된 것으로 나타났습니다. 이러한 결과는 초록의 실제 저자가 알려지지 않았기 때문에 어떤 도구가 정확한지 여부가 아니라 탐지기가 동일한 텍스트에 대해 실질적으로 다른 점수를 부여했음을 보여줍니다. 결과는 학술 출판의 공정성과 책임성에 대한 의문을 제기하고 AI 탐지기가 적어도 영어로 된 생물 의학 및 건강 초록의 경우 저자를 결정하는 도구 역할을 할 만큼 일관성이 아직 부족할 수 있음을 암시합니다."
+  },
+  "oa:W7250734663": {
+   "id": "oa:W7250734663",
+   "topic": "ai-ml",
+   "origin": "OpenAlex",
+   "title": "Cultural data isn’t culture; culture is culture: rethinking cultural alignment practices in large language models (LLMs)",
+   "authors": [
+    "Eric J W Orlowski",
+    "Hakim Norhashim"
+   ],
+   "journal": "AI and Ethics",
+   "date": "2026-12-12",
+   "abstract": "",
+   "url": "https://doi.org/10.1007/s43681-026-01594-2",
+   "doi": "10.1007/s43681-026-01594-2",
+   "pdf": "",
+   "first_seen": "2026-12-13T18:43:33+09:00",
+   "abs_tries": 1
+  },
+  "oa:W7250716911": {
+   "id": "oa:W7250716911",
+   "topic": "e-gov",
+   "origin": "OpenAlex",
+   "title": "China's regional AI innovation divide: Configurational pathways and spatiotemporal dynamics",
+   "authors": [
+    "Can Lu",
+    "Jianlin Yang"
+   ],
+   "journal": "Telecommunications Policy",
+   "date": "2026-12-12",
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.telpol.2026.103361",
+   "doi": "10.1016/j.telpol.2026.103361",
+   "pdf": "",
+   "first_seen": "2026-12-13T18:43:33+09:00",
+   "abs_tries": 1
+  },
+  "oa:W7250725457": {
+   "id": "oa:W7250725457",
+   "topic": "e-gov",
+   "origin": "OpenAlex",
+   "title": "When algorithms govern: experimental evidence on AI administrative decisions and public trust in government",
+   "authors": [
+    "Xuchuan Lei",
+    "Lihao Wang"
+   ],
+   "journal": "Journal of Information Technology & Politics",
+   "date": "2026-12-12",
+   "abstract": "As AI systems are increasingly used in administrative decision-making, understanding how they shape citizens’ trust in government is an important governance question. Drawing on an integrative model of trust, this study compares perceived agency (competence), algorithmic transparency (integrity), and procedural justice (benevolence) as parallel mediators linking approval-agent type to public trust, while examining whether these relationships vary across approval outcomes and service scenarios. A 3 × 2 × 2 vignette experiment in China (N = 499, March 2026) was analyzed using observed-variable path analysis and regression-based parallel mediation with 5,000 bootstrap replications. Perceived agency was the only full-sample indirect pathway whose 95% confidence interval excluded zero and was significantly stronger than procedural justice, but not algorithmic transparency. Formal comparisons found no significant moderation by approval outcome or service scenario. The study offers a bounded account of trust in AI administrative decisions and indicates that case-specific judgment merits attention alongside transparency, procedural safeguards, and institutional accountability.",
+   "url": "https://doi.org/10.1080/19331681.2026.2777352",
+   "doi": "10.1080/19331681.2026.2777352",
+   "pdf": "",
+   "first_seen": "2026-12-13T18:43:33+09:00",
+   "abstract_ko": "AI 시스템이 행정 의사결정에 점점 더 많이 사용됨에 따라, AI 시스템이 정부에 대한 시민의 신뢰를 어떻게 형성하는지 이해하는 것이 중요한 거버넌스 문제입니다. 본 연구는 신뢰의 통합 모델을 바탕으로 승인 대리인 유형을 대중의 신뢰와 연결하는 병렬 중재자로서 인식된 기관(역량), 알고리즘 투명성(무결성) 및 절차적 정의(자선)를 비교하는 동시에 이러한 관계가 승인 결과 및 서비스 시나리오에 따라 달라지는지 여부를 조사합니다. 중국의 3×2×2 비네트 실험(N = 499, 2026년 3월)은 5,000번의 부트스트랩 복제를 통한 관찰 변수 경로 분석 및 회귀 기반 병렬 조정을 사용하여 분석되었습니다. 인지된 대행사는 95% 신뢰 구간이 0을 제외하고 절차적 정의보다 훨씬 강력하지만 알고리즘 투명성이 아닌 유일한 전체 샘플 간접 경로였습니다. 공식적인 비교에서는 승인 결과나 서비스 시나리오에 따른 유의미한 조정이 발견되지 않았습니다. 이 연구는 AI 행정 결정에 대한 제한된 신뢰 설명을 제공하고 투명성, 절차적 보호 장치 및 제도적 책임과 함께 사례별 판단에 주목할 가치가 있음을 나타냅니다."
   }
  }
 }
