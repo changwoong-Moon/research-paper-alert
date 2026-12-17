@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-16T18:55:08+09:00",
- "generated_at_display": "2026-12-16 18:55 KST",
+ "generated_at": "2026-12-17T11:38:49+09:00",
+ "generated_at_display": "2026-12-17 11:38 KST",
  "dashboard": "https://changwoong-moon.github.io/research-paper-alert/",
  "kci_status": "정상 — PC 수집 267건 (2026-11-19 18:00)",
  "topics": [
   {
    "key": "public-admin",
    "name": "행정학 연구동향",
-   "count": 1281,
+   "count": 1271,
    "new_count": 43,
    "papers": [
     {
@@ -24642,204 +24642,13 @@
      "first_seen": "2026-08-24T07:46:21+09:00",
      "abstract_ko": "개요 여러 학문 분야에서 널리 논의되는 자율성은 ASEAN 연구에서 ASEAN과 관련된 행위자가 추구하는 바를 설명하기 위해 자주 사용됩니다. 그러나 그 의미는 여전히 과소평가되어 있으며 국제기구의 자율성에 대한 지배적인 접근방식과는 다릅니다. 이 글은 ASEAN 연구와 자율성에 관한 관련 국제 관계 문헌을 검토하여 ASEAN 맥락에서 자율성을 개념화합니다. 이 문헌은 세 가지 질문, 즉 누구를 위한 자율성, 누구로부터의 자율성, 무엇을 위한 자율성으로 구성되어 있으며 간략한 사례 예시로 보완됩니다. 이는 ASEAN 자율성이 조직적 자율성이 아니라 외부 행위자로부터 동남아시아 지역 공간의 자율성을 확보하려는 회원국이 주로 추구하는 열망으로 특징지어질 수 있음을 보여줍니다. 또한 ASEAN의 자율성은 단순히 독립성이나 외부 간섭으로부터 자유로운 것으로 축소될 수 없다고 주장합니다. 또한 ASEAN 자체 조건에 따라 외부 참여를 관리하는 것도 포함될 수 있습니다. 이러한 관점은 자율성을 추구하는 주체와 자율적으로 간주되는 행위자 사이의 불일치를 강조합니다.",
      "is_new": false
-    },
-    {
-     "id": "oa:W7203787302",
-     "topic": "public-admin",
-     "origin": "OpenAlex",
-     "title": "Conditional compliance: the role of sector and policy design in state sexual misconduct policy",
-     "authors": [
-      "Jaeyeong Nam",
-      "Daniel L. Fay",
-      "Emily A. Boykin",
-      "Elizabeth Bell"
-     ],
-     "journal": "Journal of Public Administration Research and Theory",
-     "date": "2026-08-18",
-     "abstract": "Abstract The role of principal-agent dynamics in performance and accountability reforms has been a recurring theme in public administration research. Yet, less attention has been dedicated to how the intersection of sector and policy design shapes principal-agent dynamics and subsequent policy outcomes. This study theoretically explores and empirically tests how sector and policy design shape the effects of state legislation that seeks to prevent shirking (mismanagement and underreporting) in the context of sexual misconduct outcomes in US colleges and universities. We code every state policy designed to regulate higher education institutions’ management of sexual misconduct from 2007 to 2018 in the US and leverage a Poisson pseudo-maximum likelihood with a staggered difference-in-differences design to identify the effects. Our findings suggest that both sector and policy design matter: public institutions increase reporting in response to prevention policies that promote education and awareness, but prevention policies have no effect on private institutions. Other policies regulating enforcement and infrastructure produce null effects across both sectors. These findings have important implications for principal-agent theory and policy design research on effective methods for reducing shirking in social equity, accountability, and performance reporting.",
-     "url": "https://doi.org/10.1093/jopart/muag026",
-     "doi": "10.1093/jopart/muag026",
-     "pdf": "",
-     "first_seen": "2026-08-24T07:46:21+09:00",
-     "abstract_ko": "Abstract 성과 및 책임 개혁에서 본인-대리인 역학의 역할은 공공 행정 연구에서 반복되는 주제였습니다. 그러나 부문과 정책 설계의 교차점이 주체-대리인 역학 및 후속 정책 결과를 어떻게 형성하는지에 대해서는 관심이 덜 쏠렸습니다. 이 연구는 미국 대학의 성범죄 결과 맥락에서 회피(잘못된 관리 및 과소보고)를 방지하기 위한 주 법률의 효과를 부문 및 정책 설계가 어떻게 형성하는지 이론적으로 탐구하고 실증적으로 테스트합니다. 우리는 2007년부터 2018년까지 미국에서 고등 교육 기관의 성범죄 관리를 규제하기 위해 고안된 모든 주 정책을 코딩하고 시차 차이 차이 설계와 함께 포아송 의사 최대 가능성을 활용하여 효과를 식별합니다. 우리 연구 결과에 따르면 부문과 정책 설계가 모두 중요합니다. 공공 기관은 교육과 인식을 높이는 예방 정책에 대응하여 보고를 늘리지만 예방 정책은 민간 기관에 영향을 미치지 않습니다. 집행 및 인프라를 규제하는 기타 정책은 두 부문 모두에 걸쳐 무효 효과를 생성합니다. 이러한 연구 결과는 사회적 형평성, 책임 및 성과 보고의 회피를 줄이기 위한 효과적인 방법에 대한 본인-대리인 이론 및 정책 설계 연구에 중요한 의미를 갖습니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7203702692",
-     "topic": "public-admin",
-     "origin": "OpenAlex",
-     "title": "The Paradox of Digital Citizen Engagement: Understanding the Silent Majority",
-     "authors": [
-      "Deepanshi Singharia",
-      "Shekhar Upadhyay",
-      "Vibhooti Narayan"
-     ],
-     "journal": "Indian Journal of Public Administration",
-     "date": "2026-08-18",
-     "abstract": "Despite the proliferation of internet access and ongoing governmental initiatives, the engagement of citizens with digital governance platforms continues to be markedly constrained. Situated within the framework of the e-participation paradigm, this research investigates digital participation as a catalyst for service responsiveness, institutional trust and the perceived quality of life. A systematic review adhering to PRISMA guidelines (2010–2023), coupled with a qualitative case study of India’s MyGov platform, delineates seven obstacles to e-participation, which are classified into technical (digital illiteracy, connectivity deficiencies and accessibility limitations) and non-technical (distrust, political disengagement, insufficient awareness and agenda misalignment) categories. Exploratory interviews conducted with university/college students unveil a paradox: Digital competence does not guarantee engagement when the perceived relevance and policy responsiveness are inadequate. The results indicate that the enhancement of digital governance necessitates not only infrastructural development but also a persistent commitment to institutional responsiveness in order to fortify legitimacy and citizens’ trust.",
-     "url": "https://doi.org/10.1177/00195561261476650",
-     "doi": "10.1177/00195561261476650",
-     "pdf": "",
-     "first_seen": "2026-08-20T07:49:26+09:00",
-     "abstract_ko": "인터넷 접속의 확산과 지속적인 정부 이니셔티브에도 불구하고 디지털 거버넌스 플랫폼에 대한 시민의 참여는 계속해서 현저하게 제한되고 있습니다. e-참여 패러다임의 틀 내에 위치한 이 연구는 서비스 응답성, 제도적 신뢰 및 인지된 삶의 질을 위한 촉매제로서 디지털 참여를 조사합니다. PRISMA 지침(2010-2023)을 준수하는 체계적 검토는 인도 MyGov 플랫폼에 대한 질적 사례 연구와 결합되어 전자 참여에 대한 7가지 장애물을 설명합니다. 이는 기술적(디지털 문맹, 연결성 결함 및 접근성 제한) 및 비기술적(불신, 정치적 분리, 인식 부족 및 의제 불일치) 범주로 분류됩니다. 대학생을 대상으로 실시한 탐색적 인터뷰는 역설을 드러냈습니다. 디지털 역량은 인식된 관련성과 정책 대응성이 부적절할 때 참여를 보장하지 않습니다. 결과는 디지털 거버넌스의 강화에는 합법성과 시민의 신뢰를 강화하기 위해 인프라 개발뿐만 아니라 제도적 대응에 대한 지속적인 노력이 필요하다는 것을 나타냅니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7203675348",
-     "topic": "public-admin",
-     "origin": "OpenAlex",
-     "title": "Classifying Arts and Culture Organizations for Effective Comparative Research",
-     "authors": [
-      "Trevor Meagher",
-      "Karabi Chaudhury Bezboruah"
-     ],
-     "journal": "Nonprofit and Voluntary Sector Quarterly",
-     "date": "2026-08-18",
-     "abstract": "Overlapping and competing taxonomical systems are persistent barriers to comparative research in the cultural sector. Cross-discipline studies typically navigate this challenge by relying on a single taxonomical datapoint. However, data quality issues and the inconsistent application of each system amplify the validity risks inherent in this practice. In this study, we demonstrate a systematic-yet-flexible protocol that groups organizations by reconciling taxonomical discrepancies and incorporating mission sensitivity. Drawing from a dataset of 2,044 cultural-sector organizations provided by SMU DataArts, we use this technique to combine NTEE data with arts-focused National Information Systems Project (NISP) codes and map 11 aggregated organizational categories. We validate this process through an audit against National Center for Charitable Statistics data. By focusing on firm-level coding accuracy and datapoint triangulation, this protocol addresses a common challenge for arts-sector studies. We also discuss this technique’s transferability to other nonprofit sectors and its potential for facilitating cross-sector research.",
-     "url": "https://doi.org/10.1177/08997640261476629",
-     "doi": "10.1177/08997640261476629",
-     "pdf": "",
-     "first_seen": "2026-08-20T07:49:26+09:00",
-     "abstract_ko": "중복되고 경쟁하는 분류 체계는 문화 부문의 비교 연구에 지속적인 장벽이 됩니다. 교차 분야 연구는 일반적으로 단일 분류학적 데이터 포인트에 의존하여 이 문제를 해결합니다. 그러나 데이터 품질 문제와 각 시스템의 일관되지 않은 적용은 이 관행에 내재된 타당성 위험을 증폭시킵니다. 본 연구에서는 분류학적 불일치를 조정하고 임무 민감도를 통합하여 조직을 그룹화하는 체계적이면서도 유연한 프로토콜을 보여줍니다. SMU DataArts에서 제공한 2,044개 문화 부문 조직의 데이터 세트에서 이 기술을 사용하여 NTEE 데이터를 예술 중심 NISP(국가 정보 시스템 프로젝트) 코드와 결합하고 11개의 집계된 조직 범주를 매핑합니다. 우리는 국립 자선 통계 센터 데이터에 대한 감사를 통해 이 프로세스를 검증합니다. 회사 수준의 코딩 정확성과 데이터포인트 삼각 측량에 중점을 두어 이 프로토콜은 예술 부문 연구의 일반적인 과제를 해결합니다. 또한 이 기술의 다른 비영리 부문으로의 이전 가능성과 부문 간 연구를 촉진할 수 있는 잠재력에 대해서도 논의합니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7203662729",
-     "topic": "public-admin",
-     "origin": "OpenAlex",
-     "title": "Beyond Burnout: Determinants and Consequences of Sustainable Nonprofit Leadership",
-     "authors": [
-      "Jeffrey D. Frey",
-      "G. Breck Wightman",
-      "James Eric Gaskin"
-     ],
-     "journal": "Nonprofit and Voluntary Sector Quarterly",
-     "date": "2026-08-18",
-     "abstract": "Much of the scholarship on leadership wellbeing and effectiveness has focused on ways to avoid burnout, rather than explaining how leaders actively sustain wellbeing and effectiveness over time. This paper integrates multiple theoretical frames using an exploratory, sequential mixed-methods design to identify both the determinants and downstream consequences of sustainable leadership in nonprofit organizations. In Phase 1, qualitative interviews with nonprofit CEOs and their spouses reveal that mission focus, relationship mastery, and regular self-care consistently differentiated sustainable from unsustainable CEOs. In Phase 2, structural equation and autoregressive modeling using two-wave data from leaders, their spouses, and direct reports show that leadership style, wellbeing practices, and relationship mastery shape leadership wellbeing, which in turn supports leadership effectiveness. IRS Form 990 data further indicate that higher leadership effectiveness is associated with stronger nonprofit organizational performance. Finally, this study offers theoretically grounded and practical recommendations to support nonprofit leaders and strengthen long-term leadership sustainability.",
-     "url": "https://doi.org/10.1177/08997640261467020",
-     "doi": "10.1177/08997640261467020",
-     "pdf": "https://doi.org/10.1177/08997640261467020",
-     "first_seen": "2026-08-20T07:49:26+09:00",
-     "abstract_ko": "리더십 웰빙과 효율성에 관한 연구의 대부분은 리더가 시간이 지남에 따라 웰빙과 효율성을 적극적으로 유지하는 방법을 설명하기보다는 탈진을 방지하는 방법에 초점을 맞춰 왔습니다. 이 문서는 비영리 조직에서 지속 가능한 리더십의 결정 요인과 다운스트림 결과를 모두 식별하기 위해 탐구적이고 순차적인 혼합 방법 설계를 사용하여 여러 이론적 프레임을 통합합니다. 1단계에서는 비영리 CEO 및 그 배우자와의 정성적 인터뷰를 통해 사명 집중, 관계 숙달, 정기적인 자기 관리가 지속 가능한 CEO와 지속 불가능한 CEO를 일관되게 차별화한다는 사실이 밝혀졌습니다. 2단계에서는 리더, 배우자, 부하 직원의 2파 데이터를 사용한 구조 방정식 및 자동회귀 모델링을 통해 리더십 스타일, 웰빙 실천, 관계 숙달이 리더십 웰빙을 형성하고, 이는 결국 리더십 효율성을 지원한다는 사실을 보여줍니다. IRS 양식 990 데이터는 더 높은 리더십 효율성이 더 강력한 비영리 조직 성과와 연관되어 있음을 추가로 나타냅니다. 마지막으로, 이 연구는 비영리 리더를 지원하고 장기적인 리더십 지속 가능성을 강화하기 위한 이론적으로 근거 있고 실용적인 권장 사항을 제공합니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7203711039",
-     "topic": "public-admin",
-     "origin": "OpenAlex",
-     "title": "The Insider’s Dilemma: Government Ties, Performance, and Public Trust in Environmental NGOs",
-     "authors": [
-      "Can Meng",
-      "Carlos Wing‐Hung Lo",
-      "Ning Liu"
-     ],
-     "journal": "Nonprofit and Voluntary Sector Quarterly",
-     "date": "2026-08-18",
-     "abstract": "Environmental nongovernmental organizations (ENGOs) are key players in environmental governance, yet their connections with governments can shape public trust in complex ways. Challenging the assumption that closer nongovernmental organization (NGO)–government ties enhance legitimacy, this study examines how such ties affect trust, particularly under varying perceptions of governmental environmental performance. Through an online survey experiment in China, we find that government ties in the form of formal officials serving as board members generally weaken public trust in ENGOs, despite small effect sizes, with stronger effects when citizens perceive poor government environmental performance. The findings reveal a paradox: while citizens value ENGO independence, they also expect ENGOs to collaborate with capable governments. Overall, the study highlights the importance of state–NGO interactions in shaping public trust and underscores the need for ENGOs to balance access to state resources with organizational autonomy.",
-     "url": "https://doi.org/10.1177/08997640261462946",
-     "doi": "10.1177/08997640261462946",
-     "pdf": "https://doi.org/10.1177/08997640261462946",
-     "first_seen": "2026-08-20T07:49:26+09:00",
-     "abstract_ko": "ENGO(환경 비정부 기구)는 환경 거버넌스의 주요 주체이지만 정부와의 관계는 복잡한 방식으로 대중의 신뢰를 형성할 수 있습니다. 본 연구는 비정부기구(NGO)와 정부의 긴밀한 유대 관계가 합법성을 향상시킨다는 가정에 도전하면서, 특히 정부의 환경 성과에 대한 다양한 인식 하에서 이러한 관계가 신뢰에 어떤 영향을 미치는지 조사합니다. 중국의 온라인 조사 실험을 통해 우리는 이사회 구성원으로 활동하는 공식 공무원 형태의 정부 관계가 작은 효과 크기에도 불구하고 일반적으로 ENGO에 대한 대중의 신뢰를 약화시키고 시민들이 정부의 환경 성과가 좋지 않다고 인식할 때 더 큰 영향을 미친다는 사실을 발견했습니다. 연구 결과는 역설을 드러냈습니다. 시민들은 ENGO 독립성을 중요시하면서도 ENGO가 유능한 정부와 협력하기를 기대하기도 했습니다. 전반적으로, 이 연구는 대중의 신뢰를 형성하는 데 있어 국가-NGO 상호 작용의 중요성을 강조하고 ENGO가 국가 자원에 대한 접근과 조직 자율성의 균형을 맞출 필요성을 강조합니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7203691277",
-     "topic": "public-admin",
-     "origin": "OpenAlex",
-     "title": "Debate: The British racial state",
-     "authors": [
-      "Temidayo Eseonu"
-     ],
-     "journal": "Public Money & Management",
-     "date": "2026-08-18",
-     "abstract": "Historical reality is completely obfuscated in the myth of an all-inclusive contract creating a sociopolitical order presided over by a neutral state equally responsive to all its colourless citize...",
-     "url": "https://doi.org/10.1080/09540962.2026.2711938",
-     "doi": "10.1080/09540962.2026.2711938",
-     "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/09540962.2026.2711938?needAccess=true",
-     "first_seen": "2026-08-20T07:49:26+09:00",
-     "abstract_ko": "역사적 현실은 모든 것을 포괄하는 계약이 모든 무색의 시민에게 동등하게 반응하는 중립 국가가 주재하는 사회정치적 질서를 창출한다는 신화 속에서 완전히 모호해집니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W4414870233",
-     "topic": "public-admin",
-     "origin": "OpenAlex",
-     "title": "Gender and urban fiscal governance: evidence from female leadership in Indian municipal corporations",
-     "authors": [
-      "Avik W. Ghosh"
-     ],
-     "journal": "Local Government Studies",
-     "date": "2026-08-18",
-     "abstract": "Urban local bodies control 60–65% of India’s municipal revenues, making them central to democratic decentralisation. Despite their fiscal importance, women’s leadership impact in Municipal Corporations remains unexplored. Existing research focuses on rural panchayats or national gender budgeting, leaving a critical urban governance gap. This study constructs a novel dataset linking leadership information for 204 MCs with budget data for 171 corporations, complemented by Reserve Bank aggregate data. Using two-way fixed effects, instrumental variables, and staggered difference-in-differences, it finds that female leaders are associated with larger total budgets, enhance revenue mobilisation, and reallocate expenditures towards service-oriented categories. Dynamic estimates reveal budgetary shifts materialise within the first year of assuming office. They confirm that descriptive representation translates into substantive fiscal outcomes through preference substitution, accountability signalling, and risk-averse capital management. By tracing these three mechanisms, the paper links representative bureaucracy theory to the political economy of distributive preferences.",
-     "url": "https://doi.org/10.1080/03003930.2026.2720822",
-     "doi": "10.1080/03003930.2026.2720822",
-     "pdf": "https://doi.org/10.2139/ssrn.5527099",
-     "first_seen": "2026-08-20T07:49:26+09:00",
-     "abstract_ko": "본 연구에서는 도시 지방 기관의 5.5%만 구성되어 있음에도 불구하고 총 지방 자치 단체 수입의 60-65%를 통제하는 인도 지방 자치 단체의 재정 결과에 여성 리더십이 어떻게 영향을 미치는지 조사합니다. 대표적인 관료주의와 재정 연방주의 이론을 통합하여 우리는 RBI 보고서(2022, 2024)의 주 차원 집계로 보충된 2018~2024년 직접 관리한 리더십 기록과 세부 예산에 대한 201개 기업의 새로운 패널 데이터세트를 분석합니다. 양방향 고정 효과, 도구 변수 및 Callaway-Sant'Anna 시차차이무차별을 사용하여 여성이 주도하는 기업이 총 예산을 15-20% 확장하고 향상된 세금 및 사용자 요금 징수를 통해 자체 소스 수익을 강화하며 지출을 서비스 제공에 재분배하는 것으로 나타났습니다. 동적 분석을 통해 임기 첫 해에 뚜렷한 재정 변화가 나타났습니다. 이번 연구 결과는 인도 도시의 성별에 따른 재정 역학에 대한 최초의 증거를 제공하며 도시 공공 재정의 성별에 따른 개혁에 직접적인 영향을 미칩니다. 조사 결과는 또한 시장 권한 강화, 재직 기간을 예산 주기와 동기화, 정부 간 이전에 성별에 따른 성과 지표 삽입 등 정책 처방에 대한 정보를 제공합니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7203685451",
-     "topic": "public-admin",
-     "origin": "OpenAlex",
-     "title": "Debate: Why NATO’s 5% cash spending target needs accrual transparency",
-     "authors": [
-      "Frans D. J. van Schaik"
-     ],
-     "journal": "Public Money & Management",
-     "date": "2026-08-18",
-     "abstract": "NATO’s new defence commitment states that, by 2035, allies should spend 5% of GDP on defence, comprising at least 3.5% for core defence requirements and up to 1.5% for broader defence- and security...",
-     "url": "https://doi.org/10.1080/09540962.2026.2717353",
-     "doi": "10.1080/09540962.2026.2717353",
-     "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/09540962.2026.2717353?needAccess=true",
-     "first_seen": "2026-08-20T07:49:26+09:00",
-     "abstract_ko": "NATO의 새로운 국방 공약에는 동맹국이 2035년까지 GDP의 5%를 국방에 지출해야 한다고 명시되어 있습니다. 이는 핵심 국방 요구 사항에 최소 3.5%, 보다 광범위한 국방 및 안보에 최대 1.5%를 포함합니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7203669053",
-     "topic": "public-admin",
-     "origin": "OpenAlex",
-     "title": "Governing Before the State: Indigenous Javanese Administrative Theory",
-     "authors": [
-      "Dede Puji Setiono"
-     ],
-     "journal": "Public Administration Review",
-     "date": "2026-08-18",
-     "abstract": "ABSTRACT Public administration scholarship often treats the Weberian ideal type as a universal model of bureaucracy, making governance arrangements that differ from it appear deficient rather than different. A decolonizing approach instead asks whether non‐Western historical records can offer alternative ways of theorizing governance. This study explores that possibility through the Nagarakretagama, a 14th‐century Javanese court eulogy composed by Mpu Prapanca in 1365, which predates Machiavelli's The Prince by 148 years. Qualitative content analysis of all 98 cantos identifies five governance domains: bureaucratic hierarchy, mandala‐based territorial administration, conditional fiscal exemptions, a legal order combining written law and custom, and ceremonial practices integrated with administration. These dimensions show how the Javanese empire organized authority, territory, revenue, law, and legitimacy through institutional arrangements that differ from the Weberian model. Reading this governance system as theory reveals an alternative conceptualization of administration and advances a decolonizing, pluriversal approach to public administration.",
-     "url": "https://doi.org/10.1111/puar.70184",
-     "doi": "10.1111/puar.70184",
-     "pdf": "",
-     "first_seen": "2026-08-20T07:49:26+09:00",
-     "abstract_ko": "개요 공공행정학에서는 종종 베버의 이상형을 관료주의의 보편적 모델로 취급하여, 이와 다른 거버넌스 방식을 다르지 않고 결함이 있는 것으로 보이게 만듭니다. 대신에 탈식민지화 접근 방식은 비서구 역사 기록이 거버넌스를 이론화하는 대안적 방법을 제공할 수 있는지 묻습니다. 본 연구는 마키아벨리의 『왕자』보다 148년 앞선 1365년 음푸 프라판차(Mpu Prapanca)가 작곡한 14세기 자바 궁중 추도문인 나가라크레타가마(Nagarakretagama)를 통해 그 가능성을 탐구합니다. 98개 칸토 전체에 대한 질적 내용 분석을 통해 관료적 계층 구조, 만다라 기반 영토 행정, 조건부 재정 면제, 성문법과 관습을 결합한 법적 질서, 행정과 통합된 의식 관행 등 5가지 거버넌스 영역이 식별됩니다. 이러한 차원은 자바 제국이 베버 모델과 다른 제도적 장치를 통해 권위, 영토, 수입, 법률 및 정당성을 어떻게 조직했는지 보여줍니다. 이 거버넌스 시스템을 이론으로 읽는 것은 행정에 대한 대안적인 개념을 드러내고 공공 행정에 대한 탈식민지화, 다원적 접근 방식을 발전시킵니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7203685671",
-     "topic": "public-admin",
-     "origin": "OpenAlex",
-     "title": "Reform Begets Reform: Reform Memory and the Dynamics of Pension Policy Change",
-     "authors": [
-      "Kennedy Kwabena Abrokwa",
-      "Christopher Boadi‐Mensah"
-     ],
-     "journal": "Social Policy and Administration",
-     "date": "2026-08-18",
-     "abstract": "ABSTRACT Building on theories of path dependence and policy feedback, this paper examines whether pension reform exhibits Reform Memory, the tendency for recent reform history to influence the probability of subsequent policy change. While existing research highlights the importance of historical legacies in shaping public policy, little systematic evidence exists on whether pension reforms themselves exhibit a measurable and predictable temporal structure. Using a newly constructed global database of 790 pension reform events across 183 countries from 2000 to 2024, we analyse the dynamics of major structural and parametric pension reforms. Employing rare‐events logit models and a range of robustness exercises, we find strong evidence of a highly non‐linear form of reform memory in pension policymaking. Countries that experienced a major reform within the previous 2 years exhibit a major reform probability of 10.1%, compared with only 1.0% among countries whose previous reform occurred more than a decade earlier. This reform‐memory effect remains robust across alternative reform definitions, reform‐intensity measures and regional subsamples. By contrast, conventional determinants, including population ageing, public debt, inflation and economic growth, display weak or inconsistent explanatory power. The findings indicate that pension reforms do not occur as isolated responses to contemporary pressures. Instead, reform activity exhibits strong temporal dependence, clustering within short‐lived periods of elevated policy activity before reverting to longer periods of institutional stability. More broadly, the paper provides systematic cross‐national evidence that pension systems evolve through reform cycles rather than a sequence of independent legislative events.",
-     "url": "https://doi.org/10.1111/spol.70102",
-     "doi": "10.1111/spol.70102",
-     "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/spol.70102",
-     "first_seen": "2026-08-20T07:49:26+09:00",
-     "abstract_ko": "개요 경로 의존성 및 정책 피드백 이론을 바탕으로 이 논문은 연금 개혁이 개혁 기억, 즉 최근 개혁 이력이 후속 정책 변화 가능성에 영향을 미치는 경향을 나타내는지 여부를 조사합니다. 기존 연구는 공공 정책 형성에 있어서 역사적 유산의 중요성을 강조하지만, 연금 개혁 자체가 측정 가능하고 예측 가능한 시간적 구조를 나타내는지에 대한 체계적인 증거는 거의 없습니다. 2000년부터 2024년까지 183개국에 걸쳐 790건의 연금 개혁 사건에 대해 새로 구축된 글로벌 데이터베이스를 사용하여 우리는 주요 구조적 및 매개변수적 연금 개혁의 역학을 분석합니다. 희귀 사건 로짓 모델과 다양한 견고성 연습을 사용하여 우리는 연금 정책 결정에서 매우 비선형적인 형태의 개혁 기억에 대한 강력한 증거를 발견했습니다. 지난 2년 이내에 주요 개혁을 경험한 국가는 10.1%의 주요 개혁 확률을 보인 반면, 10년 이상 전에 이전 개혁을 수행한 국가는 1.0%에 불과했습니다. 이러한 개혁 기억 효과는 대안적 개혁 정의, 개혁 강도 측정 및 지역 하위 표본 전반에 걸쳐 여전히 강력합니다. 이와 대조적으로, 인구 고령화, 공공부채, 인플레이션, 경제성장 등 기존 결정요인은 설명력이 약하거나 일관되지 않습니다. 연구 결과에 따르면 연금 개혁은 현대의 압력에 대한 고립된 대응으로 발생하지 않습니다. 대신, 개혁 활동은 강한 시간적 의존성을 나타내며,",
-     "is_new": false
     }
    ]
   },
   {
    "key": "methodology",
    "name": "사회과학방법론",
-   "count": 664,
+   "count": 657,
    "new_count": 24,
    "papers": [
     {
@@ -38060,151 +37869,13 @@
      "first_seen": "2026-08-22T07:49:00+09:00",
      "abstract_ko": "수요 인공물은 치료 효과에 대한 참가자의 믿음과 이러한 믿음에 따라 반응하려는 동기에서 비롯됩니다. 이러한 인공물은 일반적으로 명시된 이론의 일부가 아닌 프로세스를 통해 연구자에게 알려지지 않은 외부 영향을 미치는 미묘한 단서를 기반으로 합니다. 수요 아티팩트는 연구의 내부 및 외부 타당성을 위협하며 광범위한 심리학 영역(예: 임상, 인지, 사회 심리학, 지각 심리학)과 그 이상(예: 소비자 연구, 실험 경제학, 정신 신체 의학, 신경 과학)에서 지원되었습니다. 이 기사에서는 이러한 문제를 해결하는 데 사용되는 주요 방법을 검토합니다. 우리의 논의는 참가자의 가설 형성, 동기 부여 및 구현 전략을 구별하는 Corneille 및 Lush(2023)의 수요 효과 프레임워크를 중심으로 구성됩니다. 우리는 광범위한 관심을 끄는 세 가지 근본적인 질문, 즉 언제 수요 아티팩트에 관심을 가져야 하는지, 이를 해결하기 위한 최선의 접근 방식은 무엇인지, 온디맨드 아티팩트를 유용하게 구축할 수 있는 방법에 대해 논의함으로써 이 리뷰를 마무리합니다.",
      "is_new": false
-    },
-    {
-     "id": "oa:W7203709402",
-     "topic": "methodology",
-     "origin": "OpenAlex",
-     "title": "The Spatial Similarity Task: A cross-species approach to spatial memory",
-     "authors": [
-      "Mia Borzello",
-      "William Supian",
-      "Andrea A. Chiba"
-     ],
-     "journal": "Behavior Research Methods",
-     "date": "2026-08-18",
-     "abstract": "Memory serves as the cornerstone of cognitive function and specifically enables the critical ability to disambiguate and encode similar experiences as distinct memories. Mnemonic discrimination of near spaces and places is a process crucially underpinned by a computational feature of the hippocampus, pattern separation. Whereas this refined aspect of spatial memory has been addressed in abundance in the rodent literature, fewer spatial tasks are designed to specifically query memory for spatial similarities in human subjects. To address this, we introduce an open-source virtual maze suite developed on the Unity platform, freely available for researchers to use, modify, and extend. The suite is designed to bridge the behavioral translation gap by assessing mnemonic discrimination in humans through a spatial delayed match-to-sample task, carefully modeled after rodent spatial memory tasks. Rather than relying on fully immersive systems, the suite leverages desktop-based virtual navigation to combine parametric control of experimental conditions with the ability to collect each participant's exploratory data. The pilot experiments are presented to validate the final suite design, alongside providing representative results from a subset of participants. Mnemonic discrimination was measured by parametric manipulation of spatial distances, resulting in a spatial distance memory function in which participants made more errors in remembering the correct location amongst similar or adjacent locations relative to distant locations. Given the prevalence of spatial memory deficits in age-related cognitive decline and neurological and psychiatric conditions, and the widespread use of spatial tasks in rodent models of these disorders, the Spatial Similarity Task (SST) suite offers a translationally grounded tool with direct potential for customization towards clinical application.",
-     "url": "https://doi.org/10.3758/s13428-026-03127-5",
-     "doi": "10.3758/s13428-026-03127-5",
-     "pdf": "https://link.springer.com/content/pdf/10.3758/s13428-026-03127-5.pdf",
-     "first_seen": "2026-08-20T07:49:26+09:00",
-     "abstract_ko": "추상 기억은 인지 기능의 초석 역할을 하며 특히 유사한 경험을 구별된 기억으로 구분하고 인코딩하는 중요한 능력을 가능하게 합니다. 가까운 공간과 장소에 대한 니모닉 식별은 해마의 계산 기능인 패턴 분리에 의해 결정적으로 뒷받침되는 과정입니다. 공간 기억의 이러한 세련된 측면은 설치류 문헌에서 풍부하게 다루어진 반면, 인간 피험자의 공간 유사성에 대해 기억을 구체적으로 쿼리하도록 설계된 공간 작업은 거의 없습니다. 이 문제를 해결하기 위해 우리는 연구자가 무료로 사용, 수정, 확장할 수 있는 Unity 플랫폼에서 개발된 오픈 소스 가상 미로 제품군을 소개합니다. 이 제품군은 설치류 공간 기억 작업을 따라 신중하게 모델링된 공간 지연 일치 대 샘플 작업을 통해 인간의 니모닉 차별을 평가하여 행동 번역 격차를 해소하도록 설계되었습니다. 완전히 몰입형 시스템에 의존하는 대신 이 제품군은 데스크톱 기반 가상 탐색을 활용하여 실험 조건의 매개변수 제어와 각 참가자의 탐색 데이터를 수집하는 기능을 결합합니다. 파일럿 실험은 참가자 하위 집합의 대표적인 결과를 제공하는 동시에 최종 제품군 설계를 검증하기 위해 제공됩니다. 니모닉 식별은 공간 거리의 매개변수 조작을 통해 측정되었으며, 그 결과 참가자가 유사 사이의 올바른 위치를 기억하는 데 더 많은 오류를 범하는 공간 거리 기억 기능이 생성되었습니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7203721947",
-     "topic": "methodology",
-     "origin": "OpenAlex",
-     "title": "Social connectedness, loneliness and preventive healthcare utilisation: a multilevel study of cancer screening in Europe using SHARE data",
-     "authors": [
-      "Elisa Cisotto",
-      "Annalisa Donno",
-      "Giulia Cavrini",
-      "Giovanna Boccuzzo"
-     ],
-     "journal": "Quality & Quantity",
-     "date": "2026-08-18",
-     "abstract": "Abstract Population ageing has increased the importance of preventive healthcare utilisation, while highlighting persistent social differences in preventive services participation. This study examines whether structural and subjective dimensions of social frailty, captured respectively by limited social connectedness and loneliness, are associated with preventive healthcare utilisation among older adults in Europe. Using harmonised data from Wave 9 of the Survey of Health, Ageing and Retirement in Europe (SHARE), the analysis covers individuals aged 50 and over in 22 European countries. Multilevel logistic regression models are estimated to assess the association between the two selected dimensions and participation in mammography and colorectal cancer screening, while accounting for individual-level demographic, socioeconomic and health-related characteristics, as well as cross-national heterogeneity. The results show that limited social connectedness is consistently associated with higher risks of colorectal cancer screening and mammography non-attendance, whereas loneliness displays a weaker and more outcome-specific association, being related to mammography but not to colorectal cancer screening on average. Moreover, the strength of the association between social connectedness and preventive healthcare utilisation varies across countries, indicating the relevance of national contexts. Overall, the findings highlight the importance of distinguishing between structural and subjective dimensions of social frailty in quantitative analyses of preventive healthcare utilisation and underscore the value of multilevel approaches in assessing cross-national variation in preventive care participation.",
-     "url": "https://doi.org/10.1007/s11135-026-03001-8",
-     "doi": "10.1007/s11135-026-03001-8",
-     "pdf": "https://link.springer.com/content/pdf/10.1007/s11135-026-03001-8.pdf",
-     "first_seen": "2026-08-20T07:49:26+09:00",
-     "abstract_ko": "Abstract 인구 고령화로 인해 예방의료 활용의 중요성이 높아지는 동시에 예방 서비스 참여에 있어 지속적인 사회적 차이가 부각되고 있습니다. 이 연구는 제한된 사회적 연결성과 외로움으로 인해 각각 포착된 사회적 취약성의 구조적 측면과 주관적 측면이 유럽 노인의 예방적 의료 활용과 관련이 있는지 여부를 조사합니다. 유럽의 건강, 노령화 및 은퇴 조사(SHARE)의 9차년도 조화 데이터를 사용하여 분석은 유럽 22개국의 50세 이상 개인을 대상으로 합니다. 다단계 로지스틱 회귀 모델은 선택된 두 차원과 유방조영술 및 대장암 검진 참여 사이의 연관성을 평가하는 동시에 개인 수준의 인구통계학적, 사회경제적, 건강 관련 특성과 국가 간 이질성을 고려하는 것으로 추정됩니다. 결과는 제한된 사회적 연결성이 대장암 검진 및 유방 조영술 불출석 위험과 지속적으로 연관되어 있는 반면, 외로움은 평균적으로 유방 조영술과 관련이 있지만 대장암 검진과는 관련이 없는 약하고 결과별 연관성을 표시한다는 것을 보여줍니다. 더욱이, 사회적 연결성과 예방적 의료 활용 간의 연관성 강도는 국가마다 다르며, 이는 국가적 맥락의 관련성을 나타냅니다. 전반적으로, 이번 연구 결과는 구조적 측면과 구조적 측면을 구별하는 것이 중요하다는 점을 강조합니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7203672180",
-     "topic": "methodology",
-     "origin": "OpenAlex",
-     "title": "Situated ethics as methodological innovation in sexuality research governance with adolescents",
-     "authors": [
-      "Jane Rossouw",
-      "Anthony Brown"
-     ],
-     "journal": "International Journal of Social Research Methodology",
-     "date": "2026-08-18",
-     "abstract": "This article examines situated ethics as a methodological innovation for addressing tensions between institutional research governance and responsive ethical practice in adolescent sexuality research. Through reflexive analysis of a qualitative study exploring sexuality conversations between adolescents and their LGBTQ+ parents in South Africa, we identify critical gaps between procedural ethics and ethics-in-practice. Our research reveals how institutional frameworks, while designed to protect young participants, often constrain meaningful participation and marginalise youth perspectives in sexuality knowledge production. Key findings demonstrate contradictions between South African legal frameworks recognising adolescent sexual decision-making capacity from age 12 and research governance requiring parental consent until 18. We propose four methodological innovations: youth-centred ethical assessment, adaptive confidentiality protocols, capacity-responsive governance structures, and culturally responsive ethics frameworks integrating indigenous knowledge systems. Implementation strategies address institutional transformation through systematic change management approaches. These findings advance research methodology by offering evidence-based approaches to situated ethics that address unique challenges in sexuality research while providing transferable frameworks for diverse cultural contexts involving young participants and sensitive topics.",
-     "url": "https://doi.org/10.1080/13645579.2026.2716886",
-     "doi": "10.1080/13645579.2026.2716886",
-     "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/13645579.2026.2716886?needAccess=true",
-     "first_seen": "2026-08-20T07:49:26+09:00",
-     "abstract_ko": "이 기사에서는 청소년 성생활 연구에서 제도적 연구 거버넌스와 이에 대응하는 윤리적 실천 사이의 긴장을 해결하기 위한 방법론적 혁신으로서 상황 윤리를 검토합니다. 남아프리카의 청소년과 LGBTQ+ 부모 사이의 성적 대화를 탐구하는 질적 연구의 성찰적 분석을 통해 우리는 절차 윤리와 실천 윤리 사이의 중요한 격차를 식별합니다. 우리의 연구는 젊은 참가자를 보호하기 위해 설계된 제도적 틀이 어떻게 의미 있는 참여를 제한하고 성 지식 생산에 있어 청소년의 관점을 소외시키는지를 보여줍니다. 주요 연구 결과는 12세부터 청소년의 성적 의사 결정 능력을 인정하는 남아프리카의 법적 프레임워크와 18세까지 부모의 동의를 요구하는 연구 거버넌스 사이의 모순을 보여줍니다. 우리는 청소년 중심 윤리 평가, 적응형 기밀 프로토콜, 용량 대응 거버넌스 구조, 토착 지식 시스템을 통합하는 문화적으로 대응하는 윤리 프레임워크라는 네 가지 방법론적 혁신을 제안합니다. 구현 전략은 체계적인 변화 관리 접근 방식을 통해 제도적 변화를 다루고 있습니다. 이러한 연구 결과는 젊은 참여자와 민감한 주제가 관련된 다양한 문화적 맥락에 대한 전환 가능한 프레임워크를 제공하는 동시에 성 연구의 고유한 과제를 해결하는 상황 윤리에 대한 증거 기반 접근 방식을 제공함으로써 연구 방법론을 발전시킵니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7203711167",
-     "topic": "methodology",
-     "origin": "OpenAlex",
-     "title": "Two meta-methodological tensions to orient historical analysis in the social sciences",
-     "authors": [
-      "Richard York",
-      "Jordan Fox",
-      "Patrick Trent Greiner"
-     ],
-     "journal": "International Journal of Social Research Methodology",
-     "date": "2026-08-18",
-     "abstract": "The historical tradition has produced many insights about research, methods, and data. Here, we offer four meta-methodological propositions in two dialectical pairs to distill some of these key insights so as to encourage and refine historical thinking among social scientists.",
-     "url": "https://doi.org/10.1080/13645579.2026.2720738",
-     "doi": "10.1080/13645579.2026.2720738",
-     "pdf": "",
-     "first_seen": "2026-08-20T07:49:26+09:00",
-     "abstract_ko": "역사적 전통은 연구, 방법 및 데이터에 대한 많은 통찰력을 제공해 왔습니다. 여기에서 우리는 사회과학자들의 역사적 사고를 장려하고 개선하기 위해 이러한 주요 통찰력 중 일부를 추출하기 위해 두 변증법적 쌍으로 네 가지 메타 방법론적 명제를 제공합니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7112463088",
-     "topic": "methodology",
-     "origin": "OpenAlex",
-     "title": "Linking signal integrity to probabilistic models of behavioral dynamics",
-     "authors": [
-      "Reza Sayfoori",
-      "Hung Cao"
-     ],
-     "journal": "Behavior Research Methods",
-     "date": "2026-08-18",
-     "abstract": "Quantitative analysis of rodent behavior in naturalistic settings is crucial for neuroscience, yet traditional methods often lack precision or scalability. While ultra-wideband (UWB) sensor tracking provides centimeter-level localization, standard metrics like root mean square error (RMSE) fail to capture the probabilistic and sequential nature of behavior. We introduce a probabilistic, information-theoretic framework that leverages high-resolution UWB sensor trajectories to address this gap. By integrating Shannon entropy to quantify uncertainty, Bernoulli modeling to assess accuracy thresholds, and first-order Markov chains to characterize state dynamics, our approach derives interpretable behavioral markers directly linked to signal quality. Empirical evaluation in an open-field arena demonstrated robust tracking under line-of-sight (LoS; RMSE: 20 mm) and non-line-of-sight (NLoS; RMSE: 35 mm) conditions. Crucially, we show that physical-layer impairments propagate to behavioral metrics: NLoS conditions increased entropy from 1.15 to 1.78 bits, reduced the probability of achieving sub-20 mm accuracy from 63.2% to 27.7%, and decreased state persistence, indicating greater behavioral fragmentation. By treating UWB signals as a probabilistic information source, our computationally efficient framework establishes a methodological bridge between engineering performance and neuroscience, enabling scalable, reproducible, and low-bias behavioral quantification suitable for preclinical research in complex environments.",
-     "url": "https://doi.org/10.3758/s13428-026-03132-8",
-     "doi": "10.3758/s13428-026-03132-8",
-     "pdf": "https://link.springer.com/content/pdf/10.3758/s13428-026-03132-8.pdf",
-     "first_seen": "2026-08-20T07:49:26+09:00",
-     "abstract_ko": "Abstract 자연 환경에서 설치류 행동에 대한 정량 분석은 신경 과학에 매우 중요하지만 전통적인 방법에는 정밀도나 확장성이 부족한 경우가 많습니다. UWB(초광대역) 센서 추적은 센티미터 수준의 위치 파악을 제공하지만 RMSE(제곱평균제곱근 오차)와 같은 표준 측정항목은 동작의 확률적이고 순차적인 특성을 포착하지 못합니다. 우리는 이러한 격차를 해결하기 위해 고해상도 UWB 센서 궤적을 활용하는 확률론적 정보 이론 프레임워크를 소개합니다. 불확실성을 정량화하기 위한 Shannon 엔트로피, 정확도 임계값을 평가하기 위한 Bernoulli 모델링, 상태 역학을 특성화하기 위한 1차 Markov 체인을 통합함으로써 우리의 접근 방식은 신호 품질과 직접 연결된 해석 가능한 행동 마커를 도출합니다. 개방형 경기장에서의 실증적 평가는 가시선(LoS, RMSE: 20mm) 및 비가시선(NLoS, RMSE: 35mm) 조건에서 강력한 추적을 보여주었습니다. 결정적으로 우리는 물리 계층 손상이 행동 지표로 전파된다는 것을 보여줍니다. NLoS 조건은 엔트로피를 1.15에서 1.78비트로 증가시키고, 20mm 미만 정확도를 달성할 확률을 63.2%에서 27.7%로 감소시키며, 상태 지속성을 감소시켜 행동 단편화가 더 커짐을 나타냅니다. UWB 신호를 확률적 정보 소스로 처리함으로써 계산적으로 효율적인 프레임워크는 엔지니어링 성능과 신경 과학 사이에 방법론적 연결을 구축하여 다음과 같은 용도에 적합한 확장 가능하고 재현 가능하며 편향이 낮은 행동 정량화를 가능하게 합니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7203710814",
-     "topic": "methodology",
-     "origin": "OpenAlex",
-     "title": "The Unity Playback System: A tool for visualizing behavioral data in 3D Unity virtual environments",
-     "authors": [
-      "Xavier Marshall",
-      "Nathaniel V. Powell",
-      "Brett R. Fajen"
-     ],
-     "journal": "Behavior Research Methods",
-     "date": "2026-08-18",
-     "abstract": "",
-     "url": "https://doi.org/10.3758/s13428-026-03136-4",
-     "doi": "10.3758/s13428-026-03136-4",
-     "pdf": "",
-     "first_seen": "2026-08-20T07:49:26+09:00",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7203664011",
-     "topic": "methodology",
-     "origin": "OpenAlex",
-     "title": "Evaluating Bayesian Variable Selection Approaches for Nonlinear Random Effects Models",
-     "authors": [
-      "Yue Zhao",
-      "Nidhi Kohli",
-      "Eric F. Lock"
-     ],
-     "journal": "Multivariate Behavioral Research",
-     "date": "2026-08-18",
-     "abstract": "Longitudinal data modeling attracts special interest from researchers and practitioners because of its capacity to help understand individual and mean trends of growth and development over time. One feature of longitudinal design is the collection of extensive information on participants to help explain the underlying growth process. However, selecting which covariates or independent variables (i.e., predictors) to include in a statistical model is challenging especially with the goals of avoiding both overfitting and underfitting. The present study demonstrates and compares multiple Bayesian variable selection methods for the selection of covariates to explain longitudinal growth processes, including both shrinkage methods (e.g., horseshoe) and stochastic variable search method (e.g., spike-and-slab priors and their extension to a Normal Mixture of Inverse Gammas), via an extensive Monte Carlo simulation study using a piecewise random effects model with unknown change point as an example. Our goal is to provide recommendations for researchers and practitioners about the advantages and limitations of Bayesian variable selection methods for variable selection in longitudinal studies, including model convergence and parameter estimation precision and accuracy.",
-     "url": "https://doi.org/10.1080/00273171.2026.2716743",
-     "doi": "10.1080/00273171.2026.2716743",
-     "pdf": "",
-     "first_seen": "2026-08-20T07:49:26+09:00",
-     "abstract_ko": "종단적 데이터 모델링은 시간이 지남에 따라 개인 및 평균 성장 추세를 이해하는 데 도움이 되는 능력 때문에 연구자와 실무자의 특별한 관심을 끌고 있습니다. 종단적 설계의 한 가지 특징은 참가자에 대한 광범위한 정보를 수집하여 기본 성장 과정을 설명하는 데 도움이 된다는 것입니다. 그러나 통계 모델에 포함할 공변량 또는 독립 변수(예: 예측 변수)를 선택하는 것은 특히 과대적합과 과소적합을 모두 방지하려는 목표에 있어서 어려운 일입니다. 본 연구는 수축 방법(예: 말굽)과 확률론적 변수 검색 방법(예: 스파이크 및 슬래브 사전 및 역 감마의 정규 혼합으로의 확장)을 포함하여 세로 성장 과정을 설명하기 위해 공변량 선택을 위한 여러 베이지안 변수 선택 방법을 예시로 알 수 없는 변화 지점이 있는 조각별 무작위 효과 모델을 사용하는 광범위한 몬테카를로 시뮬레이션 연구를 통해 시연하고 비교합니다. 우리의 목표는 모델 수렴과 매개변수 추정 정밀도 및 정확성을 포함하여 종단 연구에서 변수 선택을 위한 베이지안 변수 선택 방법의 장점과 한계에 대해 연구자와 실무자에게 권장 사항을 제공하는 것입니다.",
-     "is_new": false
     }
    ]
   },
   {
    "key": "econ-stats",
    "name": "계량경제·통계",
-   "count": 770,
+   "count": 767,
    "new_count": 11,
    "papers": [
     {
@@ -53551,69 +53222,13 @@
      "first_seen": "2026-08-24T07:46:21+09:00",
      "abstract_ko": "개요 이 논문은 중앙 계획에서 시장 시스템으로 전환하는 동안 중국과 러시아의 세대 간 이동성을 조사합니다. 우리는 이동성을 부모와 자녀 사이의 상태 변화로 측정되는 움직임으로 간주합니다. 우리는 두 가지 주요 이동성 척도에 대한 추정치를 제공합니다. 즉, 세대 간 계급 분포 변화의 영향을 포함하여 전체 세대 간 이동을 포착하는 전체 이동성과 계층 분포가 안정화된 후 세대 간 프로세스에 내재된 장기적 이동성을 포착하는 정상 상태 이동성입니다. 우리는 전반적인 이동성을 구조적 요소와 교환 요소로 더 분해합니다. 우리는 중국이 러시아보다 전반적으로 더 큰 구조적 이동성을 보이는 반면, 러시아는 더 큰 안정 상태 교육 이동성을 보이는 것으로 나타났습니다. 전반적이고 안정된 상태의 직업 이동성은 중국과 러시아에서 유사합니다. 이러한 결과를 미국과 비교하면 중국의 교육적 정상상태 이동성은 러시아와 미국보다 상당히 낮으며 러시아가 가장 이동성이 높지만 직업적 정상상태 이동성은 세 국가 모두에서 비슷하다는 것을 알 수 있습니다.",
      "is_new": false
-    },
-    {
-     "id": "oa:W7204930469",
-     "topic": "econ-stats",
-     "origin": "OpenAlex",
-     "title": "Principles of Psychological Assessment: With Applied Examples in R",
-     "authors": [
-      "Hsin-Yuan Chen"
-     ],
-     "journal": "Journal of the Royal Statistical Society Series A (Statistics in Society)",
-     "date": "2026-08-18",
-     "abstract": "",
-     "url": "https://doi.org/10.1093/jrsssa/qnag101",
-     "doi": "10.1093/jrsssa/qnag101",
-     "pdf": "",
-     "first_seen": "2026-09-03T09:27:15+09:00",
-     "is_new": false
-    },
-    {
-     "id": "oa:W4409122558",
-     "topic": "econ-stats",
-     "origin": "OpenAlex",
-     "title": "Graph-based multisample comparison with application to feature selection for multi-category responses",
-     "authors": [
-      "Dan Pu",
-      "Haoming Shi",
-      "Wei Lan",
-      "Chih‐Ling Tsai"
-     ],
-     "journal": "Journal of Econometrics",
-     "date": "2026-08-18",
-     "abstract": "",
-     "url": "https://doi.org/10.1016/j.jeconom.2026.106313",
-     "doi": "10.1016/j.jeconom.2026.106313",
-     "pdf": "https://papers.ssrn.com/sol3/Delivery.cfm/012d46fb-a697-40d0-85eb-9817f73e373f-MECA.pdf?abstractid=5204210&mirid=1",
-     "first_seen": "2026-08-20T07:49:26+09:00",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7203720134",
-     "topic": "econ-stats",
-     "origin": "OpenAlex",
-     "title": "Post-pretrained lasso statistical inference",
-     "authors": [
-      "Cao Huyen My",
-      "Nguyen Vu Khai Tam",
-      "Vo Nguyen Le Duy"
-     ],
-     "journal": "Statistics and Computing",
-     "date": "2026-08-18",
-     "abstract": "",
-     "url": "https://doi.org/10.1007/s11222-026-10962-1",
-     "doi": "10.1007/s11222-026-10962-1",
-     "pdf": "",
-     "first_seen": "2026-08-20T07:49:26+09:00",
-     "is_new": false
     }
    ]
   },
   {
    "key": "ai-ml",
    "name": "AI·머신러닝",
-   "count": 1831,
+   "count": 1819,
    "new_count": 53,
    "papers": [
     {
@@ -90774,246 +90389,13 @@
      "first_seen": "2026-08-20T07:46:21+09:00",
      "abstract_ko": "다양한 실험 요인에 따른 기술적 변화로 인해 발생하는 배치 효과는 단일 세포 전사체 분석에 중요한 과제를 제기합니다. 이러한 효과를 완화하기 위해 다양한 배치 수정 방법이 개발되었지만 종종 서로 다른 배치의 데이터를 무분별하게 혼합하여 생물학적으로 의미 있는 신호가 제거되는 경우가 많습니다. 이러한 제한은 과학 연구의 필수 측면인 다양한 조건에 대한 비교 분석을 방해합니다. 최근 접근 방식은 데이터를 별도의 공간에 매핑하여 이 문제를 해결하려고 시도하지만 조건 간의 직접적인 비교를 방지합니다. 여기서는 Variational Autoencoder를 기반으로 한 일괄 수정 방법인 Kanade를 제안합니다. Kanade는 다양한 유형의 정보에 대한 잠재 변수를 전문화하여 생물학적 신호에서 일괄 효과를 명시적으로 분리합니다. 시뮬레이션된 데이터세트와 실제 데이터세트를 모두 사용하여 Kanade가 필수 생물학적 특징을 보존하면서 배치 효과를 선택적으로 수정하여 단일 세포 전사체학에서 보다 정확한 비교 분석을 가능하게 함을 보여줍니다.",
      "is_new": false
-    },
-    {
-     "id": "oa:W4406318390",
-     "topic": "ai-ml",
-     "origin": "OpenAlex",
-     "title": "DeltaGNN: Graph Neural Network With Information Flow Control",
-     "authors": [
-      "Kevin Mancini",
-      "Islem Rekik"
-     ],
-     "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-     "date": "2026-08-18",
-     "abstract": "Graph Neural Networks (GNNs) are popular deep learning models designed to process graph-structured data through recursive neighborhood aggregations in the message passing process. When applied to semi-supervised node classification, the message-passing enables GNNs to understand short-range spatial interactions, but also causes them to suffer from over-smoothing and over-squashing. These challenges hinder model expressiveness and prevent the use of deeper models to capture long-range node interactions (LRIs) within the graph. Popular solutions for LRIs detection are either too expensive to process large graphs due to high time complexity or fail to generalize across diverse graph structures. To address these limitations, we propose a mechanism called information flow control, which leverages a novel connectivity measure, called information flow score, to address over-smoothing and over-squashing with linear computational overhead, supported by theoretical evidence. Building on this mechanism, we introduce DeltaGNN, to the best of our knowledge among the first scalable (featuring linear computational and memory complexity overhead) and generalizable (capable of effectively handling graphs with diverse homophily, density, and topology) architectures for long-range and short-range interaction detection. We benchmark our model across 10 real-world datasets, including graphs with varying sizes, topologies, densities, and homophilic ratios, showing superior performance with limited computational complexity. The implementation of the proposed methods are publicly available at https://github.com/basiralab/DeltaGNN.",
-     "url": "https://doi.org/10.1109/tpami.2026.3725398",
-     "doi": "10.1109/tpami.2026.3725398",
-     "pdf": "https://arxiv.org/pdf/2501.06002",
-     "first_seen": "2026-10-10T10:50:34+09:00",
-     "abstract_ko": "그래프 신경망(GNN)은 메시지 전달 프로세스에서 재귀적 이웃 집계를 통해 그래프 구조 데이터를 처리하도록 설계된 인기 있는 딥 러닝 모델입니다. 준감독 노드 분류에 적용하면 메시지 전달을 통해 GNN이 단거리 공간 상호 작용을 이해할 수 있지만 지나치게 스무딩 및 스쿼싱이 발생하는 문제도 발생합니다. 이러한 과제는 모델 표현력을 방해하고 그래프 내에서 장거리 노드 상호 작용(LRI)을 캡처하기 위해 더 깊은 모델을 사용하는 것을 방해합니다. LRI 감지를 위한 널리 사용되는 솔루션은 시간 복잡성이 높기 때문에 큰 그래프를 처리하기에는 비용이 너무 높거나 다양한 그래프 구조에 걸쳐 일반화하는 데 실패합니다. 이러한 제한 사항을 해결하기 위해 우리는 정보 흐름 점수라고 하는 새로운 연결 측정을 활용하여 이론적 증거에 의해 뒷받침되는 선형 계산 오버헤드로 과도한 스무딩 및 과도한 스쿼싱을 해결하는 정보 흐름 제어라는 메커니즘을 제안합니다. 이 메커니즘을 기반으로 장거리 및 단거리 상호 작용 감지를 위한 최초의 확장 가능(선형 계산 및 메모리 복잡성 오버헤드 특징) 및 일반화 가능(다양한 동질성, 밀도 및 토폴로지로 그래프를 효과적으로 처리할 수 있음) 아키텍처 중 최고의 지식을 바탕으로 DeltaGNN을 소개합니다. 우리는 다양한 크기, 토폴로지, 밀도 및 동질성 비율의 그래프를 포함하여 10개의 실제 데이터 세트에서 모델을 벤치마킹하여 제한된 범위에서 우수한 성능을 보여줍니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7203700715",
-     "topic": "ai-ml",
-     "origin": "OpenAlex",
-     "title": "Digging Into Monocular Texture-Scale Feature Fusion for Optical Flow and Optical Expansion Estimation",
-     "authors": [
-      "Changlin Li",
-      "Yeqiang Qian",
-      "Chunxiang Wang",
-      "Ming Yang"
-     ],
-     "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-     "date": "2026-08-18",
-     "abstract": "Visual perception in dynamic scenes is a crucial task in the fields of computer vision and autonomous driving. In this paper, we focus on monocular optical flow and expansion estimation. Optical flow describes the positional changes of pixels between two frames, while optical expansion describes local image-scale changes around pixels and their neighbourhoods. Monocular optical flow estimation has a well-established research foundation, with most existing methods achieving high-precision optical flow through image texture feature extraction and matching. However, research on optical expansion is limited. Existing optical expansion estimation methods all rely on optical flow results or model structures and do not accurately model the expansion task itself. In fact, object motion in dynamic scenes generates rich local scale information in images, which is an ideal characteristic for solving the optical expansion task. In this paper, we propose and explore methods for extracting and interacting image texture-scale features and apply them to achieve high-quality monocular optical flow-expansion estimation. We propose a novel pipeline, MonoFusion, which independently extracts texture and scale features, improving the performance of optical flow and expansion through feature fusion and updating. Additionally, we introduce MonoFusion-R, which further enriches the iteration process of texture-scale feature fusion with a specially designed recurrent framework. Our method achieves state-of-the-art (SOTA) monocular performance on four KITTI tasks, including optical flow, optical expansion, time-to-collision, and scene flow, and also shows strong optical-flow generalization on FlyingThings3D.",
-     "url": "https://doi.org/10.1109/tpami.2026.3725402",
-     "doi": "10.1109/tpami.2026.3725402",
-     "pdf": "",
-     "first_seen": "2026-10-10T10:50:34+09:00",
-     "abstract_ko": "역동적인 장면에서의 시각적 인식은 컴퓨터 비전 및 자율주행 분야에서 중요한 작업입니다. 본 논문에서는 단안의 광학 흐름과 확장 추정에 중점을 둡니다. 광학 흐름은 두 프레임 사이의 픽셀 위치 변화를 설명하는 반면, 광학 확장은 픽셀과 그 주변 주변의 로컬 이미지 크기 변화를 설명합니다. 단안의 광학 흐름 추정은 잘 확립된 연구 기반을 가지고 있으며, 대부분의 기존 방법은 이미지 텍스처 특징 추출 및 매칭을 통해 고정밀 광학 흐름을 달성합니다. 그러나 광학 확장에 대한 연구는 제한적입니다. 기존 광학 확장 추정 방법은 모두 광학 흐름 결과 또는 모델 구조에 의존하며 확장 작업 자체를 정확하게 모델링하지 않습니다. 실제로 동적 장면의 객체 움직임은 이미지에 풍부한 로컬 스케일 정보를 생성하며 이는 광학 확장 작업을 해결하는 데 이상적인 특성입니다. 본 논문에서는 이미지 텍스처 스케일 특징을 추출하고 상호 작용하는 방법을 제안하고 탐색하며 이를 적용하여 고품질 단안 광 흐름 확장 추정을 달성합니다. 우리는 텍스처와 스케일 특징을 독립적으로 추출하고 특징 융합과 업데이트를 통해 광학 흐름과 확장의 성능을 향상시키는 새로운 파이프라인인 MonoFusion을 제안합니다. 또한 특별히 설계된 반복 프레임워크를 통해 텍스처 규모 기능 융합의 반복 프로세스를 더욱 강화하는 MonoFusion-R을 소개합니다. 우리의 방법은 통계를 달성합니다",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7203700750",
-     "topic": "ai-ml",
-     "origin": "OpenAlex",
-     "title": "How Powerful are Hypergraph Neural Networks?",
-     "authors": [
-      "Yifan Feng",
-      "Rizhuo Huang",
-      "Yifan Zhang",
-      "Shaoyi Du",
-      "Shihui Ying",
-      "Zongze Wu",
-      "Yue Gao"
-     ],
-     "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-     "date": "2026-08-18",
-     "abstract": "Isomorphism recognition is crucial for analyzing complex network structures. Traditional methods like Weisfeiler-Lehman (WL) kernels and various GNNs often overlook higher-order interactions essential for practical applications. Besides, hypergraph WL kernels struggle to distinguish uniform-regular hypergraphs due to their focus on neighborhood connectivity without effectively capturing unique higher-order structures. To overcome these issues, we introduce the Hypergraph Identity-Aware Subtree (IA Subtree) Kernel, which distinguishes uniform-regular hypergraphs by considering both neighborhood connectivity and connection density. This kernel detects subtle differences in hypergraph structures via variations in Closed Paths of different lengths. Additionally, we develop two Hypergraph Neural Networks: Hypergraph Isomorphism Networks (HGIN) and Identity-Aware Hypergraph Isomorphism Networks (IA-HGIN). These models combine the strengths of the Hypergraph WL subtree kernel with advanced neural architectures, improving classification by integrating features from closed-path distributions. We also provide the first comprehensive theoretical comparison of expressive power between kernel-based methods and neural networks, confirming IA-HGIN's superior performance. Experimental results on eight synthetic and eight real hypergraph datasets validate the effectiveness of our methods over existing State-of-the-Art approaches.",
-     "url": "https://doi.org/10.1109/tpami.2026.3724944",
-     "doi": "10.1109/tpami.2026.3724944",
-     "pdf": "",
-     "first_seen": "2026-10-10T10:50:34+09:00",
-     "abstract_ko": "동형성 인식은 복잡한 네트워크 구조를 분석하는 데 중요합니다. Weisfeiler-Lehman(WL) 커널 및 다양한 GNN과 같은 전통적인 방법은 실제 애플리케이션에 필수적인 고차 상호 작용을 간과하는 경우가 많습니다. 게다가 하이퍼그래프 WL 커널은 고유한 고차 구조를 효과적으로 캡처하지 않고 이웃 연결에 초점을 맞추기 때문에 균일-정규 하이퍼그래프를 구별하는 데 어려움을 겪습니다. 이러한 문제를 극복하기 위해 우리는 이웃 연결성과 연결 밀도를 모두 고려하여 균일-정규 하이퍼그래프를 구별하는 IA 하위 트리(Hypergraph Identity-Aware Subtree) 커널을 도입합니다. 이 커널은 다양한 길이의 닫힌 경로의 변형을 통해 하이퍼그래프 구조의 미묘한 차이를 감지합니다. 또한 우리는 HGIN(Hypergraph Isomorphism Networks)과 IA-HGIN(Identity-Aware Hypergraph Isomorphism Networks)이라는 두 가지 Hypergraph 신경망을 개발합니다. 이러한 모델은 Hypergraph WL 하위 트리 커널의 장점과 고급 신경 아키텍처를 결합하여 폐쇄 경로 분포의 기능을 통합하여 분류를 개선합니다. 또한 커널 기반 방법과 신경망 간의 표현력에 대한 최초의 포괄적인 이론적 비교를 제공하여 IA-HGIN의 우수한 성능을 확인합니다. 8개의 합성 및 8개의 실제 하이퍼그래프 데이터 세트에 대한 실험 결과는 기존 최첨단 접근 방식에 비해 우리 방법의 효율성을 검증합니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7203702384",
-     "topic": "ai-ml",
-     "origin": "OpenAlex",
-     "title": "Deep Supervised Adversarial Robust Hashing for Retrieval",
-     "authors": [
-      "Xingwei Zhang",
-      "Gang Zhou",
-      "Xiaolong Zheng",
-      "Wenji Mao",
-      "Liang Wang",
-      "Daniel Dajun Zeng"
-     ],
-     "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-     "date": "2026-08-18",
-     "abstract": "Deep hashing has emerged as an effective and widely adopted framework for similarity retrieval, owing to its computational efficiency and the powerful feature extraction capabilities of deep learning (DL). Despite their strong performance in multi-modal and high-dimensional data retrieval tasks, recent studies have exposed the susceptibility of DL models to adversarial attacks, including in retrieval scenarios. This underscores the critical need for enhancing robustness in DL models to ensure reliable inference. However, most adversarial robustness studies focus on classification tasks, where explicit labels facilitate supervised adversarial training. In contrast, retrieval tasks typically rely on similarity matrices rather than explicit labels, making direct adversarial optimization challenging and limiting its application in large-scale retrieval settings. To address this gap, we propose Deep Supervised Adversarial Robust Hashing (DSARH), an end-to-end framework that leverages similarity matrices and learnable hash codes to construct gradient-based worst-case perturbations, enabling efficient adversarial training and robust feature learning for retrieval. Extensive experiments on cross-modal and image retrieval tasks demonstrate that existing deep hashing models are highly vulnerable to adversarial perturbations, whereas DSARH achieves superior robust generalization across a wide range of adversarial scenarios. Moreover, the robust visual features learned by DSARH help mitigate modality heterogeneity, resulting in consistent improvements in both standard and adversarial performance across multiple image-text retrieval benchmarks compared to state-of-the-art baselines. These results highlight the critical role of adversarial robustness in developing reliable and effective multi-modal retrieval systems.",
-     "url": "https://doi.org/10.1109/tpami.2026.3725315",
-     "doi": "10.1109/tpami.2026.3725315",
-     "pdf": "",
-     "first_seen": "2026-10-10T10:50:34+09:00",
-     "abstract_ko": "딥 해싱은 계산 효율성과 딥 러닝(DL)의 강력한 특징 추출 기능으로 인해 유사성 검색을 위해 효과적이고 널리 채택되는 프레임워크로 부상했습니다. 다중 모드 및 고차원 데이터 검색 작업에서의 강력한 성능에도 불구하고 최근 연구에서는 검색 시나리오를 포함하여 적대적 공격에 대한 DL 모델의 취약성이 노출되었습니다. 이는 신뢰할 수 있는 추론을 보장하기 위해 DL 모델의 견고성을 강화해야 하는 중요한 필요성을 강조합니다. 그러나 대부분의 적대적 견고성 연구는 명시적 레이블이 감독된 적대적 훈련을 용이하게 하는 분류 작업에 중점을 둡니다. 대조적으로, 검색 작업은 일반적으로 명시적인 레이블보다는 유사성 행렬에 의존하므로 직접적인 적대적 최적화가 어렵고 대규모 검색 설정에서의 적용이 제한됩니다. 이러한 격차를 해결하기 위해 우리는 유사성 행렬과 학습 가능한 해시 코드를 활용하여 기울기 기반 최악의 섭동을 구성하는 엔드투엔드 프레임워크인 DSARH(Deep Supervised Adversarial Robust Hashing)를 제안하여 효율적인 적대적 훈련과 검색을 위한 강력한 기능 학습을 가능하게 합니다. 크로스 모달 및 이미지 검색 작업에 대한 광범위한 실험을 통해 기존 심층 해싱 모델은 적대적 섭동에 매우 취약한 반면 DSARH는 광범위한 적대적 시나리오에서 강력하고 강력한 일반화를 달성한다는 것을 보여줍니다. 또한 DSARH가 학습한 강력한 시각적 기능은 miti에 도움이 됩니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7203666730",
-     "topic": "ai-ml",
-     "origin": "OpenAlex",
-     "title": "Agentic AI and cybersecurity, the story so far",
-     "authors": [],
-     "journal": "Nature Machine Intelligence",
-     "date": "2026-08-18",
-     "abstract": "",
-     "url": "https://doi.org/10.1038/s42256-026-01301-0",
-     "doi": "10.1038/s42256-026-01301-0",
-     "pdf": "https://www.nature.com/articles/s42256-026-01301-0.pdf",
-     "first_seen": "2026-08-20T07:46:21+09:00",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7203669874",
-     "topic": "ai-ml",
-     "origin": "OpenAlex",
-     "title": "Transfer learning with deployment-covariate recalibration for survival prediction under covariate shift",
-     "authors": [
-      "Lulu Pan",
-      "Genming Zhao",
-      "Yongfu Yu",
-      "Guoyou Qin"
-     ],
-     "journal": "Nature Machine Intelligence",
-     "date": "2026-08-18",
-     "abstract": "",
-     "url": "https://doi.org/10.1038/s42256-026-01285-x",
-     "doi": "10.1038/s42256-026-01285-x",
-     "pdf": "",
-     "first_seen": "2026-08-20T07:46:21+09:00",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7170174436",
-     "topic": "ai-ml",
-     "origin": "OpenAlex",
-     "title": "Are Attributions of Consciousness to AI Chatbots Epistemically Innocent?",
-     "authors": [
-      "Uwe Peters"
-     ],
-     "journal": "Minds and Machines",
-     "date": "2026-08-18",
-     "abstract": "Abstract Artificial intelligence (AI) chatbots (e.g., ChatGPT) can communicate in strikingly humanlike ways. This has prompted many chatbot users to attribute psychological properties, including consciousness, to these systems. However, there is little scientific evidence that current AI chatbots are conscious. How, then, should we understand people’s consciousness attributions to chatbots? Are they merely metaphorical claims, or literal expressions of genuine beliefs? If these attributions lack evidential support, are users epistemically blameworthy for making them, or might they be epistemically innocent, yielding significant benefits otherwise unattainable? This paper offers a conceptual analysis of consciousness attributions to AI chatbots and develops a multidimensional taxonomy of the attitudes they may express, ranging from non-doxastic stances (e.g., pretence) to different forms of belief, including delusions. This taxonomy helps avoid conflations by showing that linguistically identical attributions can reflect importantly different attitudes and degrees of epistemic commitment to the proposition that chatbots are conscious. The taxonomy also provides a framework for empirical studies to operationalize and measure different forms of epistemic commitment to AI consciousness. Using this taxonomy, I argue that although some consciousness attributions to chatbots are epistemically benign, and even some irrational ones may be epistemically innocent, many others render the attributor epistemically blameworthy.",
-     "url": "https://doi.org/10.1007/s11023-026-09795-8",
-     "doi": "10.1007/s11023-026-09795-8",
-     "pdf": "https://link.springer.com/content/pdf/10.1007/s11023-026-09795-8.pdf",
-     "first_seen": "2026-08-20T07:46:21+09:00",
-     "abstract_ko": "Abstract 인공 지능(AI) 챗봇(예: ChatGPT)은 놀랍도록 인간과 유사한 방식으로 통신할 수 있습니다. 이로 인해 많은 챗봇 사용자는 의식을 포함한 심리적 특성을 이러한 시스템에 귀속시키게 되었습니다. 그러나 현재의 AI 챗봇이 의식이 있다는 과학적 증거는 거의 없습니다. 그렇다면 챗봇에 대한 사람들의 의식 귀속을 어떻게 이해해야 할까요? 그것은 단지 은유적인 주장일까요, 아니면 진정한 믿음을 문자 그대로 표현한 것일까요? 이러한 귀인에 증거 지원이 부족한 경우 사용자는 그것을 만든 것에 대해 인식론적으로 비난받을 수 있습니까? 아니면 인식론적으로 결백하여 다른 방법으로는 얻을 수 없는 상당한 이점을 얻을 수 있습니까? 이 논문은 AI 챗봇에 대한 의식 속성에 대한 개념적 분석을 제공하고, 비독실적 입장(예: 가식)부터 망상을 포함한 다양한 형태의 믿음에 이르기까지 AI 챗봇이 표현할 수 있는 태도에 대한 다차원 분류법을 개발합니다. 이 분류법은 언어적으로 동일한 속성이 챗봇이 의식한다는 명제에 대한 인식론적 헌신의 중요한 다른 태도와 정도를 반영할 수 있음을 보여줌으로써 혼동을 피하는 데 도움이 됩니다. 분류법은 또한 AI 의식에 대한 다양한 형태의 인식론적 헌신을 운영화하고 측정하기 위한 경험적 연구를 위한 프레임워크를 제공합니다. 이 분류법을 사용하여 나는 챗봇에 대한 일부 의식 속성이 인식적으로 양성이고 일부 비합리적인 것조차도 인식적으로 결백할 수 있지만 다른 많은 사람들은 챗봇을 챗봇으로 간주한다고 주장합니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7203699064",
-     "topic": "ai-ml",
-     "origin": "OpenAlex",
-     "title": "What it takes to use AI for social good: evidence from European social good projects and implications for higher education",
-     "authors": [
-      "Theo Berger",
-      "Hannes Scheffter"
-     ],
-     "journal": "EPJ Data Science",
-     "date": "2026-08-18",
-     "abstract": "Abstract This study provides an innovative approach to identify the relevant competence profiles that data science education should promote for work in the social domain. We assess the supply side of European Data Science for Good (DSG) initiatives and analyse 335 projects. Based on project documentation, we identify 146 distinct data science methods and develop a taxonomy that distinguishes between statistical and machine learning approaches and classifies methods according to the scale of the target variables (nominal, ordinal, metric). The results show a strong dominance of machine learning, particularly in classification-oriented problem settings, alongside a substantial role for exploratory and descriptive analysis in evaluation tasks. Drawing on these patterns, we provide a discussion on the implications for curriculum design of higher education programmes in social data science and artificial intelligence, arguing for an educational profile that aligns advanced methodological skills in machine learning with solid statistical literacy.",
-     "url": "https://doi.org/10.1140/epjds/s13688-026-00691-w",
-     "doi": "10.1140/epjds/s13688-026-00691-w",
-     "pdf": "https://link.springer.com/content/pdf/10.1140/epjds/s13688-026-00691-w.pdf",
-     "first_seen": "2026-08-20T07:46:21+09:00",
-     "abstract_ko": "Abstract 이 연구는 데이터 과학 교육이 사회 영역에서 업무를 위해 촉진해야 하는 관련 역량 프로필을 식별하는 혁신적인 접근 방식을 제공합니다. 우리는 DSG(European Data Science for Good) 이니셔티브의 공급 측면을 평가하고 335개 프로젝트를 분석합니다. 프로젝트 문서를 기반으로 146개의 고유한 데이터 과학 방법을 식별하고 통계 및 기계 학습 접근 방식을 구별하는 분류법을 개발하고 대상 변수의 규모(명목형, 순서형, 메트릭)에 따라 방법을 분류합니다. 결과는 특히 분류 중심 문제 설정에서 기계 학습의 강력한 지배력과 함께 평가 작업에서 탐색 및 설명 분석의 실질적인 역할을 보여줍니다. 이러한 패턴을 바탕으로 우리는 사회 데이터 과학 및 인공 지능 분야의 고등 교육 프로그램 커리큘럼 설계에 대한 의미에 대한 토론을 제공하고 기계 학습의 고급 방법론적 기술과 탄탄한 통계 활용 능력을 일치시키는 교육 프로필을 주장합니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7203721192",
-     "topic": "ai-ml",
-     "origin": "OpenAlex",
-     "title": "Pseudotechnology Revisited: A Commentary",
-     "authors": [
-      "Daniele Chiffi",
-      "Stefano Moroni"
-     ],
-     "journal": "Philosophy & Technology",
-     "date": "2026-08-18",
-     "abstract": "Abstract This commentary discusses Gustavo Fernández Acevedo’s recent proposal for the definition of pseudotechnology. While recognising the value of his attempt to refine Hansson’s influential account, we argue that several aspects of the proposed definition require further clarification. First, we investigate the logical relationship among the proposed defining conditions and argue that they do not perform the same philosophical function. We then question whether the falsity of the declarative statements underlying a technology can be regarded as constitutive of its pseudotechnological status, drawing on historical examples in which technological success preceded or persisted despite changes in its theoretical justification. Finally, we discuss the implications of treating contemporary evaluative standards as an independent defining criterion. We conclude that irreparable dysfunctionality should remain the constitutive feature of pseudotechnology, whereas the falsity of underlying statements and the absence of appropriate validation are better understood as defeasible epistemic indicators rather than defining conditions.",
-     "url": "https://doi.org/10.1007/s13347-026-01155-9",
-     "doi": "10.1007/s13347-026-01155-9",
-     "pdf": "https://link.springer.com/content/pdf/10.1007/s13347-026-01155-9.pdf",
-     "first_seen": "2026-08-20T07:46:21+09:00",
-     "abstract_ko": "Abstract 이 논평은 의사기술의 정의에 대한 Gustavo Fernández Acevedo의 최근 제안을 논의합니다. Hansson의 영향력 있는 설명을 개선하려는 그의 시도의 가치를 인식하면서, 우리는 제안된 정의의 여러 측면에 대해 추가 설명이 필요하다고 주장합니다. 첫째, 우리는 제안된 정의 조건 간의 논리적 관계를 조사하고 동일한 철학적 기능을 수행하지 않는다는 점을 주장합니다. 그런 다음 우리는 이론적 정당화의 변화에도 불구하고 기술적 성공이 선행되거나 지속된 역사적 사례를 바탕으로 기술의 근간을 이루는 선언문의 허위성이 유사기술적 지위를 구성하는 것으로 간주될 수 있는지 의문을 제기합니다. 마지막으로, 우리는 현대의 평가 표준을 독립적인 정의 기준으로 취급하는 것의 의미를 논의합니다. 우리는 회복할 수 없는 기능 장애가 의사기술의 구성적 특징으로 남아 있어야 하는 반면, 기본 진술의 허위성과 적절한 검증의 부재는 조건을 정의하기보다는 파기 가능한 인식론적 지표로 더 잘 이해된다는 결론을 내렸습니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W4414970493",
-     "topic": "ai-ml",
-     "origin": "OpenAlex",
-     "title": "Gendered cultural discourse in Japan across the prewar–postwar transition: evidence from historical word embeddings",
-     "authors": [
-      "Shintaro Sakai",
-      "Haewoon Kwak",
-      "Jisun An",
-      "Akira Matsui"
-     ],
-     "journal": "EPJ Data Science",
-     "date": "2026-08-18",
-     "abstract": "Abstract We quantify the evolution of gender stereotypes in Japan from 1900 to 1998, covering the prewar–postwar transition, using a series of yearly word embeddings trained on historical text corpora. We define the gender stereotype value to measure the strength of a word’s gender association by computing the difference in cosine similarity of the word to female- versus male-related attribute words. We examine trajectories of gender stereotype across three traditionally gendered domains: Home, Work, and Politics. To provide a more granular analysis and strengthen the robustness of our findings in the Work domain, we also examine changes in gender stereotypes across 18 occupations and calculate their correlations with gender participation statistics. Our results reveal domain-specific patterns. In the Home domain, female stereotype values remain stable over time, showing no statistically significant changes. In contrast, the Work and Politics domains exhibit significant trend reversals in female stereotype values around 1945, shifting from negative prewar trends to positive postwar trends, indicating increasing female associations in public domains over time. These findings show that trends in gendered cultural discourse shifted unevenly around 1945: the observed changes in the Work and Politics domains are temporally aligned with postwar institutional transformations, including reforms under the U.S.-led Allied Occupation, while the Home domain shows more limited change. Furthermore, female stereotype values for occupations show a moderately positive correlation (r=0.364) with the proportion of women in each occupation, indicating that word-embedding-based measures of gender stereotype mirrored demographic shifts to a meaningful extent.",
-     "url": "https://doi.org/10.1140/epjds/s13688-026-00688-5",
-     "doi": "10.1140/epjds/s13688-026-00688-5",
-     "pdf": "https://doi.org/10.1140/epjds/s13688-026-00688-5",
-     "first_seen": "2026-08-20T07:46:21+09:00",
-     "abstract_ko": "Abstract 우리는 역사적인 텍스트 말뭉치에 대해 훈련된 일련의 연간 단어 임베딩을 사용하여 전쟁 전후 전환을 다루면서 1900년부터 1998년까지 일본의 성별 고정관념의 진화를 정량화합니다. 우리는 여성 관련 속성 단어와 남성 관련 속성 단어에 대한 단어의 코사인 유사성의 차이를 계산하여 단어의 성별 연관성 강도를 측정하기 위해 성별 고정관념 값을 정의합니다. 우리는 전통적으로 성별이 구분된 세 가지 영역인 가정, 직장, 정치에 걸쳐 성별 고정관념의 궤적을 조사합니다. 보다 세부적인 분석을 제공하고 업무 영역에서 조사 결과의 견고성을 강화하기 위해 우리는 또한 18개 직업에 대한 성별 고정관념의 변화를 조사하고 성별 참여 통계와의 상관관계를 계산합니다. 우리의 결과는 도메인별 패턴을 보여줍니다. 홈 영역에서는 여성 고정관념 값이 시간이 지나도 안정적으로 유지되어 통계적으로 유의미한 변화가 나타나지 않습니다. 대조적으로, 일과 정치 영역은 1945년경 여성 고정관념 가치에서 상당한 반전 추세를 보여줍니다. 이는 부정적인 전쟁 전 추세에서 긍정적인 전후 추세로 전환되어 시간이 지남에 따라 공공 영역에서 여성 연관이 증가했음을 나타냅니다. 이러한 연구 결과는 젠더화된 문화 담론의 추세가 1945년경에 고르지 않게 이동했음을 보여줍니다. 일과 정치 영역에서 관찰된 변화는 미국이 주도한 연합군 점령 하의 개혁을 포함하여 전후 제도적 변화와 일시적으로 일치하는 반면, 가정 영역은 보다 제한적인 변화를 보여줍니다. 털",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7203686601",
-     "topic": "ai-ml",
-     "origin": "OpenAlex",
-     "title": "Rethinking AI ethics as a temporal socio-technical system: a critical synthesis",
-     "authors": [
-      "Ahmad Ali"
-     ],
-     "journal": "AI and Ethics",
-     "date": "2026-08-18",
-     "abstract": "",
-     "url": "https://doi.org/10.1007/s43681-026-01317-7",
-     "doi": "10.1007/s43681-026-01317-7",
-     "pdf": "",
-     "first_seen": "2026-08-20T07:46:21+09:00",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7203709540",
-     "topic": "ai-ml",
-     "origin": "OpenAlex",
-     "title": "The politics of creative attribution: generative artificial intelligence, human agency, and the ethics of co-creation",
-     "authors": [
-      "Carlos Ferrán"
-     ],
-     "journal": "AI and Ethics",
-     "date": "2026-08-18",
-     "abstract": "",
-     "url": "https://doi.org/10.1007/s43681-026-01320-y",
-     "doi": "10.1007/s43681-026-01320-y",
-     "pdf": "",
-     "first_seen": "2026-08-20T07:46:21+09:00",
-     "is_new": false
     }
    ]
   },
   {
    "key": "e-gov",
    "name": "전자정부·디지털행정",
-   "count": 462,
+   "count": 461,
    "new_count": 29,
    "papers": [
     {
@@ -99940,27 +99322,6 @@
      "pdf": "https://doi.org/10.1177/15701255261468092",
      "first_seen": "2026-08-20T07:46:21+09:00",
      "abstract_ko": "컴퓨터 과학자들은 논증 구조를 식별, 분류 및 해석하기 위한 논증 마이닝 및 매핑 도구를 개발했습니다. 이러한 도구는 시민 심의 규모를 확대하고, 논증의 질을 향상시키며, 심의 결과를 보다 효과적으로 수집하는 데 도움이 됩니다. 그러나 이것이 다양한 성격이나 사회적 배경을 가진 개인에게 어떤 영향을 미치는지에 대해서는 알려진 바가 거의 없습니다. 우리는 새로운 촉진된 형태의 논증 매핑, 즉 \"논쟁 매핑 촉진\"이 동기식 온라인 심의에서 평등을 향상시키고 지배력을 줄일 수 있는지 여부를 조사합니다. 우리는 참가자들이 인수 매핑 도구를 사용하여 표준 촉진 또는 향상된 시각적 촉진에 무작위로 할당된 선고 정책에 대한 온라인 대화를 연구합니다. 비디오 관찰, 설문 조사 및 인터뷰를 바탕으로 우리는 논쟁 매핑 촉진이 소수자와 덜 활동적인 개인의 논쟁을 강조함으로써 내부 평등을 향상한다는 것을 발견했습니다. 또한 이는 주장의 소유권을 외부화하여 지배적인 참가자가 초기 견해에 덜 집착하고 성찰에 더 개방적으로 만들 수 있습니다. 동시에, 매핑의 구조화되고 비개인화된 특성은 개인 내러티브와 경험적 추론 형태의 중요성을 감소시킬 위험이 있으므로 이러한 기여가 대체되지 않도록 주의 깊은 설계가 필요함을 시사합니다. 이러한 결과를 심의 민주주의와 대의 민주주의에 대한 논쟁에 배치함으로써 이 논문은 디지털 도구가 심의를 중재할 때 어떤 문제가 있는지 명확히 합니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7203696137",
-     "topic": "e-gov",
-     "origin": "OpenAlex",
-     "title": "Political emotionalization in large text corpora: detecting affective cues with MORESPulse and its scientific uses",
-     "authors": [
-      "Gabriella Szabó",
-      "Orsolya Ring",
-      "Veronika Patkós",
-      "Zsolt Boda"
-     ],
-     "journal": "Journal of Information Technology & Politics",
-     "date": "2026-08-18",
-     "abstract": "This paper presents MORESPulse, a freely available, theory-grounded, and expert-validated multilingual large language model based on XLM-RoBERTa that detects the textual manifestation of five primary emotions (anger, fear, sadness, joy, and disgust) in political texts across seven European languages. We illustrate its scientific potential through a longitudinal analysis of the Hungarian Parliamentary Corpus from 1998 to 2022, covering more than five million sentences across six electoral cycles. Emotional language has increased steadily since 2010, driven primarily by opposition Members of Parliament (MPs) and smaller party representatives, while government MPs show a comparatively stable and more restrained emotional tone. Anger and joy are the most prevalent emotions across the corpus, while disgust remains negligible. Emotional intensity also varies systematically by policy topic: macroeconomics, immigration, and health generate higher levels of emotional language, while foreign trade consistently produces the lowest. These findings suggest that emotionalization is a consistent and enduring feature of Hungarian parliamentary discourse rather than an episodic rhetorical response, with implications for how scholars understand affective dynamics in democratizing and backsliding political contexts.",
-     "url": "https://doi.org/10.1080/19331681.2026.2716074",
-     "doi": "10.1080/19331681.2026.2716074",
-     "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/19331681.2026.2716074?needAccess=true",
-     "first_seen": "2026-10-01T10:05:44+09:00",
-     "abstract_ko": "이 문서에서는 유럽 7개 언어의 정치 텍스트에서 5가지 기본 감정(분노, 두려움, 슬픔, 기쁨, 혐오)의 텍스트 표현을 감지하는 XLM-RoBERTa를 기반으로 무료로 사용할 수 있고 이론에 기반하고 전문가가 검증한 다국어 대규모 언어 모델인 MORESPulse를 제시합니다. 우리는 1998년부터 2022년까지 6번의 선거 주기에 걸쳐 500만 개 이상의 문장을 다루는 헝가리 의회 코퍼스의 종단적 분석을 통해 그 과학적 잠재력을 설명합니다. 감정적 언어는 2010년 이후 꾸준히 증가했는데, 이는 주로 야당 국회의원(MP)과 소규모 정당 대표를 중심으로 한 반면, 정부 의원은 비교적 안정적이고 보다 절제된 감정적 어조를 보여줍니다. 분노와 기쁨은 말뭉치 전반에 걸쳐 가장 널리 퍼진 감정인 반면, 혐오감은 무시할 수 있는 수준입니다. 정서적 강도는 또한 정책 주제에 따라 체계적으로 다릅니다. 거시경제, 이민, 건강은 더 높은 수준의 정서적 언어를 생성하는 반면 대외 무역은 지속적으로 가장 낮은 수준을 생성합니다. 이러한 연구 결과는 감정화가 일시적인 수사적 반응이 아니라 헝가리 의회 담론의 일관되고 지속적인 특징임을 시사하며, 학자들이 민주화하고 퇴행하는 정치적 맥락에서 감정적 역학을 어떻게 이해하는지에 대한 의미를 갖습니다.",
      "is_new": false
     }
    ]
