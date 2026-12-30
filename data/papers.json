@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-29T13:18:38+09:00",
- "generated_at_display": "2026-12-29 13:18 KST",
+ "generated_at": "2026-12-30T11:52:47+09:00",
+ "generated_at_display": "2026-12-30 11:52 KST",
  "dashboard": "https://changwoong-moon.github.io/research-paper-alert/",
- "kci_status": "정상 — PC 수집 270건 (2026-12-29 07:00)",
+ "kci_status": "정상 — PC 수집 121건 (2026-12-30 07:00)",
  "topics": [
   {
    "key": "public-admin",
    "name": "행정학 연구동향",
-   "count": 1315,
-   "new_count": 12,
+   "count": 1327,
+   "new_count": 33,
    "papers": [
     {
      "id": "oa:W7254279587",
@@ -123,6 +123,81 @@
      "first_seen": "2026-09-09T09:24:38+09:00",
      "abstract_ko": "에이전트의 정보 우위가 계약 성과에 미치는 영향을 분석합니다. 일반적인 본인-대리인 이론과 달리, 대리인의 정보 우위는 목표 갈등 수준과 관료적 환경에서 위임된 업무 유형에 따라 달라집니다. 우리의 경험적 분석에 따르면 높은 수준의 목표 충돌에 직면하고 제한된 정보 이점을 보유한 에이전트는 낮은 성능을 나타냅니다. 또한 모호하고 복잡한 작업은 상담원의 정보 이점을 감소시킵니다. 에이전트의 정보 우위를 높이고 관련 거래 비용을 줄이기 위해서는 올바른 유형의 작업을 올바른 유형의 에이전트에게 위임하는 것이 필요합니다. 아웃소싱 목표도 적절하게 설정해야 한다.",
      "is_new": false
+    },
+    {
+     "id": "oa:W7254873412",
+     "topic": "public-admin",
+     "origin": "OpenAlex",
+     "title": "Fiscal retrenchment: public opinion and comprehensive oral health services in Medicaid after the Big Beautiful Bill",
+     "authors": [
+      "Simon F. Haeder",
+      "Pamela Herd",
+      "Donald P. Moynihan"
+     ],
+     "journal": "Health Economics, Policy and Law",
+     "date": "2026-12-28",
+     "abstract": "Access to comprehensive dental coverage is limited in the United States. Within Medicaid, which is a federal-state partnership, states differ regarding the provision of optional dental coverage. Where present, existing benefits are under threat due to the fiscal pressure imposed by the 2025 reconciliation bill. Public attitudes about the issue remain underexplored. We fielded a survey (N=5,986), which included an experiment focused on costs and benefits, from August 13 to 16, 2025, focused on attitudes about comprehensive oral health services for adults on Medicaid. We present our findings from the experiment, provide a descriptive overview, and assess correlates of support using weighted regressions. We found no substantial differences between treatments (-0.061, p=0.087). Across demographics, Americans strongly supported the provision of comprehensive oral health services to adults on Medicaid. We identified consistent differences based on partisanship, and connection to Medicaid. We also found that high levels of racial resentment substantially suppressed support. The implementation of the 2025 reconciliation bill serves as an example for the complex fiscal pressures in the U.S. federal system, particularly related to health programs. States will have to respond to fiscal retrenchment considering broad public support for comprehensive dental coverage in Medicaid.",
+     "url": "https://doi.org/10.1017/s1744133126100899",
+     "doi": "10.1017/s1744133126100899",
+     "pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/667A6B72F25EE3002B7014D1D17380D4/S1744133126100899a.pdf/div-class-title-fiscal-retrenchment-public-opinion-and-comprehensive-oral-health-services-in-medicaid-after-the-big-beautiful-bill-div.pdf",
+     "first_seen": "2026-12-30T11:52:47+09:00",
+     "abstract_ko": "미국에서는 포괄적인 치과 보장에 대한 접근이 제한되어 있습니다. 연방-주 파트너십인 메디케이드 내에서는 선택적 치과 보장 제공에 관해 주마다 다릅니다. 존재하는 경우, 2025년 조정 법안에 따른 재정 압박으로 인해 기존 혜택이 위협받고 있습니다. 이 문제에 대한 대중의 태도는 여전히 과소평가되어 있습니다. 우리는 2025년 8월 13일부터 16일까지 비용과 혜택에 초점을 맞춘 실험이 포함된 설문조사(N=5,986)를 진행했으며, Medicaid에서 성인을 위한 종합적인 구강 건강 서비스에 대한 태도에 초점을 맞췄습니다. 우리는 실험에서 얻은 결과를 제시하고, 설명적인 개요를 제공하고, 가중치 회귀를 사용하여 지원 상관 관계를 평가합니다. 치료 간 실질적인 차이는 발견되지 않았습니다(-0.061, p=0.087). 인구통계 전반에 걸쳐 미국인들은 Medicaid를 통해 성인에게 종합적인 구강 건강 서비스를 제공하는 것을 강력히 지지했습니다. 우리는 당파심과 Medicaid와의 연관성을 바탕으로 일관된 차이점을 확인했습니다. 우리는 또한 높은 수준의 인종적 분노가 지원을 실질적으로 억제한다는 사실을 발견했습니다. 2025년 조정 법안의 시행은 특히 보건 프로그램과 관련된 미국 연방 시스템의 복잡한 재정 압박에 대한 예가 됩니다. 주정부는 Medicaid의 포괄적인 치과 보장에 대한 광범위한 대중의 지원을 고려하여 재정 축소에 대응해야 합니다.",
+     "is_new": true
+    },
+    {
+     "id": "oa:W7254876797",
+     "topic": "public-admin",
+     "origin": "OpenAlex",
+     "title": "Public procurement as social policy: Explaining varieties of strategic goals",
+     "authors": [
+      "Miriam Hartlapp"
+     ],
+     "journal": "Journal of European Social Policy",
+     "date": "2026-12-28",
+     "abstract": "Public procurement is traditionally considered an instrument of industrial and economic policy. This article instead examines the extent and variation with which it functions as a tool of social policy. It argues that the incorporation of social goals into procurement is shaped by consistency with existing varieties of capitalism and their institutional configurations. The analysis focuses on four countries (United States, United Kingdom, Germany, and France) and draws on two types of original evidence: an aggregate assessment of current procurement regulation and historical case studies tracing the emergence and development of social objectives in procurement. The findings show that cross-country variation in procurement as social policy is partly consistent with institutionalist expectations. In coordinated market economies, social goals primarily target the regulation of production, whereas in liberal market economies they emphasize labour market integration. The article thus contributes to understanding how institutional contexts shape the use of public procurement for social policy purposes.",
+     "url": "https://doi.org/10.1177/09589287261520113",
+     "doi": "10.1177/09589287261520113",
+     "pdf": "https://doi.org/10.1177/09589287261520113",
+     "first_seen": "2026-12-30T11:52:47+09:00",
+     "abstract_ko": "공공 조달은 전통적으로 산업 및 경제 정책의 도구로 간주됩니다. 대신 이 기사에서는 그것이 사회 정책의 도구로서 기능하는 범위와 변형을 조사합니다. 사회적 목표를 조달에 통합하는 것은 기존의 다양한 자본주의 및 그 제도적 구성과의 일관성에 의해 형성된다고 주장합니다. 분석은 4개 국가(미국, 영국, 독일, 프랑스)에 초점을 맞추고 두 가지 유형의 독창적인 증거, 즉 현재 조달 규정에 대한 종합적 평가와 조달에서 사회적 목표의 출현 및 발전을 추적하는 역사적 사례 연구를 활용합니다. 조사 결과에 따르면 사회 정책으로서의 조달에 있어서 국가 간 차이는 제도주의적 기대와 부분적으로 일치합니다. 조정된 시장 경제에서 사회적 목표는 주로 생산 규제를 목표로 하는 반면, 자유 시장 경제에서는 노동 시장 통합을 강조합니다. 따라서 이 기사는 제도적 맥락이 사회 정책 목적을 위한 공공조달 활용을 어떻게 형성하는지 이해하는 데 도움이 됩니다.",
+     "is_new": true
+    },
+    {
+     "id": "oa:W7254917914",
+     "topic": "public-admin",
+     "origin": "OpenAlex",
+     "title": "Feasibility as responsibility allocation: translation blockage, implementation neutralization, and conscious irresponsibility",
+     "authors": [
+      "Marco Ettore Grasso"
+     ],
+     "journal": "Journal of Public Policy",
+     "date": "2026-12-28",
+     "abstract": "Institutional continuity persists under acknowledged necessity – when structural change is recognized as both morally required and practically unavoidable – because necessity claims are rarely converted into enforceable duty assignments. This article locates that bottleneck at the responsibility junction and develops a two-level framework for diagnosing it. Translation blockage occurs where acknowledgement fails to produce identifiable duty-bearers and binding standards; implementation neutralization occurs where assigned obligations are rendered non-consequential through design choices that widen discretion, inflate exemptions, and weaken monitoring-consequence coupling. The two failure modes are coupled by conscious irresponsibility: a stable institutional pattern in which necessity is publicly affirmed while responsibility is either blocked from becoming binding or stripped of consequences in enforcement. The article derives three feasibility-building device families and applies a coding protocol to European Union climate governance and the International Health Regulations, showing that the protocol distinguishes failure modes among instruments that acknowledge the same necessity.",
+     "url": "https://doi.org/10.1017/s0143814x26101445",
+     "doi": "10.1017/s0143814x26101445",
+     "pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/80F8F47517CB4305C4B3447BA19E0B45/S0143814X26101445a.pdf/div-class-title-feasibility-as-responsibility-allocation-translation-blockage-implementation-neutralization-and-conscious-irresponsibility-div.pdf",
+     "first_seen": "2026-12-30T11:52:47+09:00",
+     "abstract_ko": "제도적 연속성은 인정된 필요성(구조적 변화가 도덕적으로 필요하고 실질적으로 불가피한 것으로 인식되는 경우)에서 지속됩니다. 왜냐하면 필요성 주장이 집행 가능한 의무 할당으로 전환되는 경우가 거의 없기 때문입니다. 이 기사에서는 책임 교차점에서 병목 현상을 찾아 이를 진단하기 위한 2단계 프레임워크를 개발합니다. 확인을 통해 식별 가능한 의무 이행자 및 구속력 있는 표준을 생성하지 못하는 경우 번역 차단이 발생합니다. 재량권을 확대하고 면제를 확대하며 모니터링-결과 결합을 약화시키는 설계 선택을 통해 할당된 의무가 중요하지 않게 되는 경우 구현 중립화가 발생합니다. 두 가지 실패 모드는 의식적인 무책임성과 결합됩니다. 즉, 필요성은 공개적으로 확인되는 반면 책임은 구속력이 없도록 차단되거나 집행 결과가 박탈되는 안정적인 제도적 패턴입니다. 이 기사는 세 가지 타당성 구축 장치 제품군을 도출하고 유럽 연합 기후 거버넌스 및 국제 보건 규정에 코딩 프로토콜을 적용하여 프로토콜이 동일한 필요성을 인정하는 도구 간에 실패 모드를 구별한다는 것을 보여줍니다.",
+     "is_new": true
+    },
+    {
+     "id": "oa:W7254858454",
+     "topic": "public-admin",
+     "origin": "OpenAlex",
+     "title": "Breadth of Giving: A Review and Research Agenda",
+     "authors": [
+      "Matilde Lucheschi",
+      "Oguz Ali Acar"
+     ],
+     "journal": "Nonprofit and Voluntary Sector Quarterly",
+     "date": "2026-12-27",
+     "abstract": "In recent decades, thanks to advances in digital technologies and a proliferation of fundraising efforts, donors have shown a tendency to spread their generosity and distribute their giving across multiple charitable targets – a donation behaviour known as breadth of giving. Across disciplines, scholars have been investigating what motivates this behaviour and how it unfolds. However, the extant research is largely disconnected, with no theoretical synthesis to help understand its underlying nature. To address this, we conduct a systematic literature review that reconciles and integrates the extant literature across disciplines on this topic. The outcomes are a unifying conceptualization of breadth of giving and a conceptual framework that synthesizes the literature into two complementary perspectives, providing a coherent foundation for future research. We also propose a research agenda that outlines the knowledge gaps and provides useful insights for practitioners operating in the area of fundraising.",
+     "url": "https://doi.org/10.1177/08997640261517202",
+     "doi": "10.1177/08997640261517202",
+     "pdf": "https://doi.org/10.1177/08997640261517202",
+     "first_seen": "2026-12-30T11:52:47+09:00",
+     "abstract_ko": "최근 수십 년 동안 디지털 기술의 발전과 모금 노력의 확산 덕분에 기부자들은 자신의 관대함을 널리 알리고 기부금을 여러 자선 대상에 분배하는 경향을 보여왔습니다. 이는 기부의 폭으로 알려진 기부 행위입니다. 여러 분야에 걸쳐 학자들은 이러한 행동에 동기를 부여하는 요인과 이것이 어떻게 전개되는지 조사해 왔습니다. 그러나 현존하는 연구는 그 기본 특성을 이해하는 데 도움이 되는 이론적 종합이 거의 단절되어 있습니다. 이 문제를 해결하기 위해 우리는 이 주제에 대한 여러 학문 분야의 기존 문헌을 조정하고 통합하는 체계적인 문헌 검토를 수행합니다. 결과는 기부의 폭에 대한 통일된 개념화와 문헌을 두 가지 보완적인 관점으로 종합하는 개념적 프레임워크로, 향후 연구를 위한 일관된 기반을 제공합니다. 우리는 또한 지식 격차를 설명하고 모금 분야에서 활동하는 실무자들에게 유용한 통찰력을 제공하는 연구 의제를 제안합니다.",
+     "is_new": true
     },
     {
      "id": "oa:W7254780256",
@@ -363,7 +438,7 @@
      "pdf": "https://doi.org/10.1111/rego.70236",
      "first_seen": "2026-12-27T10:45:28+09:00",
      "abstract_ko": "공공, 민간, 시민 사회 부문의 행위자를 연결하는 다중 이해관계자 파트너십은 2030 의제에 따라 정부를 보완하는 중요한 요소로 간주되지만 그 효과는 여전히 논란의 여지가 있습니다. 지속 가능성 거버넌스에서 집단적 우선순위를 전달하고 조정하는 데 있어 목표를 통한 거버넌스 접근 방식의 역할을 인식한 이 기사에서는 야심차지만 모호한 소위 고상한 목표의 지침을 통해 파트너십이 어떻게 관리되는지 조사합니다. 열망적인 정치 및 제도적 효율성 문헌을 바탕으로 우리는 예상되는 결과, 적절성 및 열망이라는 세 가지 행동 논리를 포착하여 고상한 목표의 조종 효과를 조사합니다. 글로벌 해양 포럼(Global Maritime Forum)의 이니셔티브인 Getting to Zero Coalition이 예시 사례로 사용됩니다. 인터뷰와 문서 데이터를 분석하여 우리는 다중 이해관계자 파트너십을 관리하는 프로세스 전반에 걸쳐 서로 다른 단계에서 어떻게 고상한 목표가 여러, 때로는 상충되는 행동 논리를 발생시키는지 보여줍니다. 결과적으로, 이 기사는 파트너십 문헌과 고상한 목표를 통한 통치의 잠재력과 위험에 대한 이론을 발전시키는 데 풍부한 실증적 기여를 합니다.",
-     "is_new": true
+     "is_new": false
     },
     {
      "id": "oa:W7254244219",
@@ -5280,6 +5355,25 @@
      "is_new": false
     },
     {
+     "id": "oa:W7254882833",
+     "topic": "public-admin",
+     "origin": "OpenAlex",
+     "title": "Behavioral public policy: institutions, values, and nudging in the dark",
+     "authors": [
+      "Sanchayan Banerjee",
+      "Ching Leong"
+     ],
+     "journal": "Policy and Society",
+     "date": "2026-12-01",
+     "abstract": "Behavioural public policy has grown into a mature and multidisciplinary field, yet it has developed mainly by asking whether individual interventions work. Studies to date have largely assumed \"optimal\" design conditions, in which governments are well-informed and well-intentioned and policy targets are willing to comply. In practice, these conditions are often lacking, and behavioural tools are frequently used \"in the dark\": under uncertainty about how targets will respond, with limited transparency in policy design, and in ways that raise ethical concerns about manipulation. This introduction to the special issue argues that institutions, values, and ethics are parts of one problem. Institutions shape where and how behavioural tools are designed and used; values, and the narratives that carry them, shape whether policy targets accept and comply with them; and ethics determines whether their use can be justified when it is not fully visible to those it affects. We review each strand and summarise the nine articles in this special issue, which take stock of the behavioural state and its contested concepts, integrate values and community contexts into policy design, and examine fairness, legitimacy, and conceptual precision. Together, they make the case for behavioural public policy to mature into an institutional and reflexive discipline, in which these questions are integral to effective policy design rather than constraints on it.",
+     "url": "https://doi.org/10.1093/polsoc/puag023",
+     "doi": "10.1093/polsoc/puag023",
+     "pdf": "https://doi.org/10.1093/polsoc/puag023",
+     "first_seen": "2026-12-30T11:52:47+09:00",
+     "abstract_ko": "행동 공공 정책은 성숙하고 다학문적인 분야로 성장했지만 주로 개별 개입이 효과가 있는지 여부를 묻는 방식으로 발전해 왔습니다. 현재까지의 연구에서는 대부분 정부가 정보를 잘 알고 의도가 있으며 정책 목표가 기꺼이 준수하는 \"최적\" 설계 조건을 가정했습니다. 실제로 이러한 조건은 부족한 경우가 많으며 행동 도구는 대상이 어떻게 반응할지에 대한 불확실성, 정책 설계의 투명성 제한, 조작에 대한 윤리적 우려를 불러일으키는 방식으로 \"암흑 속에서\" 자주 사용됩니다. 특별호에 대한 이 서문에서는 제도, 가치, 윤리가 하나의 문제의 일부임을 주장합니다. 기관은 행동 도구가 설계되고 사용되는 위치와 방법을 결정합니다. 가치와 이를 전달하는 내러티브는 정책 대상이 이를 수용하고 준수하는지 여부를 결정합니다. 그리고 윤리는 그것이 영향을 미치는 사람들에게 완전히 보이지 않을 때 그 사용이 정당화될 수 있는지 여부를 결정합니다. 우리는 각 요소를 검토하고 이번 특별호의 9개 기사를 요약합니다. 이 기사는 행동 상태와 그에 대한 논쟁의 여지가 있는 개념을 조사하고, 가치와 공동체 맥락을 정책 설계에 통합하고, 공정성, 합법성 및 개념적 정확성을 조사합니다. 그들은 행동적 공공 정책이 제도적, 성찰적 규율로 성숙해지는 사례를 제시하며, 여기서 이러한 질문은 효과적인 정책 설계에 대한 제약이 아니라 필수입니다.",
+     "is_new": true
+    },
+    {
      "id": "oa:W7252503311",
      "topic": "public-admin",
      "origin": "OpenAlex",
@@ -5707,6 +5801,305 @@
      "first_seen": "2026-08-10T09:49:36+09:00",
      "abstract_ko": "2025년 예산 조정법(HR.1)은 장기 서비스 및 지원(LTSS)에 광범위한 영향을 미치는 Medicaid의 주요 변경 사항을 채택합니다. 법에 따라 시설 수용의 \"위험에 처한\" 수혜자를 위한 새로운 가정 및 지역사회 기반 서비스(HCBS) 면제 옵션이 만들어졌지만 광범위한 Medicaid 축소로 인해 그 영향은 제한적일 것입니다. 전국 주택 담보 한도에 따라 개인은 LTSS 보장 자격을 얻기 위해 주택 자산을 지출해야 합니다. 연방 최소 요양원 직원 기준에 대한 10년 유예로 인해 품질 개선 도구가 제거되었습니다. 연방 Medicaid 지출의 상당한 감소와 함께 주의 제공자 세금 및 직접 지불 사용에 대한 새로운 제한은 주정부 재정을 제한할 것입니다. 이에 대응하여 주에서는 제공자 환급을 낮추고 자격을 강화하며 LTSS, 특히 HCBS의 범위와 기간을 제한할 가능성이 높습니다. 단축된 소급 적격성 창, 더 빈번한 적격성 재결정, 부담스러운 인력 요구 사항은 직접 간병 인력을 더욱 불안정하게 만들고 가족 간병인에게 추가적인 압력을 가할 것입니다. 시정 정책 조치가 없으면 HR.1의 Medicaid 조항은 수요 증가가 간병 능력을 초과하는 미충족 수요가 증가하는 기간 동안 이미 부적절한 LTSS 인프라를 더욱 약화시킬 위험이 있습니다.",
      "is_new": false
+    },
+    {
+     "id": "kci:ART003419120",
+     "topic": "public-admin",
+     "origin": "KCI",
+     "title": "소방공무원의 소방예산 위험판단에 관한 연구: 단절균형이론과 신호탐지이론에 기초한 Q방법론 분석을 중심으로",
+     "authors": [
+      "백승창",
+      "이동규"
+     ],
+     "journal": "한국행정학보",
+     "date": "2026-12",
+     "abstract": "본 연구는 소방공무원이 위험정보를 예산 대응의 근거로 해석하는 주관적 관점의 구조를 밝히고자 하였다. 단 절균형이론(PET)의 정보처리 관점과 신호탐지이론(SDT)의 판단기준･오류비용 개념을 해석틀로 활용하였다. 소방공무원 32명을 대상으로 36개 진술문의 Q분류와 사후면담을 실시하고, 주성분분석과 베리맥스 회전으로 네 유형을 도출하였다. 누적설명분산은 40%였다. 유형 간 차이는 대형피해와 외부 비판에 부여하는 비중, 불 확실한 지출의 판단기준, 경험과 책임 부담, 보고･분류 조건에 대한 인식에서 나타났다. 이는 위험정보를 예산 대응의 근거로 받아들이는 관점이 개인의 판단기준과 조직적 정보처리 조건에 관한 인식의 조합으로 구별됨을 보여준다. 이러한 결과를 바탕으로 예산 요구･심의 과정에서 위험정보의 전달･분류 근거와 투자･보류의 판단 이유를 함께 기록･검토하는 방안을 제안하였다.",
+     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003419120",
+     "doi": "",
+     "pdf": "",
+     "first_seen": "2026-12-30T11:52:47+09:00",
+     "is_new": true
+    },
+    {
+     "id": "kci:ART003419097",
+     "topic": "public-admin",
+     "origin": "KCI",
+     "title": "지역역량이 조혼인율 및 합계출산율에 미치는 공간적 영향: 역량접근법에 기초한 ‘자유와 기회의 공간적 집합’ 접근",
+     "authors": [
+      "구기환"
+     ],
+     "journal": "한국행정학보",
+     "date": "2026-12",
+     "abstract": "이 연구는 지방소멸 위기 속에서 지역의 다차원적 역량 조건이 혼인과 출산이라는 생애주기적 이행에 미치는 공간적 영향력을 경험적으로 분석하는 데 그 목적이 있다. 특히 수도권과 지방 간에 관찰되는 혼인 및 출산 행 태의 차이를 Sen의 역량접근법에서 착안한 ‘지역역량(regional capability)’을 통해 해석하고, 전국 229개 기초 자치단체를 대상으로 공간적 자기상관성과 파급효과를 고려한 공간더빈모형(SDM) 분석을 수행하였다. 그 결 과 한국 사회의 혼인과 출산의 전제조건 간 공간적 미스매치가 확인되었다. 곧 수도권 지역은 취업 등 결혼을 위한 경제적 전제조건은 상대적으로 양호하게 갖추고 있으나, 극심한 과밀･경쟁과 주거비 부담으로 인해 출산 의 전제조건이 충족되지 못하고 있다. 반면 지방은 공동체적 지원 등 출산에 우호적인 역량은 보유하고 있음에 도 불구하고, 결혼으로 이행하기 위한 경제적 기반이 결여되어 혼인 자체가 발생하기 어렵다. 게다가 이 같은 역량의 공간적 불일치는 다음 생애 과정으로의 연쇄적 이행을 중단시키는 주요 기제로 작동하고 있다. 결국, 이러한 결과는 인구 위기 해결을 위해 모든 지역에 일괄적인 정책을 적용하기보다, 기초자치단체 간 역량 불일 치를 고려한 광역 단위의 공간적 조율과 역량 연계 전략이 필요함을 시사한다. 특히 수도권의 고밀 경쟁과 주 거비 압력을 완화하는 한편, 지방의 생활안전･경제 기반 확충과 광역 생활권 내 거점 간 연계를 강화하는 입체 적인 지역역량 정책이 요구된다.",
+     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003419097",
+     "doi": "",
+     "pdf": "",
+     "first_seen": "2026-12-30T11:52:47+09:00",
+     "is_new": true
+    },
+    {
+     "id": "kci:ART003419095",
+     "topic": "public-admin",
+     "origin": "KCI",
+     "title": "수정 다중흐름모형을 적용한 행정구역 통합의 성공 조건 탐색: fsQCA를 활용한 시･군 자율통합의 인과 경로를 중심으로",
+     "authors": [
+      "박범준"
+     ],
+     "journal": "한국행정학보",
+     "date": "2026-12",
+     "abstract": "90년대 중반 지방자치제 재실시 이후, 국내 행정구역 개편 추진의 경로는 단선적이지 않았으며, 성공보다 실패 하는 경우들이 잦았다. 본 연구는 일관되지 않은 행정구역 통합의 인과적 경로를 파악하기 위해 2009년 이명박 정부가 추진한 시군 자율통합 정책에 찬동한 총 18개 권역을 중심으로 살펴보았다. 구체적으로 질적 비교사례연 구 fsQCA를 활용해 정치의 흐름을 거부권 행사자 이론을 통해 구체화한 수정 다중흐름모형을 적용하여, 인접 시 기 사례를 포함한 21개 사례들을 분석했다. 분석 결과, 통합 성공의 필요조건은 정치의 흐름, 곧 거부권행사자 간 정치적 동형성으로 나타났으나, 대부분의 사례에서 정치적 동형성이 높아 성패를 변별하지는 못하였다. 반면 통 합 실패를 구성하는 충분조건의 원인집합은 정책의 흐름 부재, 정치의 흐름 부재, 그리고 문제의 흐름 존재로 나 타났으며 세 경로의 결합이 통합 무산을 안정적으로 설명했다(전체 해 일관성 0.929). 특히 통합 성공은 어떠한 단일 조건 조합으로도 환원되지 않아, 성공과 실패 사이에 뚜렷한 인과 비대칭성이 확인되었다. 이러한 결과는 통합을 추진할 경우 중앙정부 인센티브 중심의 하향식 유인만으로는 통합이 성사되기 어려우며, 지역 내부의 구 체적 상생발전방안 형성과 주민 숙의를 지원하는 정책 설계가 필요함을 시사한다. 또한 정치적 정렬이 통합의 전 제로 작동하는 만큼, 통합 의결에 관여하는 정치 행위자 간의 조율을 사전에 고려할 필요가 있다.",
+     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003419095",
+     "doi": "",
+     "pdf": "",
+     "first_seen": "2026-12-30T11:52:47+09:00",
+     "is_new": true
+    },
+    {
+     "id": "kci:ART003419068",
+     "topic": "public-admin",
+     "origin": "KCI",
+     "title": "근로시간 불안정성과 심리적 부담의 관계: 성별 및 가족친화적 정책 환경의 조절효과",
+     "authors": [
+      "김한솔",
+      "문창웅",
+      "전소희"
+     ],
+     "journal": "한국행정학보",
+     "date": "2026-12",
+     "abstract": "그동안 근로시간 제도가 근로자의 권리를 보호하는 방향으로 발전해 왔음에도 불구하고, 실제 조직의 근로시 간 관행은 비예측적이고 변동적인 양상을 보여왔다. 본 연구는 조직의 불안정한 근로시간 관행이 구성원의 심 리적 부담과 어떠한 관련성을 가지는지 분석하는 것을 목적으로 한다. 특히 본 연구는 조직 맥락에서 근로시간 이 다양한 형태로 나타남을 전제로, 야간 및 주말 근로, 장시간 근로, 변동적 근로시간, 근로일 간 불충분한 휴 식 등 다양한 근로시간 관행의 역할을 포괄적으로 분석하였다. 나아가 본 연구는 이러한 관계를 조건화하는 개 인적･지역적 수준의 요인으로서 근로자의 성별 및 지역의 가족친화적 정책 환경의 역할을 검토하였다. 제26 차 한국노동패널조사(2023년 조사) 자료를 활용하여 국내 임금근로자 7,601명을 대상으로 위계선형모형 분석 을 실시한 결과, 불안정한 근로시간 관행은 조직 구성원의 심리적 부담과 유의한 정(+)의 관련성을 보였다. 이 러한 관련성은 남성 근로자보다 여성 근로자에게서 더 강하게 나타나는 한편, 높은 수준의 가족친화적 정책 환 경에서는 완화되는 것으로 나타났다. 이러한 결과를 토대로 본 연구는 근로시간 관행을 제도적으로 규율할 수 있는 체계적인 기준 마련의 필요성을 제기하는 한편, 지방자치단체의 가족친화적 환경 조성이 조직의 근로시 간 관행과 근로자의 심리적 부담 간 관계를 완충하는 중요한 정책적 기반으로 작용할 수 있음을 제시한다.",
+     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003419068",
+     "doi": "",
+     "pdf": "",
+     "first_seen": "2026-12-30T11:52:47+09:00",
+     "is_new": true
+    },
+    {
+     "id": "kci:ART003419070",
+     "topic": "public-admin",
+     "origin": "KCI",
+     "title": "협력적 거버넌스의 정책과정론적 설명: 옹호연합틀-내러티브정책틀 연계와 형태발생론적 접근",
+     "authors": [
+      "허성욱"
+     ],
+     "journal": "한국행정학보",
+     "date": "2026-12",
+     "abstract": "협력적 거버넌스 연구는 다양한 행위자의 참여와 상호작용을 통한 공공문제 해결에 주목해 왔다. 그러나 제도 적･관계적 조건 속에서 행위자 간 상호작용이 정책적 선택과 결과로 이어지는 경로와 인과기제에 관한 설명은 상대적으로 미흡하였다. 이 연구는 협력적 거버넌스의 정책과정론적 설명을 위해 옹호연합틀(ACF)과 내러티 브정책틀(NPF)의 이론적 연계 가능성을 검토한다. ACF는 신념에 기반한 옹호연합의 활동과 정책학습 및 정책 변동을, NPF는 정책내러티브의 구성･활용과 그 효과를 설명하는 데 강점을 가진다. 다만 두 이론은 핵심개념 과 설명방식에서 차이가 있으므로 고유한 설명기능을 유지하면서 연계할 필요가 있다. 이에 이론결합의 주요 접근과 선행연구를 검토하고, 두 이론의 특징을 비교하여 핵심개념을 정렬하고 개념 간 연계 논리를 도출한다. 이어 형태발생론적 설명논리와 두 이론 간의 정합성을 검토하고, 각 이론의 설명요소를 시간적･인과적 관계 속에서 구조화한다. 이를 통해 신념과 정책내러티브 간의 관계를 체계화하고, 내러티브의 구성･활용･수용이 정책학습과 협상 및 정책적 결과로 연결되는 과정을 구체화한다. 또한, 정책적 결과와 행위자･연합 수준의 변 화, 구조적･문화적 조건의 재생산 또는 변화를 구분하고, 한 정책과정에서 형성된 결과가 후속 협력과정의 조 건으로 이어지는 관계를 밝힌다. 마지막으로 7개의 기본 명제와 이를 구체화한 8개의 하위 명제를 제시하여 향후 경험적 연구를 위한 분석적 기반을 마련한다.",
+     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003419070",
+     "doi": "",
+     "pdf": "",
+     "first_seen": "2026-12-30T11:52:47+09:00",
+     "is_new": true
+    },
+    {
+     "id": "kci:ART003418891",
+     "topic": "public-admin",
+     "origin": "KCI",
+     "title": "플라톤의 사상과 공공성: 共-通-仁 전략을 중심으로",
+     "authors": [
+      "임의영"
+     ],
+     "journal": "한국행정학보",
+     "date": "2026-12",
+     "abstract": "이글은 공공성 담론의 개념적 자원을 발굴하기 위해 플라톤의 사상에 초점을 맞춘다. 플라톤의 사상에서 철학 적 성찰과 합리적 숙의의 근본적 중요성, 법치와 절제를 토대로 하는 좋은 거버넌스의 구축, 사익에 대한 공적 통제, 도덕적 국가관의 회복과 좋은 삶의 지향 등은 공공성의 관점에서 현대사회가 안고 있는 문제들을 비판적 으로 성찰하고 대안을 모색하는 데 유익하다. 이글은 먼저 플라톤의 생애와 사상적 핵심 개념으로서 조화를 살 펴본다. 다음으로 플라톤의 사상에서 공공성과 관련된 개념적 자원을 발굴하기 위해 공공성의 실현 전략으로 서 ‘共-通-仁 전략’을 중심으로 논의를 전개한다. 공생, 연대, 협력적 거버넌스를 추구하는 공-전략과 관련해 서는 치자와 피치자의 조화로운 관계를 위한 참된 정체 문제를, 상호이해를 토대로 공론장의 활성화를 추구하 는 통-전략과 관련해서는 조화로운 영혼을 인도하는 참된 수사학의 성격 문제를, 책임의 공유를 통해 인간이 추구해야 할 궁극의 가치와 그것을 실현하기 위한 공정한 삶을 추구하는 인-전략과 관련해서는 조화로운 삶의 질서를 위한 참된 정의 원리 문제를 논의한다. 마지막으로 플라톤의 사상과 공공성에 대한 논의가 행정학적으 로 시사하는 바를 제시한다.",
+     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003418891",
+     "doi": "",
+     "pdf": "",
+     "first_seen": "2026-12-30T11:52:47+09:00",
+     "is_new": true
+    },
+    {
+     "id": "kci:ART003418893",
+     "topic": "public-admin",
+     "origin": "KCI",
+     "title": "한국 공공기관에 대한 외부 통제, 1948~2024: 법령상 구조적 통제와 기관장의 중앙행정부 경력 연관성을 중심으로",
+     "authors": [
+      "고영준",
+      "정용덕"
+     ],
+     "journal": "한국행정학보",
+     "date": "2026-12",
+     "abstract": "이 연구는 한국 공공기관에 대한 외부 통제의 장기적 변화를 법령상의 구조적 통제와 기관장의 인사매개 통제 라는 두 요인을 통해 분석한다. 1948~2024년의 주요 공공기관 관련 법률･시행령을 토대로 소유권, 최고위 인 사권, 이사회･감사 구조 차원으로 법령상 구조적 통제 지수를 구성하여 분석한다. 그리고 1963~2024년 기간 에 공기업 및 정부투자기관의 기관장-연도 이력자료 1,207건을 활용하여 중앙행정부 경력연관성 지수를 산출 한다. 연도별 추세와 제도사적 비교 결과, 법령상 구조적 통제는 소유권 기준, 최고위직 인사권, 이사회･감사 구조, 통합 운영법제의 순으로 계단형의 강화 경로를 보였다. 반면, 기관장의 중앙행정부 경력 연관성은 1970 년대 이후부터 하락했고, 출신 배경이 관료･장관 위주에서 정치권, 공공기관 내부 출신, 외부 전문가가 병존하 는 구조로 다원화되었다. 이는 한국 공공기관에 대한 통제가 단순 강화나 약화의 경로가 아니라, 법제, 인사, 지배구조 채널이 재조정되는 과정을 거치면서 진화해 왔음을 의미한다.",
+     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003418893",
+     "doi": "",
+     "pdf": "",
+     "first_seen": "2026-12-30T11:52:47+09:00",
+     "is_new": true
+    },
+    {
+     "id": "kci:ART003418895",
+     "topic": "public-admin",
+     "origin": "KCI",
+     "title": "공무원 이직의도의 연령대 격차는 고정되어 있는가?: 공직 환경 변화와 청년 공무원의 차등적 민감성",
+     "authors": [
+      "유한별"
+     ],
+     "journal": "한국행정학보",
+     "date": "2026-12",
+     "abstract": "공무원 이직의도의 연령대 격차에 관한 선행연구는 격차가 시간에 따라 어떻게 변동하는지, 그리고 그 변동이 어떤 공직 환경 변화에 반응하는지를 충분히 다루지 못하였다. 본 연구는 공직생활실태조사 2017–2025년 9개 연도를 통합하고 반복횡단 상호작용 모형을 적용하여 청년(20–30대) 공무원과 장년(40대 이상) 공무원 간 이직 의도 격차의 동태를 분석하였다. 분석 결과, 2018–2021년 연령대 격차는 안정적으로 유지되었으나, 실질보수 증감률이 관측 기간 최저였던 2022년에 2017년 대비 13.3%p 확대되었고, 이후 2017년 대비 4.7%p(2023)→ 10.8%p(2024)→4.6%p(2025)로 변화하였다. 이 결과는 기관유형･재직기간･직급을 추가로 통제한 경우에도 유지되었다. 실질보수 증감률(처우개선율−물가 상승률, 이하 실질보수)이 낮은 해일수록 격차가 큰 경향(1%p 당 약 1.5%p)이 나타났으나, 이 공변은 2022년 관측에 크게 의존하고 저연차 차등 인상을 반영한 실질보수 기 준으로는 확인되지 않아, 실질보수는 격차와 연관된 여러 시기 요인 중 하나로 해석된다. 또한 공직 전망 인식을 투입하면 2022년 격차의 약 24%가 감쇠되어 전망 인식과 겹치는 경로가 시사되었다. 마지막으로, 재직기간을 활용한 판별에서 차등 반응은 연령 자체보다 경력 단계(저연차)와 더 강하게 결부되는 경향을 보였으나, 두 축 의 계수 차이는 유의하지 않고 저연차 구간 설정에 따라 결과가 달라져 분리 식별에는 한계가 있다. 이 결과는 청년 공무원 이직의도 격차의 변동분이 고정된 기질로는 설명되지 않으며, 경력 초기의 준거와 이해관계가 시 기 충격과 상호작용하며 격차를 움직일 가능성을 시사하며, 연령대나 세대를 정태적 조절변수로 다루어 온 연 구 관행의 보완 필요성을 제기한다.",
+     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003418895",
+     "doi": "",
+     "pdf": "",
+     "first_seen": "2026-12-30T11:52:47+09:00",
+     "is_new": true
+    },
+    {
+     "id": "kci:ART003418896",
+     "topic": "public-admin",
+     "origin": "KCI",
+     "title": "민간위탁형 창업지원 거버넌스의 설계 적합성 분석: TIPS 프로그램에 대한 주인-대리인 이론의 적용",
+     "authors": [
+      "한효신"
+     ],
+     "journal": "한국행정학보",
+     "date": "2026-12",
+     "abstract": "본 연구는 TIPS(Tech Incubator Program for Startup)의 거버넌스 설계 적합성을 주인-대리인 이론을 적용하 여 분석한다. 2013년 도입 이래 2.3조 원 이상의 공공재원이 투입되었으나 민간위탁 거버넌스 설계에 대한 행 정학적 분석은 부재하였다. 본 연구는 계약관리 역량의 세 구성요소—선정(역선택 방지)･모니터링(도덕적 해 이 방지)･제재･갱신(인센티브 설계)—를 분석틀로, 공개 행정문서의 내용분석을 수행하였다. 분석 결과 선정 단계의 육성역량 평가 체계화 미비, 모니터링의 공공 성과지표 부재, 퇴출 기준의 수치화 미흡이라는 세 가지 구조적 취약점이 확인되었다. 본 연구는 육성역량 독립 트랙 신설, 위험 기반 차등 모니터링, 퇴출 기준 수치 화, 공공 성과지표 도입의 네 가지 거버넌스 개선 방향을 제안한다.",
+     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003418896",
+     "doi": "",
+     "pdf": "",
+     "first_seen": "2026-12-30T11:52:47+09:00",
+     "is_new": true
+    },
+    {
+     "id": "kci:ART003418901",
+     "topic": "public-admin",
+     "origin": "KCI",
+     "title": "인공지능(AI) 시대 정부행정의 재구성에 대한 시론적 연구: 인식론･존재론･가치론에 기반한 인간-AI 협업의 순환정렬 프레임워크",
+     "authors": [
+      "김윤권",
+      "김대은"
+     ],
+     "journal": "한국행정학보",
+     "date": "2026-12",
+     "abstract": "정부가 인공지능(AI)의 예측을 급여 배분과 제재의 근거로 활용할 때, 무엇을 증거로 인정하는가는 누가 결정 권을 갖고 어떤 공공가치를 우선하는가와 맞물린다. 그러나 효율성 중심의 도구적 접근은 이 세 문제가 어떻게 연결되는지 충분히 설명하지 못한다. 본 연구는 정부행정에서 AI 산출물을 어떤 근거로 수용하고, 인간과 AI의 역할을 어떻게 배분하며, 상충하는 공공가치를 어떤 절차로 조정할 것인지를 묻는다. 이를 위해 철학･조직행 동･정보시스템･공공행정 문헌을 검토하고, 개념적 이론 구축을 통해 인식론･존재론･가치론(E-O-A)을 순환 정렬의 분석 틀로 재구성한다. 순환정렬의 핵심은 공공가치에 비추어 의사결정에 필요한 증거와 AI의 권한 범 위를 정하고, 실제 결정에서 드러난 오류와 가치 갈등을 토대로 증거 기준과 역할 배분을 다시 조정하는 데 있 다. 정책분석･공공서비스･규제집행･위기대응을 예로 들어 이 원리가 업무의 위험 수준에 따라 어떻게 달라지 는지 구체화한다. 저위험 정형 업무는 정확성과 보안을 확인하고 책임 소재를 점검한 뒤 자동화할 수 있다. 반 면 급여 거부나 제재처럼 시민의 권리에 직접 영향을 미치는 결정에서는 인간 담당자가 AI의 판단 근거와 불확 실성, 당사자의 사정을 검토하고 최종 결정에 책임을 져야 한다. 이때 판단 근거를 기록하고 시민의 이의제기 와 재심 결과를 데이터와 모델, 가치 기준의 재검토에 반영한다. 본 연구는 지식의 정당화, 권한과 책임의 배 분, 공공가치의 충돌을 함께 진단하고 위험에 비례한 협업 절차를 설계할 규범적 기준을 제시한다. 이 기준이 행정 현장에서 책무성과 협업의 효과성을 높이는지는 경험적 검증의 과제로 남는다.",
+     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003418901",
+     "doi": "",
+     "pdf": "",
+     "first_seen": "2026-12-30T11:52:47+09:00",
+     "is_new": true
+    },
+    {
+     "id": "kci:ART003419093",
+     "topic": "public-admin",
+     "origin": "KCI",
+     "title": "공공서비스 생산 기제로서의 자원봉사 연구: 머신러닝 기반 예측 및 분석",
+     "authors": [
+      "엄태호",
+      "홍기혜"
+     ],
+     "journal": "한국행정학보",
+     "date": "2026-12",
+     "abstract": "본 연구는 공공서비스 공동생산의 핵심 경로인 자원봉사의 참여 기제를 규명하고, 봉사 참여 촉진을 위한 이론 적･정책적 함의를 도출하는 데 목적이 있다. 이를 위해 합리적 선택이론과 행동경제학적 관점을 통합한 모형 을 설정하고, 고차원 변수(40개)와 대규모 표본(234,135명)을 바탕으로 머신러닝 알고리즘(Random Forest, XGBoost)을 활용하여 봉사 참여 행태를 예측･분석하였다. 주요 결과는 다음과 같다. 첫째, 예측 기여도 면에 서 행동경제학적 변수군이 합리적 선택이론 변수군보다 우세한 것으로 나타났다. 특히 나눔 의향 및 경험은 참 여와 미참여를 결정짓는 핵심 기제로 작용했으며, 참여의향의 높은 예측 기여도는 내재적 동기 설계의 중요성 을 시사한다. 반면 자원봉사 참여의 주요 요인으로 강조되어 온 가구소득이나 교육수준의 예측력은 제한적이 었다. 이는 자원봉사 행정이 기존의 관리･보상 중심 체계에서 벗어나, 시민의 내재적 동기를 자극하는 ‘촉진 자’ 기능에 집중해야 함을 보여준다. 둘째, 기부 강도 수준에 따른 보완 효과에서 대체 효과로의 변화, 연령별 역 U자형 궤적 등 비선형적 참여 분화 기제가 식별되었다. 이는 데이터 기반의 ‘표적화’ 전략을 통한 봉사 참여 체계 고도화의 필요성을 뒷받침한다. 셋째, 심리적 자본의 임계점 작동이 포착되었다. 이는 심리적 여유가 담 보될 때 비로소 봉사 참여가 발현됨을 의미하며, 이에 따라 자원봉사의 개념을 단순 희생에서 벗어나 일상의 만족이 사회적 가치로 환원되는 ‘생산적 여가’로 재개념화할 필요성을 제기한다.",
+     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003419093",
+     "doi": "",
+     "pdf": "",
+     "first_seen": "2026-12-30T11:52:47+09:00",
+     "is_new": true
+    },
+    {
+     "id": "kci:ART003419124",
+     "topic": "public-admin",
+     "origin": "KCI",
+     "title": "기술수준별 제조업 집중도가 인구이동에 미치는 영향: 세대별 비교를 중심으로",
+     "authors": [
+      "여양모",
+      "김석은"
+     ],
+     "journal": "한국행정학보",
+     "date": "2026-12",
+     "abstract": "본 연구는 첨단기술･고기술･중기술･저기술 제조업의 집중도가 청년층(19~34세), 중년층(35~59세), 고령층 (60~73세)의 지역 간 이동에 미치는 영향을 비교함으로써, 제조업의 기술수준에 따른 세대별 인구이동 양상의 차이를 규명하고자 하였다. 데이터는 2008년부터 2023년까지 세종시를 제외한 16개 광역자치단체의 패널자 료를 활용하였다. 분석 결과, 첨단기술 제조업의 집중은 비수도권에서 청년층 인구 유입을 유의하게 증가시키 는 반면, 중기술 제조업의 집중은 이를 감소시키는 것으로 나타났다. 또한 저기술 제조업 집중도와 청년층 전 입률 간 부(-)의 관계는 비수도권보다 수도권에서 더 강하게 나타났다. 중년층에서는 제조업 집중과 인구이동 간 유의미한 관계가 확인되지 않았다. 반면 고령층의 경우 비수도권에서 저기술 제조업의 집중이 인구 유입을 증가시키는 반면, 중기술 제조업의 집중은 이를 감소시키는 것으로 나타났다. 특히 저기술 제조업 집중도와 고 령층 인구 유입 간의 관계는 비수도권에서 정(+)의 방향으로, 수도권에서 부(-)의 방향으로 나타났다. 이러한 결과는 제조업의 기술수준에 따라 노동수요 구조와 세대별 인구이동 양상이 상이하게 나타남을 시사한다. 따 라서 지역 간 인구 불균형 완화와 지속가능한 지역발전을 위해서는 지역 산업구조와 기술수준을 고려한 차별 적 산업･인구정책이 필요하다.",
+     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003419124",
+     "doi": "",
+     "pdf": "",
+     "first_seen": "2026-12-30T11:52:47+09:00",
+     "is_new": true
+    },
+    {
+     "id": "kci:ART003419128",
+     "topic": "public-admin",
+     "origin": "KCI",
+     "title": "사적 행위자, 공적 기능: 한국 주요 기업 대관(對官) 기능의 공공 책임성 공백 진단",
+     "authors": [
+      "김지상"
+     ],
+     "journal": "한국행정학보",
+     "date": "2026-12",
+     "abstract": "인공지능･플랫폼 등 신산업과 공급망･경제안보 등 전략정책이 핵심 의제로 부상하면서 기업의 정보와 전문성 은 정책 형성의 주요 자원이 되고 있다. 본 연구는 공개 문서에 대한 질적 문서분석을 통해 이 영역의 주요 기 업이 수행하는 조직화된 정책 참여를 공공 책임성의 관점에서 검토하였다. 법령과 정부･국회의 공식 문서를 공공 책임성의 네 차원별 기준에 따라 검토하여 책임성 메커니즘의 제도화 범위를 판정하고 공백을 식별하였 으며, 기업･경제단체의 공식 자료와 채용공고를 통해 대관의 조직 기능과 참여･접촉 경로를 파악하였다. 분석 결과, 책임성 메커니즘의 제도화 범위는 법정 절차가 개시되거나 규율 대상 행위가 성립한 경우로 한정되었다. 가시성과 정당화는 모든 분석 대상 제도에서 부분적으로 보장되었으며, 책임성 포럼은 감사원 감사와 국회의 일부 관계에서, 제재･시정은 국회의 일부 관계와 청탁금지･이해충돌･공직윤리･감사원 감사 관련 절차에서 명 시적으로 보장되었다. 공식 절차 밖에서 이루어지는 직접 접촉에 기록･설명･검토를 요구하는 일반 절차는 확 인되지 않았으며, 경제단체의 공동 의견 제출에서도 개별 기업을 설명 의무자로 특정하기 어려웠다. 본 연구는 차원･제도･경로별 공백을 구체화함으로써 대관을 공공 책임성의 문제로 재구성한다.",
+     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003419128",
+     "doi": "",
+     "pdf": "",
+     "first_seen": "2026-12-30T11:52:47+09:00",
+     "is_new": true
+    },
+    {
+     "id": "kci:ART003419087",
+     "topic": "public-admin",
+     "origin": "KCI",
+     "title": "사회적 협동조합의 지속가능성에 관한 근거이론 연구: 협동 어린이집의 시민 성장과 공동체 유지 조건의 형성･재생산을 중심으로",
+     "authors": [
+      "이경민"
+     ],
+     "journal": "한국행정학보",
+     "date": "2026-12",
+     "abstract": "본 연구는 사회적 협동조합의 지속가능성이 어떠한 조건과 과정에서 형성되는지를 탐색한다. 기존 연구는 정 체성, 리더십, 조합원 교육, 신뢰 등 다양한 지속가능성 요인을 제시해 왔으나, 이들 요인이 실제 조직 운영 과 정에서 어떻게 형성되고 서로 연결되는지에 대한 과정적 설명은 충분하지 않았다. 이에 협동 어린이집 참여자 22명의 심층면담자료를 근거이론 방법으로 분석하였다. 분석 결과, 민주적 운영 과정에서 발생하는 갈등은 상 호이해를 통한 갈등 해소와 설명･설득･교육을 통한 갈등 해소라는 두 가지 전략을 통해 다루어졌다. 핵심범주 로는 조합원이 사적 개인에서 공동체적 개인을 거쳐 공적 시민으로 변화하는 ‘시민의 탄생’이 도출되었으며, 이 과정에서 민주 시민 역량, 구성원 간 신뢰, 가치와 원칙에 대한 이해와 확신이 형성되었다. 조직 수준에서는 가치의 공유와 운영 원칙의 재생산, 신뢰 관계의 재형성, 민주적 갈등 조정 방식의 관행화･학습이 구성원의 교 체 속에서 반복되면서 공동체 유지 조건이 형성･재생산되었다. 본 연구는 개인 수준에서는 조합원이 갈등을 함께 해결하며 시민으로 성장하고, 조직 수준에서는 새로운 구성원의 시민 성장을 뒷받침하는 공동체 유지 조 건이 형성･재생산되는 과정을 ‘시민 성장 이론’으로 제시한다. 이를 통해 사회적 협동조합의 지속가능성을 개 별 요인의 존재 여부나 조직의 단순한 생존보다, 사회적 가치의 실현을 뒷받침하는 조직 내부 조건이 지속적으 로 형성･재생산되는 과정으로 이해할 필요가 있음을 제안한다.",
+     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003419087",
+     "doi": "",
+     "pdf": "",
+     "first_seen": "2026-12-30T11:52:47+09:00",
+     "is_new": true
+    },
+    {
+     "id": "kci:ART003418894",
+     "topic": "public-admin",
+     "origin": "KCI",
+     "title": "외교･안보 부처의 정부 내 중개 역할 및 네트워크 구조 분석: 이재명 정부 초기 법령상 외교･안보 부처가 포함된 협업 체계를 중심으로",
+     "authors": [
+      "유기봉",
+      "권혁주"
+     ],
+     "journal": "한국행정학보",
+     "date": "2026-12",
+     "abstract": "본 연구는 이재명 정부 초기 외교･안보 부처가 포함된 법령상 정부 내 수평 네트워크의 구조적 특성과 부처별 중개 역할을 사회 연결망 분석을 통해 실증적으로 분석하였다. 이를 위해 2025년 12월 현재 시행 중인 5,565건 의 법령상 외교부, 통일부, 국방부, 국가보훈부, 국가정보원이 하나 이상 포함된 190개의 법령을 선별하고, 이 에 규정된 중앙행정기관 간 202개의 협업 체계를 분석 자료로 활용하여 55개 중 관찰된 49개 기관의 관계를 분 석하였다. 분석에는 전체･내향･외향 집중도, Louvain 군집 분석, 연결･매개 중심성 및 Gould & Fernandez (1989)의 중개자 유형을 활용하였다. 그 결과, 분석 대상 네트워크는 외향 집중도가 내향 집중도보다 높아 법령 상 협업 요청의 발신이 일부 기관에 집중된 반면 협업 요청의 수용은 다수 기관에 분산되어 있었다. 정책 기능 에 따라 4개 군집이 도출되었고, 전체 연결의 59.7%가 군집 간 연결로 나타나 기능적 분화와 상호 연계가 함께 확인되었다. 또한 개체 차원에서 외교･안보 부처는 전반적으로 협업 요청을 주도하는 경향을 보이는 가운데 국 방부와 외교부가 상대적으로 높은 연결･매개 중심성을 보였으며, 국가정보원은 외향 연결 중심성이 내향 연결 중심성의 두 배로 나타나는 ‘강한 협업 주도형’ 성향을 보였다. 중심성이 높은 부처에서 중개 활동의 규모가 크 고 복수 역할이 함께 나타났지만, 역할 구성은 부처별로 달라 중심성만으로 결정되지 않았다. 이는 중심성과 중 개자 유형이 기관의 구조적 위치와 관계적 역할을 설명하는 상호보완적 분석 차원임을 보여준다. 이러한 결과 는 이재명 정부 초기 외교･안보 부처가 참여한 법정 협업 체계가 기능적 분화와 기관 간 연결이 결합된 네트워 크형 거버넌스의 구조적 특성이 나타남을 보여준다. 본 연구는 비공개성이 높은 외교･안보 분야에서 공공 네트 워크 이론을 적용하고 법령 자료를 활용해 공식적･제도적 협업 네트워크를 분석하는 접근을 제시하며, 핵심 부 처의 조정 역할과 참여 기관의 의견 개진을 함께 고려해야 한다는 조건부 정책 함의를 제공한다.",
+     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003418894",
+     "doi": "",
+     "pdf": "",
+     "first_seen": "2026-12-30T11:52:47+09:00",
+     "is_new": true
+    },
+    {
+     "id": "kci:ART003418897",
+     "topic": "public-admin",
+     "origin": "KCI",
+     "title": "Whole‑of‑Government에서 Hole‑of‑Governance로: 기후 거버넌스의 개념적 탈결합",
+     "authors": [
+      "양화인"
+     ],
+     "journal": "한국행정학보",
+     "date": "2026-12",
+     "abstract": "이 연구는 Whole-of-Government를 표방한 통합적 기후 거버넌스가 Hole-of-Governance로 귀결되는 메커 니즘을 개념적 탈결합으로 규명하였다. 이를 위해 통합 처방이 충실하게 구현된 기후에너지환경부를 결정적 사 례로 삼아 ‘무탄소 전원’이라는 정책 범주를 통해 개념적 탈결합이 작동하는 과정을 분석하였다. 개념적 탈결합 은 이질적인 정책수단이 하나의 범주로 묶이면서 범주 전체의 성과는 확인되지만 개별 수단이 정책목표 달성에 얼마나 기여했는지는 식별되지 않는 범주–목표 간 단절이다. 분석 결과, ‘무탄소 전원’ 범주는 이질적 수단을 탄 소 무배출이라는 단일 속성으로 포섭하고 그 성과를 총량 지표로 공통 척도화하며 통합 이후에도 지속된 수단 간 갈등을 범주 내부의 배합 문제로 봉합하였다. 이 과정을 거쳐 감축 실적은 빠짐없이 집계되지만, 개별 발전 수단의 감축 기여와 비용･위험을 따져 어떤 수단을 활용할지 결정하는 문제는 독립적인 조정과 책임의 대상으 로 성립하지 못한다. 이 연구는 이러한 거버넌스 공백을 Hole-of-Governance로 개념화하였다. 정책적으로는 어떠한 정책 기조 아래에서도 통합 범주를 유지하면서 정책수단 선택의 책임성이 성립할 수 있도록, 범주의 경 계를 가시화하고 수단별 감축 기여를 식별하며 수단의 선택과 그 근거를 심의하는 절차적 설계를 제안한다.",
+     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003418897",
+     "doi": "",
+     "pdf": "",
+     "first_seen": "2026-12-30T11:52:47+09:00",
+     "is_new": true
+    },
+    {
+     "id": "kci:ART003418900",
+     "topic": "public-admin",
+     "origin": "KCI",
+     "title": "친환경자동차 충전 인프라 확대 과정의 민원구조 변화: 설치 관련 민원과 충전 방해행위 관련 민원을 중심으로",
+     "authors": [
+      "이서혜",
+      "정진이",
+      "김윤지"
+     ],
+     "journal": "한국행정학보",
+     "date": "2026-12",
+     "abstract": "국내 전기차 보급 확대에 따라 정부는 충전･주차 편의성 제고를 위한 정책을 시행중이며 ‘22년 과태료 부과 범 위 확대 및 충전방해 행위 단속 강화 등의 내용을 포함한 ｢친환경자동차법｣이 개정된 이후 관련 민원이 급증하 였다. 이에 본 연구는 ｢친환경자동차법｣ 개정･시행 이후 충전 관련 민원의 양적･구조적 변화를 규명하는 것을 목적으로 한다. 이를 위해 ‘21년~’26년의 민원 데이터를 활용하여 정책 개정･시행 시점의 민원 수준 및 추세에 대한 단기적 변화를 확인하고, 민원유형별 장기 추세를 분석하여 구조 변화를 검증하고자 한다. 분석 결과, ｢친 환경자동차법｣ 개정･시행 이후 증가 추세는 유의하게 변화하지 않았다. 하지만 장기적 변화 양상 확인을 위한 시계열 회귀모형 추정 결과 설치 및 충전 방해행위 관련 민원 모두 전체 분석기간 동안 통계적으로 유의한 증가 추세를 보였으며, 민원 유형 간 상대적 비중 변화 검증에서 충전 방해행위 민원의 비중이 시간의 경과에 따라 유 의하게 확대된 것으로 나타났다. 이를 토대로 본 연구는 ｢친환경자동차법｣의 정책적 의미를 확인하고 향후 실무 적, 정책적 개선 방안을 제시한다.",
+     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003418900",
+     "doi": "",
+     "pdf": "",
+     "first_seen": "2026-12-30T11:52:47+09:00",
+     "is_new": true
     },
     {
      "id": "oa:W4390664883",
@@ -25305,208 +25698,34 @@
      "pdf": "",
      "first_seen": "2026-09-29T11:08:12+09:00",
      "is_new": false
-    },
-    {
-     "id": "oa:W7204906906",
-     "topic": "public-admin",
-     "origin": "OpenAlex",
-     "title": "Why Some Critical Junctures Lead Nowhere: Exploring Dynamic and Static Policy Paths",
-     "authors": [
-      "Katrine Skagen"
-     ],
-     "journal": "Governance",
-     "date": "2026-08-31",
-     "abstract": "Some critical junctures fail to cause significant change in practice. Inspired by historical institutionalism, this article develops the concept of dynamic and static policy paths to explain why some critical junctures do not lead to change, while others do. Combining insights from policy process literature and policy implementation, it conceptualizes critical junctures through four elements: framing, targets, instruments, and actors/institutions. Based on two case studies, the article argues that the importance of framing and targets has been overexaggerated, and that a dynamic path will not occur unless there is also a significant change in instruments and actors/institutions. In Denmark, a climate policy agreement created a new policy direction for agriculture in which climate policy is a key component. In Norway, a climate policy agreement did not change the trajectory of sectoral policy and climate policy development has remained stagnant. Thus, differences in the critical junctures led to different policy paths.",
-     "url": "https://doi.org/10.1111/gove.70152",
-     "doi": "10.1111/gove.70152",
-     "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/gove.70152",
-     "first_seen": "2026-09-03T09:27:15+09:00",
-     "abstract_ko": "개요 일부 중요한 시점은 실제로 중요한 변화를 일으키지 못합니다. 역사적 제도주의에서 영감을 받은 이 글은 역동적이고 정적인 정책 경로의 개념을 발전시켜 왜 일부 중요한 시점은 변화로 이어지지 않는 반면 다른 시점에서는 변화하는지 설명합니다. 정책 프로세스 문헌과 정책 구현의 통찰력을 결합하여 프레임 설정, 대상, 도구, 행위자/기관이라는 네 가지 요소를 통해 중요한 시점을 개념화합니다. 두 가지 사례 연구를 바탕으로 이 기사에서는 프레이밍과 목표의 중요성이 지나치게 과장되었으며, 도구와 행위자/기관에도 큰 변화가 없으면 동적 경로가 발생하지 않을 것이라고 주장합니다. 덴마크에서는 기후 정책 협정을 통해 기후 정책이 핵심 요소인 농업에 대한 새로운 정책 방향을 제시했습니다. 노르웨이에서는 기후 정책 협정이 부문별 정책의 궤적을 바꾸지 않았으며 기후 정책 개발이 정체된 상태로 남아 있습니다. 따라서 중요한 시점의 차이는 정책 경로의 차이로 이어졌습니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7204766863",
-     "topic": "public-admin",
-     "origin": "OpenAlex",
-     "title": "From development performance to institutional trust in Vietnam: implications for policy legitimacy and citizen engagement",
-     "authors": [
-      "Quảng Lưu Văn",
-      "Nguyễn Anh Cường",
-      "Nguyen Duy Quynh",
-      "Dang Anh Dung"
-     ],
-     "journal": "Journal of Asian Public Policy",
-     "date": "2026-08-31",
-     "abstract": "This article examines how Vietnamese respondents’ lived experiences of development are associated with institutional trust and citizen engagement, and what these associations imply for policy legitimacy. Drawing on a 2026 survey and a 2024–2025 comparison survey, the study treats development not as a macroeconomic outcome alone but as a lived policy experience examined alongside respondents’ evaluations of governance and public services. Because the 2026 survey is a large, geographically concentrated non-probability survey collected through student-linked acquaintance networks, the findings are interpreted as theoretically informed associational patterns rather than nationally representative estimates, confirmed mechanisms or causal effects. The findings show that perceived development has a two-sided structure. Public service experience is positively associated with legitimacy-related trust, especially through evaluations of transparent fees, fair treatment, clear guidance and processing time. Development benefits do not retain a stable direct association with participation once political efficacy, governance quality and development strain are included. Item-level analysis further shows that the negative strain-participation association is concentrated in perceived widening inequality rather than cost-of-living pressure. The article contributes by showing that, within this sample, positive evaluations of development are more strongly linked with institutional trust when governance is experienced as inclusive, responsive, fair and reliable.",
-     "url": "https://doi.org/10.1080/17516234.2026.2724371",
-     "doi": "10.1080/17516234.2026.2724371",
-     "pdf": "",
-     "first_seen": "2026-09-02T09:22:53+09:00",
-     "abstract_ko": "이 기사에서는 베트남 응답자의 실제 개발 경험이 제도적 신뢰 및 시민 참여와 어떻게 연관되어 있는지, 그리고 이러한 연관성이 정책 정당성에 대해 무엇을 의미하는지 조사합니다. 2026년 설문조사와 2024~2025년 비교 설문조사를 바탕으로 이 연구에서는 개발을 거시경제적 결과만으로 다루지 않고 거버넌스 및 공공 서비스에 대한 응답자의 평가와 함께 검토된 실제 정책 경험으로 간주합니다. 2026년 조사는 학생 연계 지인 네트워크를 통해 수집된 대규모, 지리적으로 집중된 비확률 조사이기 때문에 결과는 국가 대표 추정치, 확인된 메커니즘 또는 인과 효과보다는 이론적으로 정보화된 연관 패턴으로 해석됩니다. 연구 결과는 인지된 발달이 양면 구조를 가지고 있음을 보여줍니다. 공공 서비스 경험은 특히 투명한 수수료, 공정한 대우, 명확한 지침 및 처리 시간에 대한 평가를 통해 정당성과 관련된 신뢰와 긍정적인 연관이 있습니다. 일단 정치적 효능, 거버넌스 품질 및 개발 부담이 포함되면 개발 혜택은 참여와 안정적이고 직접적인 연관성을 유지하지 않습니다. 항목 수준 분석에서는 부정적인 긴장-참여 연관성이 생활비 압박보다는 불평등 확대 인식에 집중되어 있음을 추가로 보여줍니다. 이 기사는 이 표본 내에서 개발에 대한 긍정적인 평가가 정부가 시행될 때 제도적 신뢰와 더 강력하게 연결되어 있음을 보여줌으로써 기여합니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7204774218",
-     "topic": "public-admin",
-     "origin": "OpenAlex",
-     "title": "Innovating public service delivery in Germany: What drives digital transformation at the local level?",
-     "authors": [
-      "Liz Marla Wehmeier",
-      "Philipp Gräfe"
-     ],
-     "journal": "International Review of Administrative Sciences",
-     "date": "2026-08-31",
-     "abstract": "Digital transformation is widely seen as a key dimension of public sector innovation, expected to reshape and improve service delivery. Yet, empirical developments often fall short of these expectations, particularly in local and decentralised public administrations. We employ a mixed methods design to investigate the state of digitalisation and implementation dynamics in selected areas of German public administration and to identify key drivers shaping substantive digital transformation. Specifically, we employ qualitative interview data (n = 64) and quantitative survey data (n = 1751) from three digitally mature administrative domains: vehicle registration; building permitting; and tax administration. The findings show that despite high ambitions, digital transformation remains fragmented, with persistent deficits such as the parallelism of paper-based and digital procedures and limited back-office digitalisation. Internal drivers, such as leadership, dedicated personnel and employee involvement, prove crucial for achieving substantive digital transformation. Points to practitioners This study highlights the central role of internal drivers in shaping meaningful public sector digitalisation. Local administrators should: ‐ prioritise back-office digitalisation; ‐ establish dedicated organisational structures for digitalisation within departments, such as a digitalisation unit; and ‐ actively involve staff through training and change management initiatives.",
-     "url": "https://doi.org/10.1177/00208523261483171",
-     "doi": "10.1177/00208523261483171",
-     "pdf": "",
-     "first_seen": "2026-09-02T09:22:53+09:00",
-     "abstract_ko": "디지털 혁신은 공공 부문 혁신의 핵심 차원으로 널리 알려져 있으며, 서비스 제공을 재구성하고 개선할 것으로 예상됩니다. 그러나 경험적 발전은 특히 지방 및 분산형 공공 행정에서 이러한 기대에 미치지 못하는 경우가 많습니다. 우리는 독일 공공 행정의 일부 영역에서 디지털화 상태와 구현 역학을 조사하고 실질적인 디지털 혁신을 형성하는 주요 동인을 식별하기 위해 혼합 방법 설계를 사용합니다. 구체적으로, 우리는 디지털적으로 성숙한 세 가지 행정 영역인 차량 등록; 건물 허가; 그리고 세무행정. 연구 결과에 따르면 높은 야망에도 불구하고 디지털 혁신은 종이 기반 절차와 디지털 절차의 병렬성 및 제한된 백오피스 디지털화와 같은 지속적인 결함으로 인해 여전히 단편화되어 있는 것으로 나타났습니다. 리더십, 전담 인력, 직원 참여와 같은 내부 동인은 실질적인 디지털 혁신을 달성하는 데 매우 중요합니다. 실무자에 대한 요점 이 연구는 의미 있는 공공 부문 디지털화를 형성하는 데 있어 내부 동인의 중심 역할을 강조합니다. 지역 관리자는 다음을 수행해야 합니다. ‐ 백오피스 디지털화의 우선순위를 정합니다. - 디지털화 단위와 같이 부서 내에서 디지털화를 위한 전담 조직 구조를 확립합니다. ‐ 교육 및 변화 관리 계획을 통해 직원을 적극적으로 참여시킵니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7204785614",
-     "topic": "public-admin",
-     "origin": "OpenAlex",
-     "title": "Serving the Public as Civil Servants or Citizens? Public Employees’ Exposure to Public Participation, Job Satisfaction, and Volunteering",
-     "authors": [
-      "Tipeng Chen"
-     ],
-     "journal": "Review of Public Personnel Administration",
-     "date": "2026-08-31",
-     "abstract": "Public employees serve the public interest through their work and extend this commitment through volunteerism. However, it remains unclear what motivates them to volunteer when professional roles already fulfill intrinsic prosocial motivations. Drawing on theories from multiple life domains and public service motivation, this study examines how public sector workplace experiences, specifically exposure to public participation and job satisfaction, are associated with volunteering behavior. Using cross-sectional, nationally representative survey data from U.S. local government managers, this study finds that the relationships vary by individuals’ prior volunteering status. Among non-volunteers, higher levels of public participation exposure and job satisfaction are both associated with a greater probability of initiating volunteering. Among current volunteers, lower levels are associated with greater time devoted to volunteering, whereas higher levels are linked to volunteering across a wider range of domains. Job satisfaction negatively moderates the relationship between public participation exposure and volunteering intensity. This study extends conventional understanding of public employee volunteering beyond public service motivation and sector differences by demonstrating a contingent work–volunteerism association, offering practical insights into managing workplace experiences to sustain public service both within and beyond organizational boundaries.",
-     "url": "https://doi.org/10.1177/0734371x261481363",
-     "doi": "10.1177/0734371x261481363",
-     "pdf": "https://journals.sagepub.com/doi/pdf/10.1177/0734371X261481363?download=true",
-     "first_seen": "2026-09-02T09:22:53+09:00",
-     "abstract_ko": "공무원은 자신의 업무를 통해 공익에 봉사하고 자원봉사를 통해 이러한 헌신을 확장합니다. 그러나 전문적인 역할이 이미 본질적인 친사회적 동기를 충족하고 있는데, 무엇이 그들이 자원봉사를 하도록 동기를 부여하는지는 불분명합니다. 다양한 삶의 영역과 공공 서비스 동기에 대한 이론을 바탕으로 이 연구는 공공 부문의 직장 경험, 특히 대중 참여 및 직업 만족도가 자원 봉사 행동과 어떻게 연관되어 있는지 조사합니다. 미국 지방 정부 관리자의 전국 대표 설문 조사 데이터를 사용하여 이 연구에서는 개인의 이전 자원 봉사 상태에 따라 관계가 다양하다는 사실을 발견했습니다. 비자원봉사자의 경우 대중 참여 노출 수준과 직업 만족도가 높을수록 자원봉사를 시작할 확률이 높아집니다. 현재 자원봉사자 중에서 낮은 수준은 자원봉사에 더 많은 시간을 할애하는 것과 관련이 있는 반면, 높은 수준은 더 넓은 범위의 영역에 걸친 자원봉사와 관련이 있습니다. 직업 만족도는 대중 참여 노출과 자원 봉사 강도 사이의 관계를 부정적으로 조절합니다. 본 연구는 임시근로-자원봉사 연관성을 입증함으로써 공무원 자원봉사에 대한 기존의 이해를 공공 서비스 동기와 부문 차이를 넘어 확장하고, 조직 경계 내외에서 공공 서비스를 유지하기 위한 직장 경험 관리에 대한 실질적인 통찰력을 제공합니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7204786603",
-     "topic": "public-admin",
-     "origin": "OpenAlex",
-     "title": "Implementation strategy of local government in Party-State governance: a case study of E-government in Vietnam",
-     "authors": [
-      "Hung Dao"
-     ],
-     "journal": "Journal of Asian Public Policy",
-     "date": "2026-08-31",
-     "abstract": "This study examines how local governments in Vietnam adopt different implementation strategies for e-government policy under the Party-State governance model. While policy implementation is inherently complex, the dual leadership of the Provincial Party Secretary and the Chairman of the Provincial People’s Committee critically shapes how policies are interpreted and enacted at the local level. The political sensitivity and novelty of e-government initiatives provide a unique context to observe how local cadres adjust implementation strategies based on policy quality and political consensus. Using a qualitative comparative case study of three provinces – Hue, Dak Lak, and Ben Tre – this research analyses distinct implementation trajectories shaped by cadre leadership and institutional interactions. The findings reveal that local political cadres serve as pivotal intermediaries, strategically interpreting national directives and adapting them to local conditions. The study introduces a dynamic relationship between policy ambiguity and political consensus, identifying four emergent implementation types: Symbolic, Self-Directed, Disjointed, and Sustainable Implementation. These insights advance understanding of subnational political dynamics in Party-State systems and emphasize the role of political consensus shaped by dual local leadership. The study also contributes to public policy literature by proposing the Ambiguity–Consensus Matrix, a novel framework for analysing implementation processes in one-party states.",
-     "url": "https://doi.org/10.1080/17516234.2026.2726887",
-     "doi": "10.1080/17516234.2026.2726887",
-     "pdf": "",
-     "first_seen": "2026-09-02T09:22:53+09:00",
-     "abstract_ko": "본 연구에서는 베트남 지방정부가 당-국가 거버넌스 모델에 따라 전자정부 정책에 대해 다양한 실행 전략을 채택하는 방법을 조사합니다. 정책 시행은 본질적으로 복잡하지만, 도당 비서와 도인민위원회 위원장의 이중 지도력은 지역 차원에서 정책을 해석하고 제정하는 방식을 결정적으로 결정합니다. 전자정부 이니셔티브의 정치적 민감성과 참신함은 지역 간부들이 정책 품질과 정치적 합의에 따라 구현 전략을 어떻게 조정하는지 관찰할 수 있는 독특한 맥락을 제공합니다. 이 연구는 후에(Hue), 닥락(Dak Lak), 벤째(Ben Tre) 3개 지역에 대한 질적 비교 사례 연구를 사용하여 간부 리더십과 기관 상호 작용에 의해 형성된 뚜렷한 구현 궤적을 분석합니다. 연구 결과에 따르면 지역 정치 간부들은 국가 지침을 전략적으로 해석하고 이를 지역 상황에 맞게 조정하는 중추적인 중개자 역할을 하는 것으로 나타났습니다. 이 연구는 정책 모호성과 정치적 합의 사이의 역동적인 관계를 소개하고 상징적, 자기 주도적, 단절적, 지속 가능한 구현이라는 네 가지 새로운 구현 유형을 식별합니다. 이러한 통찰력은 당-국가 시스템의 하위 국가적 정치 역학에 대한 이해를 높이고 이중 지역 리더십에 의해 형성된 정치적 합의의 역할을 강조합니다. 이 연구는 또한 구현 분석을 위한 새로운 프레임워크인 모호성-합의 매트릭스를 제안함으로써 공공 정책 문헌에 기여합니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7204796686",
-     "topic": "public-admin",
-     "origin": "OpenAlex",
-     "title": "Corruption and Uneven Development: Why Anti‐Corruption Fails in the EU 's Most Vulnerable Regions",
-     "authors": [
-      "Ina Kubbe",
-      "Stoyan Panov",
-      "Wisnu Setiadi Nugroho",
-      "Fatih Kırşanlı"
-     ],
-     "journal": "Regulation & Governance",
-     "date": "2026-08-31",
-     "abstract": "This article challenges the assumption that legal harmonization within the European Union ensures effective anti‐corruption governance. Despite EU‐compliant frameworks, institutional integrity remains highly uneven across subnational territories. We introduce the Regional Integrity Framework (RIF), a diagnostic approach that integrates citizen perceptions, procurement indicators, and enforcement activation measures to capture regional integrity performance. The analysis suggests that formal convergence can conceal functional divergence, as peripheral regions often exhibit weaker administrative capacity, limited oversight, and uneven institutional activation. A mixed‐methods application that combines panel analysis with an illustrative comparison of Sofia and Vidin, Bulgaria, demonstrates how the RIF can diagnose territorial integrity gaps within a shared legal framework. Conceptually, the study reframes anti‐corruption as a territorially embedded problem of institutional activation; methodologically, it offers a transferable framework for identifying enforcement asymmetries and governance disparities in multi‐level systems.",
-     "url": "https://doi.org/10.1111/rego.70199",
-     "doi": "10.1111/rego.70199",
-     "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/rego.70199",
-     "first_seen": "2026-09-02T09:22:53+09:00",
-     "abstract_ko": "개요 이 기사는 유럽 연합 내 법적 조화가 효과적인 반부패 거버넌스를 보장한다는 가정에 이의를 제기합니다. EU를 준수하는 프레임워크에도 불구하고 제도적 완전성은 하위 국가 영토 전반에 걸쳐 매우 불평등한 상태로 남아 있습니다. 지역 청렴 성과를 파악하기 위해 시민 인식, 조달 지표, 집행 활성화 조치를 통합하는 진단 접근 방식인 지역 청렴 프레임워크(RIF)를 소개합니다. 분석에 따르면 공식적인 수렴은 기능적 차이를 은폐할 수 있습니다. 주변 지역은 종종 행정 역량이 약하고 감독이 제한되며 제도적 활성화가 고르지 않기 때문입니다. 패널 분석과 불가리아 소피아 및 비딘의 예시적 비교를 결합한 혼합 방법 응용 프로그램은 RIF가 공유된 법적 프레임워크 내에서 영토 무결성 격차를 어떻게 진단할 수 있는지 보여줍니다. 개념적으로, 이 연구는 반부패를 제도적 활성화의 영역에 내재된 문제로 재구성합니다. 방법론적으로 이는 다단계 시스템의 집행 비대칭성과 거버넌스 불균형을 식별하기 위한 이전 가능한 프레임워크를 제공합니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7204797071",
-     "topic": "public-admin",
-     "origin": "OpenAlex",
-     "title": "Advancing the Sustainability Development Goals Through Workforce Professionalization in Public Procurement: The Case of Lebanon",
-     "authors": [
-      "Imane Hijal‐Moghrabi"
-     ],
-     "journal": "Review of Public Personnel Administration",
-     "date": "2026-08-31",
-     "abstract": "A capable public sector workforce is essential for sustainable development. In public procurement, the ability of procurement reform to support Sustainable Development Goals depends on a workforce with the competencies and professional standing needed to translate reform into administrative practice. Drawing on Institutional Theory and strategic PHRM, this study examines how workforce professionalization in public procurement is being constructed and institutionalized in Lebanon under Public Procurement Law No. 244 of 2021. Using a document-based qualitative case study, the study analyzes legal documents, technical reports, competency frameworks, and training materials produced between 2020 and 2025. The findings show that workforce professionalization in public procurement advanced through competency frameworks, certification initiatives, and professional training systems. However, workforce professionalization remains unevenly embedded across the civil service system. The study contributes to strategic public HRM and procurement governance scholarship and offers insight into workforce professionalization in governance-constrained settings in the Global South.",
-     "url": "https://doi.org/10.1177/0734371x261478777",
-     "doi": "10.1177/0734371x261478777",
-     "pdf": "",
-     "first_seen": "2026-09-02T09:22:53+09:00",
-     "abstract_ko": "유능한 공공 부문 인력은 지속 가능한 개발에 필수적입니다. 공공 조달에서 지속 가능한 개발 목표를 지원하기 위한 조달 개혁 능력은 개혁을 행정 실무로 전환하는 데 필요한 역량과 전문적 입지를 갖춘 인력에 달려 있습니다. 제도 이론과 전략적 PHRM을 바탕으로 이 연구는 2021년 공공조달법 제244호에 따라 레바논에서 공공조달 인력 전문화가 어떻게 구축되고 제도화되고 있는지 조사합니다. 문서 기반 질적 사례 연구를 사용하여 이 연구는 2020년에서 2025년 사이에 생성된 법률 문서, 기술 보고서, 역량 프레임워크 및 교육 자료를 분석합니다. 연구 결과에 따르면 공공조달 인력 전문화가 역량을 통해 발전한 것으로 나타났습니다. 프레임워크, 인증 이니셔티브 및 전문 교육 시스템. 그러나 인력 전문화는 공무원 시스템 전반에 걸쳐 고르지 않게 포함되어 있습니다. 이 연구는 전략적 공공 HRM 및 조달 거버넌스 장학금에 기여하고 남반구의 거버넌스가 제한된 환경에서 인력 전문화에 대한 통찰력을 제공합니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7204824075",
-     "topic": "public-admin",
-     "origin": "OpenAlex",
-     "title": "Getting Bullied in the Nonprofit Sector: The Dark Side of Public Service Motivation and Political Behavior",
-     "authors": [
-      "Geoff Plimmer",
-      "Alina Haider",
-      "Kamal Badar",
-      "Alyssa Zhou"
-     ],
-     "journal": "Nonprofit and Voluntary Sector Quarterly",
-     "date": "2026-08-31",
-     "abstract": "Bullying is harmful and prominent in nonprofit organizations (NPOs), yet it remains understudied. This article investigates how public service motivation (PSM), which is trait-like, prosocial and vital to NPOs, may counterintuitively expose NPO workers to being bullied. Notwithstanding PSM’s many benefits, recent studies have identified a dark side of PSM that potentially may attract bullying from coworkers. This survey-based study in the New Zealand nonprofit sector (N = 880) draws on social exchange theory and conservation of resources theory to examine the relationship between PSM and being bullied, the role of political behavior as a mediator, and constructive leadership as a moderator. Findings support all hypothesized relationships, except one. The article concludes with theoretical implications and practical recommendations to address challenges stemming from the dark side of PSM as well as to curb bullying in NPOs.",
-     "url": "https://doi.org/10.1177/08997640261477647",
-     "doi": "10.1177/08997640261477647",
-     "pdf": "https://doi.org/10.1177/08997640261477647",
-     "first_seen": "2026-09-02T09:22:53+09:00",
-     "abstract_ko": "괴롭힘은 비영리 단체(NPO)에서 해롭고 두드러지지만 여전히 연구가 부족합니다. 이 기사에서는 특성과 유사하고 친사회적이며 NPO에 필수적인 공공 서비스 동기(PSM)가 어떻게 NPO 직원을 괴롭힘에 노출시킬 수 있는지 조사합니다. PSM의 많은 이점에도 불구하고, 최근 연구에서는 잠재적으로 동료로부터 괴롭힘을 당할 수 있는 PSM의 어두운 면을 확인했습니다. 뉴질랜드 비영리 부문(N = 880)을 대상으로 한 이 설문 조사 기반 연구는 사회적 교환 이론과 자원 보존 이론을 바탕으로 PSM과 괴롭힘 사이의 관계, 중재자로서의 정치적 행동의 역할, 중재자로서의 건설적 리더십을 조사합니다. 연구 결과는 하나를 제외한 모든 가설 관계를 뒷받침합니다. 이 기사는 PSM의 어두운 측면에서 비롯된 문제를 해결하고 NPO의 괴롭힘을 억제하기 위한 이론적 의미와 실제 권장 사항으로 마무리됩니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7204851191",
-     "topic": "public-admin",
-     "origin": "OpenAlex",
-     "title": "Research funding and academic careers: stage-contingent effects of the National Natural Science Foundation of China",
-     "authors": [
-      "Xiaojie Fan",
-      "Hanyu Qin"
-     ],
-     "journal": "Journal of Asian Public Policy",
-     "date": "2026-08-31",
-     "abstract": "Public research funding is a central policy instrument shaping academic performance, evaluation, and career progression, yet evidence on how it affects careers across career stages remains limited, particularly in higher education systems shaped by policy priorities. Using longitudinal grant-level data from a Chinese “Double First-Class” university (2005–2019), this study examines stage-contingent effects of National Natural Science Foundation of China (NSFC) funding. Career stages are operationalized via policy-relevant age thresholds at grant acquisition: early, developmental, and mature career. Instrumental-variable estimates show that funding effects vary across the functional, mobility, and inclusion dimensions of academic careers. In the early career stage, funding primarily builds capacity and accelerates entry into the academic system. In the developmental stage, it increasingly reallocates resources and structures differentiation among academics. In the mature stage, its role increasingly shifts from productivity gains toward symbolic recognition. By identifying these heterogeneous effects, the study shows that public research funding functions as a career-stage-contingent governance instrument. The findings carry implications for designing stage-sensitive funding policies in research-intensive universities where grant success, evaluation, and career advancement are tightly coupled.",
-     "url": "https://doi.org/10.1080/17516234.2026.2723283",
-     "doi": "10.1080/17516234.2026.2723283",
-     "pdf": "",
-     "first_seen": "2026-09-02T09:22:53+09:00",
-     "abstract_ko": "공공 연구 기금은 학업 성과, 평가, 경력 발전을 형성하는 핵심 정책 도구이지만, 그것이 경력 단계 전반에 걸쳐 경력에 어떻게 영향을 미치는지에 대한 증거는 여전히 제한적입니다. 특히 정책 우선순위에 따라 형성된 고등 교육 시스템에서는 더욱 그렇습니다. 이 연구는 중국의 \"이중 일류\" 대학(2005~2019)의 종단적 보조금 수준 데이터를 사용하여 중국 국립자연과학재단(NSFC) 기금의 단계적 영향을 조사합니다. 경력 단계는 보조금 획득 시 정책 관련 연령 기준(초기, 발달 및 성숙한 경력)을 통해 운영화됩니다. 도구변수 추정에 따르면 자금 지원 효과는 학업 경력의 기능, 이동성 및 포용 차원에 따라 다양합니다. 초기 경력 단계에서 자금 조달은 주로 역량을 구축하고 학업 시스템으로의 진입을 가속화합니다. 발전 단계에서는 점점 더 학계 간의 자원과 구조 차별화가 재분배됩니다. 성숙 단계에서는 그 역할이 생산성 향상에서 상징적 인식으로 점점 더 이동합니다. 이러한 이질적인 효과를 식별함으로써 연구는 공공 연구 자금 지원이 경력 단계에 따른 거버넌스 도구로 기능한다는 것을 보여줍니다. 연구 결과는 보조금 성공, 평가 및 경력 발전이 밀접하게 결합되어 있는 연구 중심 대학의 단계별 자금 지원 정책 설계에 대한 의미를 담고 있습니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7204856466",
-     "topic": "public-admin",
-     "origin": "OpenAlex",
-     "title": "Affective Practices and Poverty in Family Life: An Analysis of Parental Narratives in Times of Austerity",
-     "authors": [
-      "Ella Sihvonen",
-      "Katja Repo",
-      "Mia Tammelin"
-     ],
-     "journal": "Social Policy and Administration",
-     "date": "2026-08-31",
-     "abstract": "This article examines how parents living in poverty in Finland describe their daily family life. Drawing on affect theory and Wetherell's concept of affective practices, the study explores how emotions are enacted, circulated and embedded in daily routines of care, survival and encounters with welfare institutions. The data consist of 38 written narratives provided by parents experiencing financial hardship. The article asks: What kinds of affective practices do parents develop, and how do these affects connect to their agency under conditions of structural constraint? Reflexive thematic analysis identifies three interrelated affective formations: embodied endurance, affective resistance and the temporal horizon of hope and despair. Endurance manifests as a bodily and relational effort to sustain life in conditions of scarcity, wherein exhaustion intertwines with care and responsibility. Resistance emerges through emotions such as anger and moral justification, revealing friction with institutional power and policy control. Finally, hope and despair form an ambivalent temporal field in which parents imagine the future amid ongoing uncertainty. By tracing these affective practices, the article shows how poverty is lived not only as material deprivation but also as an affective labour that both constrains and sustains agency. The analysis demonstrates that austerity reshapes affective conditions as well as material resources, illustrating why social policy must attend to the emotional and relational consequences of welfare state restructuring.",
-     "url": "https://doi.org/10.1111/spol.70105",
-     "doi": "10.1111/spol.70105",
-     "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/spol.70105",
-     "first_seen": "2026-09-02T09:22:53+09:00",
-     "abstract_ko": "개요 이 기사에서는 핀란드에서 빈곤 속에 살고 있는 부모가 일상적인 가족 생활을 어떻게 설명하는지 조사합니다. 정서 이론과 Wetherell의 정서 실천 개념을 바탕으로 이 연구는 일상적인 돌봄, 생존 및 복지 기관과의 만남에서 감정이 어떻게 제정되고, 순환되고, 내재되는지 탐구합니다. 데이터는 경제적 어려움을 겪고 있는 부모들이 제공한 38개의 서술문으로 구성되어 있습니다. 기사에서는 다음과 같이 질문합니다. 부모는 어떤 종류의 정서적 실천을 개발하며, 이러한 영향은 구조적 제약 조건 하에서 그들의 주체와 어떻게 연결됩니까? 성찰적 주제별 분석은 구체화된 지구력, 정서적 저항, 희망과 절망의 시간적 지평이라는 세 가지 상호 연관된 정서적 형성을 식별합니다. 지구력은 결핍된 상황에서 생명을 유지하려는 신체적, 관계적 노력으로 나타나며, 피로는 배려와 책임감과 얽혀 있습니다. 저항은 분노, 도덕적 정당화와 같은 감정을 통해 나타나며 제도적 권력 및 정책 통제와의 마찰을 드러냅니다. 마지막으로, 희망과 절망은 부모가 지속적인 불확실성 속에서 미래를 상상하는 양면적인 시간적 장을 형성합니다. 이러한 정서적 실천을 추적함으로써 이 기사는 빈곤이 어떻게 물질적 결핍뿐만 아니라 주체를 제약하고 유지하는 정서적 노동으로도 살아가는지를 보여줍니다. 분석은 긴축이 물질적 자원뿐만 아니라 감정적 조건을 재형성하고 사회 정책이 왜 주의를 기울여야 하는지를 보여줍니다.",
-     "is_new": false
     }
    ]
   },
   {
    "key": "methodology",
    "name": "사회과학방법론",
-   "count": 645,
-   "new_count": 3,
+   "count": 644,
+   "new_count": 4,
    "papers": [
+    {
+     "id": "oa:W7254918470",
+     "topic": "methodology",
+     "origin": "OpenAlex",
+     "title": "Operational Implications of Target Information Function Specification in Multistage Test Assembly",
+     "authors": [
+      "Çağla Alpayar",
+      "Celal Deha Doğan"
+     ],
+     "journal": "Applied Psychological Measurement",
+     "date": "2026-12-28",
+     "abstract": "This study compared the measurement precision obtained from relative and mixed target-based approaches to multistage test assembly. In the mixed target-based approach, information levels derived from relative maximin solutions were used as condition-specific absolute targets in a subsequent minimax assembly step. The simulation crossed two assembly approaches, two test lengths (24 and 36 items), two MST designs (1–3 and 1-3-3), and two item pool conditions. Measurement precision was evaluated across 100 replications using RMSE, MAE, mean SE, and conditional RMSE under normal and uniform ability distributions. Increasing test length reduced RMSE, MAE, and SE in all conditions, while the 1-3-3 design produced slightly lower RMSE than the 1–3 design. The easier item pool produced higher RMSE and MAE. The mixed target-based approach yielded lower RMSE than the relative approach in all eight combinations of test length, MST design, and item pool under both ability distributions. However, the differences were small and varied across conditions. The advantage of the mixed target-based approach was greater for shorter tests, under the easier item pool, and at lower ability levels, whereas the relative approach yielded slightly lower conditional RMSE in some upper-middle ability regions. These findings indicate that using pool-informed absolute targets may provide modest improvements in measurement precision, but the gain depends on test design, item pool characteristics, and ability level.",
+     "url": "https://doi.org/10.1177/01466216261519394",
+     "doi": "10.1177/01466216261519394",
+     "pdf": "",
+     "first_seen": "2026-12-30T11:52:47+09:00",
+     "abstract_ko": "이 연구에서는 다단계 테스트 조립에 대한 상대 및 혼합 대상 기반 접근 방식에서 얻은 측정 정밀도를 비교했습니다. 혼합 목표 기반 접근 방식에서는 상대 최대값 솔루션에서 파생된 정보 수준이 후속 최소값 조립 단계에서 조건별 절대 목표로 사용되었습니다. 시뮬레이션은 두 가지 어셈블리 접근 방식, 두 가지 테스트 길이(24 및 36개 항목), 두 가지 MST 설계(1-3 및 1-3-3), 두 가지 항목 풀 조건을 교차했습니다. 측정 정밀도는 정규 및 균일 능력 분포 하에서 RMSE, MAE, 평균 SE 및 조건부 RMSE를 사용하여 100회 반복에 걸쳐 평가되었습니다. 테스트 기간을 늘리면 모든 조건에서 RMSE, MAE 및 SE가 감소한 반면, 1-3-3 설계는 1-3 설계보다 약간 낮은 RMSE를 생성했습니다. 더 쉬운 항목 풀은 더 높은 RMSE 및 MAE를 생성했습니다. 혼합 목표 기반 접근 방식은 두 가지 능력 분포에서 테스트 기간, MST 설계 및 항목 풀의 8가지 조합 모두에서 상대 접근 방식보다 낮은 RMSE를 산출했습니다. 그러나 그 차이는 작았고 조건에 따라 다양했습니다. 혼합 목표 기반 접근 방식의 장점은 더 짧은 테스트, 더 쉬운 항목 풀 및 낮은 능력 수준에서 더 큰 반면, 상대적 접근 방식은 일부 상위 중간 능력 영역에서 약간 더 낮은 조건부 RMSE를 산출했습니다. 이러한 결과는 풀 정보 절대 목표를 사용하면 측정 정확도가 어느 정도 향상될 수 있지만 그 이득은 테스트 설계, 항목 풀 특성 및 능력에 따라 달라짐을 나타냅니다.",
+     "is_new": true
+    },
     {
      "id": "oa:W7254850010",
      "topic": "methodology",
@@ -25520,11 +25739,12 @@
      ],
      "journal": "Psychometrika",
      "date": "2026-12-28",
-     "abstract": "",
+     "abstract": "Large-scale assessments (LSA) provide comprehensive and credible data to evaluate students' knowledge. In LSA, latent regression is used to integrate students' background information to ensure the scores are accurate and relevant to inform policy decisions. Traditional latent regression (LR) methods use a list of principal components (PCs) that explain majority of the predictors variables to reduce their dimensionality and multicollinearity. However, there is no one-size-fits-all approach that can effectively guide the selection of PCs. We propose an innovative factor-augmented regularized LR (FARLR) to address the issue and provide interpretable results. The primary idea of FARLR is to incorporate both common factors and idiosyncratic components in the latent regression and use regularization to select significant idiosyncratic components. The simulation results show that FARLR provides reduced bias and root mean squared error (RMSE) of the subgroup statistics estimates compared to the status quo PC-based latent regression currently implemented in the Dire R package. The feasibility of FARLR is also demonstrated through a real-data example using the TIMSS data. Overall, FARLR offers a flexible and scalable approach for analyzing complex assessment data.",
      "url": "https://doi.org/10.1017/psy.2026.10169",
      "doi": "10.1017/psy.2026.10169",
-     "pdf": "https://doi.org/10.1017/psy.2026.10169",
+     "pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/CBC130138C03858A162DDCDAFC275249/S0033312326101690a.pdf/div-class-title-use-factor-augmented-regularized-latent-regression-to-analyze-complex-large-scale-assessment-div.pdf",
      "first_seen": "2026-12-29T13:18:38+09:00",
+     "abstract_ko": "대규모 평가(LSA)는 학생들의 지식을 평가하기 위한 포괄적이고 신뢰할 수 있는 데이터를 제공합니다. LSA에서는 잠재 회귀를 사용하여 학생의 배경 정보를 통합하여 점수가 정확하고 정책 결정에 도움이 되도록 합니다. 기존의 잠재 회귀(LR) 방법은 대부분의 예측 변수를 설명하는 주성분(PC) 목록을 사용하여 차원성과 다중 공선성을 줄입니다. 그러나 PC 선택을 효과적으로 안내할 수 있는 일률적인 접근 방식은 없습니다. 우리는 이 문제를 해결하고 해석 가능한 결과를 제공하기 위해 혁신적인 요인 증강 정규화 LR(FARLR)을 제안합니다. FARLR의 기본 아이디어는 잠재 회귀 분석에 공통 요인과 특이한 구성 요소를 모두 통합하고 정규화를 사용하여 중요한 특이한 구성 요소를 선택하는 것입니다. 시뮬레이션 결과는 FARLR이 현재 Dire R 패키지에 구현된 현상 유지 PC 기반 잠재 회귀와 비교하여 하위 그룹 통계 추정치의 감소된 편향 및 RMSE(평균 제곱근 오차)를 제공한다는 것을 보여줍니다. FARLR의 타당성은 TIMSS 데이터를 사용한 실제 데이터 예를 통해서도 입증됩니다. 전반적으로 FARLR은 복잡한 평가 데이터를 분석하기 위한 유연하고 확장 가능한 접근 방식을 제공합니다.",
      "is_new": true
     },
     {
@@ -26746,7 +26966,7 @@
      ],
      "journal": "Psychometrika",
      "date": "2026-12-10",
-     "abstract": "Bollen and Bianconcini review the history of the Autoregressive Latent Trajectory (ALT) Model-its initial specification as well as alternative forms or extensions that were proposed along the way. Importantly, Bollen and Bianconcini discuss the challenges with the use of ALT Downloaded from https://www.cambridge.org/core.",
+     "abstract": "Bollen and Bianconcini review the history of the autoregressive latent trajectory (ALT) model-its initial specification as well as alternative forms or extensions that were proposed along the way. Importantly, Bollen and Bianconcini discuss the challenges with the use of ALT models as well as misunderstandings with respect to interpretation of model parameters. The ALT model was one of the first proposed models to estimate dynamic (lagged) effects and model individual differences in the change trajectories simultaneously, and certain aspects of ALT models are evident in the more recently proposed models to account for individual changes and model dynamic effects. We discuss the state of developmental methodology at the time of its development, some remaining challenges with its use, and the current state of developmental research methods for panel data.",
      "url": "https://doi.org/10.1017/psy.2026.10162",
      "doi": "10.1017/psy.2026.10162",
      "pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/75A81B8488250F2E4ACFC1975B90EA02/S0033312326101628a.pdf/div-class-title-historical-perspective-challenges-and-looking-forward-commentary-on-autoregressive-latent-trajectory-models-an-assessment-25-years-later-div.pdf",
@@ -38372,56 +38592,13 @@
      "pdf": "",
      "first_seen": "2026-09-03T09:27:15+09:00",
      "is_new": false
-    },
-    {
-     "id": "oa:W7204756303",
-     "topic": "methodology",
-     "origin": "OpenAlex",
-     "title": "Latent Variable Selection in Multidimensional Item Response Theory Models With Nonignorable Missingness",
-     "authors": [
-      "Qian‐Zhen Zheng",
-      "Ping‐Feng Xu",
-      "Laixu Shang",
-      "Furong Liu"
-     ],
-     "journal": "Journal of Educational and Behavioral Statistics",
-     "date": "2026-08-31",
-     "abstract": "Nonignorable item nonresponses commonly occur in educational and psychological measurement and pose challenges for statistical inference in item response theory (IRT) models. In multidimensional IRT (MIRT), a key issue is identifying the relationships between multiple latent abilities and test items, known as latent variable selection. However, the latent variable selection in MIRT models with nonresponses remains largely unexplored. A common strategy for modeling omissions introduces a latent propensity variable to capture individuals’ tendency to omit items, leading to a joint MIRT model that combines a Rasch model for missingness and a multidimensional two-parameter logistic model for responses. Existing latent variable selection methods are developed mainly for fully observed response data and are not directly applicable when omissions are incorporated through this joint MIRT model. In this article, we develop an efficient expectation model selection (EMS) algorithm for MIRT models with omitted items, termed EMS-OI. Simulation studies show that EMS-OI performs competitively in both latent variable selection and parameter estimation, compared with existing EMS- and expectation maximization-based alternatives. An application to the PISA 2012 dataset further illustrates the proposed EMS-OI algorithm.",
-     "url": "https://doi.org/10.3102/10769986261480063",
-     "doi": "10.3102/10769986261480063",
-     "pdf": "",
-     "first_seen": "2026-09-02T09:22:53+09:00",
-     "abstract_ko": "무시할 수 없는 항목 무응답은 교육 및 심리학 측정에서 흔히 발생하며 항목 반응 이론(IRT) 모델의 통계적 추론에 어려움을 겪습니다. MIRT(다차원 IRT)에서 핵심 문제는 잠재 변수 선택으로 알려진 다중 잠재 능력과 테스트 항목 간의 관계를 식별하는 것입니다. 그러나 무응답 MIRT 모델의 잠재 변수 선택은 아직 대부분 탐구되지 않은 상태로 남아 있습니다. 누락 모델링을 위한 일반적인 전략은 개인의 항목 누락 경향을 포착하기 위해 잠재 성향 변수를 도입하여 누락에 대한 Rasch 모델과 응답에 대한 다차원 2매개변수 로지스틱 모델을 결합한 공동 MIRT 모델로 이어집니다. 기존 잠재변수 선택 방법은 주로 완전히 관찰된 반응 데이터를 위해 개발되었으며 이 공동 MIRT 모델을 통해 누락이 통합되는 경우 직접 적용할 수 없습니다. 본 논문에서는 EMS-OI라고 불리는 생략된 항목이 있는 MIRT 모델에 대한 효율적인 EMS(기대 모델 선택) 알고리즘을 개발합니다. 시뮬레이션 연구에 따르면 EMS-OI는 기존 EMS 및 기대 최대화 기반 대안과 비교하여 잠재 변수 선택 및 매개변수 추정 모두에서 경쟁력 있는 성능을 발휘하는 것으로 나타났습니다. PISA 2012 데이터 세트에 대한 응용 프로그램은 제안된 EMS-OI 알고리즘을 추가로 보여줍니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7204852170",
-     "topic": "methodology",
-     "origin": "OpenAlex",
-     "title": "Subjective age of acquisition norms for 30,849 Russian words",
-     "authors": [
-      "Andrei A. Grigoriev",
-      "Konstantin V. Sugonyaev",
-      "Svetlana A. Pashneva",
-      "Ekaterina А. Valueva",
-      "Nikolai A. Grigorev"
-     ],
-     "journal": "Behavior Research Methods",
-     "date": "2026-08-31",
-     "abstract": "Age of acquisition (AoA) is a key psycholinguistic variable known to influence lexical and conceptual processing across a broad range of tasks. However, existing Russian datasets are small and mainly limited to picturable nouns and verbs. In this study, we collected AoA ratings for 30,849 Russian words that represent a broad vocabulary range. Ratings were collected from 2,201 adult respondents in both in-person and online sessions. Reliability assessed via bootstrap split-half correlations was high (mean r = 0.895, 95% CI [.893, .897]). To validate the subjective AoA estimates, we administered vocabulary tests to school students from grades 2, 4, 6, 8, and 10. Two validation procedures were used: grade-level validation and within-grade validation. The former related the grade level at which an item was reliably known with the adult ratings, the latter related adult AoA to students' accuracy. Subjective AoA strongly predicted objective AoA measures (r = 0.805) and showed consistent negative relations with student accuracy across grades. Correlations with existing Russian AoA datasets (r = 0.68-0.91) further supported the reliability of the norms. The new ratings also showed expected correlations with word frequency, length, concreteness, imageability, and familiarity. The resulting norms provide the largest and most comprehensive AoA resource for the Russian language and can support future research in psycholinguistics, lexical processing, and language development. All norms are publicly available on OSF.",
-     "url": "https://doi.org/10.3758/s13428-026-03138-2",
-     "doi": "10.3758/s13428-026-03138-2",
-     "pdf": "https://link.springer.com/content/pdf/10.3758/s13428-026-03138-2.pdf",
-     "first_seen": "2026-09-02T09:22:53+09:00",
-     "abstract_ko": "AoA(Age of Acquisition)는 광범위한 작업에 걸쳐 어휘 및 개념 처리에 영향을 미치는 것으로 알려진 주요 심리 언어 변수입니다. 그러나 기존 러시아어 데이터 세트는 규모가 작고 주로 그림 가능한 명사와 동사로 제한됩니다. 본 연구에서 우리는 광범위한 어휘 범위를 나타내는 30,849개의 러시아어 단어에 대한 AoA 등급을 수집했습니다. 평가는 직접 세션과 온라인 세션 모두에서 2,201명의 성인 응답자로부터 수집되었습니다. 부트스트랩 분할 절반 상관관계를 통해 평가된 신뢰성은 높았습니다(평균 r = 0.895, 95% CI [.893, .897]). 주관적 AoA 추정치를 검증하기 위해 2, 4, 6, 8, 10학년 학생들에게 어휘 테스트를 실시했습니다. 학년 수준 검증과 학년 내 검증이라는 두 가지 검증 절차가 사용되었습니다. 전자는 항목이 안정적으로 알려진 학년 수준을 성인 평가와 관련시켰고, 후자는 성인 AoA를 학생의 정확도와 관련시켰습니다. 주관적 AoA는 객관적인 AoA 측정값(r = 0.805)을 강력하게 예측했으며 성적 전반에 걸쳐 학생 정확도와 일관된 음의 관계를 보여주었습니다. 기존 러시아 AoA 데이터세트(r = 0.68-0.91)와의 상관관계는 표준의 신뢰성을 더욱 뒷받침했습니다. 새로운 등급은 또한 단어 빈도, 길이, 구체성, 이미지 가능성 및 친숙성과 예상되는 상관 관계를 보여주었습니다. 결과 규범은 러시아어에 대한 가장 크고 가장 포괄적인 AoA 리소스를 제공하며 심리언어학, 어휘 처리 및 언어 개발에 대한 향후 연구를 지원할 수 있습니다. 모든 규범은",
-     "is_new": false
     }
    ]
   },
   {
    "key": "econ-stats",
    "name": "계량경제·통계",
-   "count": 828,
+   "count": 823,
    "new_count": 0,
    "papers": [
     {
@@ -41538,7 +41715,7 @@
      "title": "Performance Evaluation of Various Test Statistics in Comparing Tumor Growth of Mice Between Treatment Groups",
      "authors": [
       "Sheau-Chiann Chen",
-      "Gregory Daniel Ayers",
+      "Gregory D. Ayers",
       "Rebecca L. Shattuck-Brandt",
       "Ann Richmond",
       "Fei Ye",
@@ -49630,7 +49807,7 @@
      "abstract": "In microbiome studies, it is often of great interest to identify clusters or partitions of microbiome profiles within a study population and to characterize the distinctive attributes of each resulting microbial community. While raw counts or relative compositions are commonly used for such analysis, variations between clusters may be driven or distorted by subject-level covariates, reflecting underlying biological and clinical heterogeneity across individuals. Simultaneously detecting latent communities and identifying covariates that differentiate them can enhance our understanding of the microbiome and its association with health outcomes. To this end, we propose a Dirichlet-multinomial mixture regression (DMMR) model that enables joint clustering of microbiome profiles while accounting for covariates with either homogeneous or heterogeneous effects across clusters. A novel symmetric link function is introduced to facilitate covariate modeling through the compositional parameters. We develop efficient algorithms with convergence guarantees for parameter estimation and establish theoretical properties of the proposed estimators. Extensive simulation studies demonstrate the effectiveness of the method in clustering, feature selection, and heterogeneity detection. We illustrate the utility of DMMR through a comprehensive application to upper-airway microbiota data from a pediatric asthma study, uncovering distinct microbial subtypes and their associations with clinical characteristics.",
      "url": "https://doi.org/10.1093/biomtc/ujag186",
      "doi": "10.1093/biomtc/ujag186",
-     "pdf": "https://arxiv.org/pdf/2508.11036",
+     "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13732015/pdf/nihms-2227436.pdf",
      "first_seen": "2026-11-06T11:40:16+09:00",
      "abstract_ko": "미생물군집 연구에서는 연구 집단 내에서 미생물군집 프로파일의 클러스터 또는 분할을 식별하고 결과로 생성되는 각 미생물 군집의 독특한 특성을 특성화하는 것이 종종 큰 관심을 끌고 있습니다. 이러한 분석에는 원시 개수 또는 상대 구성이 일반적으로 사용되지만, 클러스터 간의 차이는 개체 수준의 공변량에 의해 유도되거나 왜곡될 수 있으며, 이는 개인 간의 기본 생물학적 및 임상적 이질성을 반영합니다. 잠재 공동체를 동시에 탐지하고 이를 차별화하는 공변량을 식별하면 미생물군집과 건강 결과와의 연관성에 대한 이해가 향상될 수 있습니다. 이를 위해 우리는 클러스터 전체에 걸쳐 동종 또는 이종 효과가 있는 공변량을 설명하면서 미생물군유전체 프로파일의 공동 클러스터링을 가능하게 하는 Dirichlet-다항 혼합 회귀(DMMR) 모델을 제안합니다. 구성 매개변수를 통해 공변량 모델링을 용이하게 하기 위해 새로운 대칭 링크 기능이 도입되었습니다. 우리는 모수 추정을 위한 수렴 보장을 갖춘 효율적인 알고리즘을 개발하고 제안된 추정기의 이론적 특성을 확립합니다. 광범위한 시뮬레이션 연구를 통해 클러스터링, 특징 선택 및 이질성 탐지에서 이 방법의 효율성이 입증되었습니다. 우리는 소아 천식 연구에서 얻은 상기도 미생물군 데이터에 대한 포괄적인 적용을 통해 DMMR의 유용성을 설명하고, 뚜렷한 미생물 하위 유형과 임상 특성과의 연관성을 밝힙니다.",
      "is_new": false
@@ -54892,113 +55069,33 @@
      "first_seen": "2026-09-03T09:27:15+09:00",
      "abstract_ko": "Abstract 유병률 조사는 방치 열대 질병(NTD)을 통제하기 위한 대량 약물 투여(MDA) 프로그램의 효율성을 모니터링하는 데 일상적으로 사용됩니다. 우리는 MDA가 NTD 유병률에 미치는 시변 영향을 명시적으로 설명하고 희박한 조사 데이터로부터 개입 효과를 추정하기 위한 유연하고 해석 가능한 프레임워크를 제공하는 붕괴 조정 시공간(DAST) 모델을 제안합니다. 토양으로 전염되는 기생충과 림프 사상충증에 대한 사례 연구를 통해 우리는 MDA 영향을 정량화하고 단기 프로그램 예측을 지원하는 것이 목표에 포함될 때 DAST가 표준 지리통계 모델에 대한 실용적인 대안을 제공한다는 것을 보여줍니다. 또한 확장 및 식별 가능성 문제에 대해 논의하고, 고도로 매개변수화된 모델의 추정을 지원하기에는 사용 가능한 데이터가 너무 희박한 설정에서 복잡성보다 데이터 중심의 간결성을 옹호합니다.",
      "is_new": false
-    },
-    {
-     "id": "oa:W7204784755",
-     "topic": "econ-stats",
-     "origin": "OpenAlex",
-     "title": "Two Two‐Tier Stochastic Frontier Replications",
-     "authors": [
-      "Alecos Papadopoulos",
-      "Christopher F. Parmeter"
-     ],
-     "journal": "Journal of Applied Econometrics",
-     "date": "2026-08-31",
-     "abstract": "We replicate the two foundational studies which proposed the two‐tier stochastic frontier model, first in the cross‐sectional setting and then for the fixed effects panel data model. We explore matters of software then and now, different mathematical formulations of the likelihood, and alternative current software tools. We also highlight several data issues that arose in both replications.",
-     "url": "https://doi.org/10.1002/jae.70090",
-     "doi": "10.1002/jae.70090",
-     "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jae.70090",
-     "first_seen": "2026-09-02T09:22:53+09:00",
-     "abstract_ko": "개요 우리는 2계층 확률론적 프론티어 모델을 제안한 두 가지 기초 연구를 처음에는 단면 설정에서, 그 다음에는 고정 효과 패널 데이터 모델에서 복제했습니다. 우리는 당시와 현재의 소프트웨어 문제, 가능성에 대한 다양한 수학적 공식, 대안적인 현재 소프트웨어 도구를 탐구합니다. 또한 두 복제에서 발생한 몇 가지 데이터 문제도 강조합니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7204751589",
-     "topic": "econ-stats",
-     "origin": "OpenAlex",
-     "title": "Fusion analysis of separately observed poverty factors",
-     "authors": [
-      "Li‐Chun Zhang",
-      "Jeroen Pannekoek",
-      "Nino Mushkudiani"
-     ],
-     "journal": "Journal of the Royal Statistical Society Series C (Applied Statistics)",
-     "date": "2026-08-31",
-     "abstract": "Poverty factors are of great interest to policy makers, social scientists and many others. However, standard analysis is impossible if poverty status and relevant factors are not jointly observed. We propose new methods of fusion analysis and apply them to the Dutch data, where the potential poverty factors are observed separately in two sample surveys. The results demonstrate that it is possible to obtain statistically significant conclusions, despite the lack of individual-level joint observations. Our methods are applicable to other problems with the same data structure. This is particularly useful for analysts, who do not have access to the joint data (whether or not such data exist in the first place), provided one is able to obtain separate data or statistics as public users.",
-     "url": "https://doi.org/10.1093/jrsssc/qlag052",
-     "doi": "10.1093/jrsssc/qlag052",
-     "pdf": "https://doi.org/10.1093/jrsssc/qlag052",
-     "first_seen": "2026-09-02T09:22:53+09:00",
-     "abstract_ko": "Abstract 빈곤 요인은 정책 입안자, 사회과학자 및 기타 많은 사람들에게 큰 관심거리입니다. 그러나 빈곤실태와 관련요인을 함께 관찰하지 않으면 표준분석이 불가능하다. 우리는 새로운 융합 분석 방법을 제안하고 이를 네덜란드 데이터에 적용합니다. 여기서 잠재적 빈곤 요인은 두 개의 표본 조사에서 별도로 관찰됩니다. 결과는 개인 수준의 공동 관찰이 부족함에도 불구하고 통계적으로 유의미한 결론을 얻을 수 있음을 보여줍니다. 우리의 방법은 동일한 데이터 구조를 가진 다른 문제에 적용 가능합니다. 이는 공개 사용자로서 별도의 데이터나 통계를 얻을 수 있는 경우 공동 데이터(처음에 그러한 데이터가 존재하는지 여부에 관계없이)에 액세스할 수 없는 분석가에게 특히 유용합니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W4385774970",
-     "topic": "econ-stats",
-     "origin": "OpenAlex",
-     "title": "Collective Outlier Detection and Enumeration with Conformalized Closed Testing",
-     "authors": [
-      "Chiara G. Magnani",
-      "Matteo Sesia",
-      "Aldo Solari"
-     ],
-     "journal": "Journal of the American Statistical Association",
-     "date": "2026-08-31",
-     "abstract": "This paper develops a flexible distribution-free method for collective outlier detection and enumeration, designed for situations in which the presence of outliers can be detected powerfully even though their precise identification may be challenging due to the sparsity, weakness, or elusiveness of their signals. This method builds upon recent developments in conformal inference and integrates classical ideas from other areas, including multiple testing, locally most powerful and adaptive rank tests, and non-parametric large-sample asymptotics. The key innovation lies in developing a principled and effective approach for automatically choosing the most appropriate machine learning classifier and two-sample testing procedure for a given data set. The performance of our method is investigated through extensive empirical demonstrations, including an analysis of the LHCO high-energy particle collision data set.",
-     "url": "https://doi.org/10.1080/01621459.2026.2699463",
-     "doi": "10.1080/01621459.2026.2699463",
-     "pdf": "https://arxiv.org/pdf/2308.05534",
-     "first_seen": "2026-08-10T09:49:36+09:00",
-     "abstract_ko": "본 논문에서는 신호의 희박성, 약함 또는 파악하기 어렵기 때문에 정확한 식별이 어려울 수 있음에도 불구하고 이상값의 존재를 강력하게 감지할 수 있는 상황을 위해 설계된 집합적 이상값 감지 및 열거를 위한 유연한 배포 없는 방법을 개발합니다. 이 방법은 등각 추론의 최근 개발을 기반으로 하며 다중 테스트, 지역적으로 가장 강력하고 적응력이 뛰어난 순위 테스트, 비모수적 대규모 표본 점근법을 비롯한 다른 영역의 고전적인 아이디어를 통합합니다. 핵심 혁신은 주어진 데이터 세트에 대해 가장 적절한 기계 학습 분류기와 2-샘플 테스트 절차를 자동으로 선택하기 위한 원칙적이고 효과적인 접근 방식을 개발하는 데 있습니다. 우리 방법의 성능은 LHCO 고에너지 입자 충돌 데이터 세트 분석을 포함한 광범위한 경험적 시연을 통해 조사되었습니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W4385965059",
-     "topic": "econ-stats",
-     "origin": "OpenAlex",
-     "title": "Beta-Trees: Multivariate Histograms With Confidence Statements",
-     "authors": [
-      "Guenther Walther",
-      "Qian Zhao"
-     ],
-     "journal": "Journal of the American Statistical Association",
-     "date": "2026-08-31",
-     "abstract": "Multivariate histograms are difficult to construct due to the curse of dimensionality. Motivated by k-d trees in computer science, we show how to construct an efficient data-adaptive partition of Euclidean space that possesses the following two properties: With high confidence the distribution from which the data are generated is close to uniform on each rectangle of the partition; and despite the data-dependent construction we can give guaranteed finite sample simultaneous confidence intervals for the probabilities (and hence for the average densities) of each rectangle in the partition. This partition will automatically adapt to the sizes of the regions where the distribution is close to uniform. The methodology produces confidence intervals whose widths depend only on the probability content of the rectangles and not on the dimensionality of the space, thus avoiding the curse of dimensionality. Moreover, the widths essentially match the optimal widths in the univariate setting. The simultaneous validity of the confidence intervals allows to use this construction, which we call Beta-trees, for various data-analytic purposes. We illustrate this by using Beta-trees for visualizing data and for multivariate mode-hunting.",
-     "url": "https://doi.org/10.1080/01621459.2026.2699466",
-     "doi": "10.1080/01621459.2026.2699466",
-     "pdf": "https://arxiv.org/pdf/2308.00950",
-     "first_seen": "2026-08-10T09:49:36+09:00",
-     "abstract_ko": "다변량 히스토그램은 차원의 저주로 인해 구성하기가 어렵습니다. 컴퓨터 과학의 k-d 트리에 영감을 받아 다음 두 가지 속성을 갖는 유클리드 공간의 효율적인 데이터 적응형 파티션을 구성하는 방법을 보여줍니다. 높은 신뢰도로 데이터가 생성되는 분포는 파티션의 각 직사각형에서 거의 균일합니다. 데이터 의존적 구성에도 불구하고 우리는 파티션에 있는 각 직사각형의 확률(따라서 평균 밀도에 대해)에 대해 보장된 유한 표본 동시 신뢰 구간을 제공할 수 있습니다. 이 파티션은 분포가 거의 균일한 지역의 크기에 자동으로 맞춰집니다. 이 방법론은 너비가 공간의 차원이 아닌 직사각형의 확률 내용에만 의존하는 신뢰 구간을 생성하므로 차원의 저주를 피할 수 있습니다. 더욱이 너비는 기본적으로 일변량 설정의 최적 너비와 일치합니다. 신뢰 구간의 동시 유효성을 통해 다양한 데이터 분석 목적으로 베타 트리라고 부르는 이 구성을 사용할 수 있습니다. 우리는 데이터 시각화와 다변량 모드 헌팅을 위해 베타 트리를 사용하여 이를 설명합니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W4405031576",
-     "topic": "econ-stats",
-     "origin": "OpenAlex",
-     "title": "Adjusting Auxiliary Variables under Approximate Neighborhood Interference",
-     "authors": [
-      "Xin Lü",
-      "Yuhao Wang",
-      "Zhiheng Zhang"
-     ],
-     "journal": "Journal of the American Statistical Association",
-     "date": "2026-08-31",
-     "abstract": "Randomized experiments are the gold standard for causal inference. However, traditional assumptions, such as the Stable Unit Treatment Value Assumption (SUTVA), often fail in real-world settings where interference between units is present. Network interference, in particular, has garnered significant attention. Structural models, like the linear-in-means model, are commonly used to describe interference, but they rely on the correct specification of the model, which can be restrictive. Recent advancements in the literature, such as the Approximate Neighborhood Interference (ANI) framework, offer more flexible approaches by assuming negligible interference from distant units. In this paper, we introduce a general framework for regression adjustment in network experiments under the ANI assumption. This framework expands traditional regression adjustment by accounting for imbalances in network-based covariates, ensuring precision improvement, and providing shorter confidence intervals. We establish the validity of our approach using a design-based inference framework, which relies solely on the randomization of treatment assignments for inference without requiring correctly specified outcome models.",
-     "url": "https://doi.org/10.1080/01621459.2026.2696737",
-     "doi": "10.1080/01621459.2026.2696737",
-     "pdf": "https://arxiv.org/pdf/2411.19789",
-     "first_seen": "2026-08-10T09:49:36+09:00",
-     "abstract_ko": "무작위 실험은 인과 추론의 표준입니다. 그러나 SUTVA(Stable Unit Treatment Value Assumption)와 같은 전통적인 가정은 단위 간 간섭이 존재하는 실제 환경에서 실패하는 경우가 많습니다. 특히 네트워크 간섭이 큰 주목을 받았습니다. 평균 내 선형 모델과 같은 구조 모델은 일반적으로 간섭을 설명하는 데 사용되지만 모델의 올바른 사양에 의존하므로 제한적일 수 있습니다. ANI(Approximate Neighborhood Interference) 프레임워크와 같은 최근 문헌의 발전은 원거리 유닛의 간섭을 무시할 수 있다고 가정하여 보다 유연한 접근 방식을 제공합니다. 본 논문에서는 ANI 가정 하의 네트워크 실험에서 회귀 조정을 위한 일반적인 프레임워크를 소개합니다. 이 프레임워크는 네트워크 기반 공변량의 불균형을 고려하고 정밀도 개선을 보장하며 더 짧은 신뢰 구간을 제공함으로써 기존 회귀 조정을 확장합니다. 우리는 올바르게 지정된 결과 모델을 요구하지 않고 추론을 위한 치료 할당의 무작위화에만 의존하는 설계 기반 추론 프레임워크를 사용하여 접근 방식의 타당성을 확립합니다.",
-     "is_new": false
     }
    ]
   },
   {
    "key": "ai-ml",
    "name": "AI·머신러닝",
-   "count": 1743,
-   "new_count": 8,
+   "count": 1722,
+   "new_count": 7,
    "papers": [
+    {
+     "id": "oa:W7254897158",
+     "topic": "ai-ml",
+     "origin": "OpenAlex",
+     "title": "Datafied music intelligence: The political economy of artificial intelligence in the music industry",
+     "authors": [
+      "Eun Ji Park"
+     ],
+     "journal": "Big Data & Society",
+     "date": "2026-12-27",
+     "abstract": "Public debate on AI in music has tended to foreground the spectacular novelty of synthetic tracks, voice cloning, and prompt-to-song generation. This article argues that the more consequential development is the maturation of a music-intelligence stack: a layered infrastructure through which listening behavior, recordings, metadata, and creative labor are transformed into proprietary predictions, recommendations, classifications, and synthetic outputs. Drawing on critical data studies, platform labor scholarship, and debates on the cultural commons, the article develops a document-based conceptual analysis of this stack as a political-economic formation. It shows how aggregation, market prediction, recommendation, audio-tagging, and generation operate not as isolated technologies but as mutually reinforcing layers of data transformation and value extraction. The article then analyzes three contested terrains: labor, copyright, and voice/likeness. It argues that disputes commonly associated with generative AI are in fact stack-wide conflicts over the ownership, governance, and redistribution of music intelligence. By reframing AI music as a problem of datafied cultural infrastructure, the article contributes to critical debates on datafication, platformization, and cultural production.",
+     "url": "https://doi.org/10.1177/20539517261513231",
+     "doi": "10.1177/20539517261513231",
+     "pdf": "https://doi.org/10.1177/20539517261513231",
+     "first_seen": "2026-12-30T11:52:47+09:00",
+     "abstract_ko": "음악 분야의 AI에 대한 공개 토론에서는 합성 트랙, 음성 복제 및 즉각적인 노래 생성의 눈부신 참신함을 강조하는 경향이 있었습니다. 이 기사는 더 중요한 개발은 음악 지능 스택의 성숙이라고 주장합니다. 즉, 청취 행동, 녹음, 메타데이터 및 창의적 노동이 독점 예측, 권장 사항, 분류 및 합성 출력으로 변환되는 계층화된 인프라입니다. 비판적 데이터 연구, 플랫폼 노동 학문, 문화 공유재에 대한 논쟁을 바탕으로 이 기사는 정치-경제적 구성체로서 이 스택에 대한 문서 기반 개념 분석을 개발합니다. 이는 집계, 시장 예측, 추천, 오디오 태깅 및 생성이 어떻게 고립된 기술이 아니라 데이터 변환 및 가치 추출의 상호 강화 계층으로 작동하는지 보여줍니다. 그런 다음 기사에서는 노동, 저작권, 음성/초상성이라는 세 가지 논쟁 영역을 분석합니다. 생성적 AI와 일반적으로 관련된 분쟁은 실제로 음악 지능의 소유권, 거버넌스 및 재분배를 둘러싼 스택 전반의 갈등이라고 주장합니다. AI 음악을 데이터화된 문화 인프라의 문제로 재구성함으로써 이 기사는 데이터화, 플랫폼화 및 문화 생산에 대한 중요한 논쟁에 기여합니다.",
+     "is_new": true
+    },
     {
      "id": "oa:W7123291285",
      "topic": "ai-ml",
@@ -55100,7 +55197,7 @@
      "pdf": "https://arxiv.org/pdf/2505.02025",
      "first_seen": "2026-12-27T10:45:28+09:00",
      "abstract_ko": "기본적인 컴퓨터 비전 문제인 상대 포즈 추정은 수십 년 동안 광범위하게 연구되어 왔습니다. 기존 방법들은 필수 행렬을 추정 및 분해하거나 회전 및 이동을 직접 추정하여 해를 구합니다. 이 기사에서는 새로운 쌍회전 솔루션을 사용하여 이러한 전통적인 문제를 해결함으로써 틀을 깨뜨렸습니다. 일반적인 상대 자세 추정과 쌍회전 최적화를 연결하기 위해 세 가지 기본 변환이 먼저 도입되었습니다. 각 기본 변환은 고유한 기하학적 제약 조건을 유도하므로 추정할 상대 포즈와 이러한 기본 변환 사이의 거리를 정량화하기 위해 세 가지 해당 기하학적 메트릭이 파생됩니다. 이러한 메트릭을 기반으로 두 개의 회전 행렬을 반복적으로 업데이트하여 리만 다양체 $\\mathrm{SO(3)}$에서 세 가지 에너지 함수가 구성되고 최소화됩니다. 두 개의 회전 행렬과 최소 에너지에 해당하는 기본 변환은 궁극적으로 상대 자세를 복구하는 데 활용됩니다. 다양한 상대 자세 추정 작업에 대한 광범위한 정량적 및 정성적 평가는 제안된 쌍회전 솔루션의 우수한 성능을 입증합니다. 프로젝트 웹페이지는 mias.group/birotation-solution에 있습니다.",
-     "is_new": true
+     "is_new": false
     },
     {
      "id": "oa:W7161032074",
@@ -55127,7 +55224,7 @@
      "pdf": "https://arxiv.org/pdf/2605.11832",
      "first_seen": "2026-12-27T10:45:28+09:00",
      "abstract_ko": "이 문서에서는 복잡한 환경 내 VLA(Vision-Language-Action) 모델의 공간 인식 및 조작 문제를 다룹니다. 최근 연구에서는 3D 기초 모델의 기능을 주입하거나 추출하여 VLA 인식을 향상시키려고 시도했지만 단안 입력의 고유한 깊이 모호성에 의해 기하학적 예측이 편향되어 있기 때문에 공간 이해가 제한적으로 향상되었습니다. 게다가 기존 동작 생성 방법은 고차원 소음이나 속도를 예측하는 간접 패러다임에 의존합니다. 이러한 구조화되지 않은 목표를 회귀하는 것은 상당한 최적화 부담을 부과하며, 이는 작업 차원이 증가함에 따라 심화되어 복잡한 로봇 정책의 효율적인 학습을 방해합니다. 이러한 문제를 해결하기 위해 우리는 다음 두 가지 디자인을 갖춘 VLA 프레임워크를 제시합니다. 첫째, 단안 입력에서 기하학적 불확실성을 완화하기 위해 사전 훈련된 다중 뷰 확산 모델을 활용하여 잠재 공간에서 새로운 뷰를 합성하고 여러 관점에서 보완적인 장면 컨텍스트를 제공합니다. 이러한 다중 뷰 잠재 사전을 효과적으로 통합하기 위해 우리는 단안 3D 기하학적 사전의 안내에 따라 다중 뷰 잠재 기능을 정렬하고 적응형 게이팅 메커니즘을 통해 폐색 영역의 노이즈를 억제하면서 정보 뷰를 선택적으로 집계하는 Geometry-Guided Gated Transformer($\\rm{G}^{3}~\\rm{T}$)를 제시합니다. 둘째, 실행 가능한 로봇 동작의 구조적 특성에 착안하여 Action Manif를 제안합니다.",
-     "is_new": true
+     "is_new": false
     },
     {
      "id": "oa:W7163073847",
@@ -55149,7 +55246,7 @@
      "pdf": "https://arxiv.org/pdf/2605.30983",
      "first_seen": "2026-12-27T10:45:28+09:00",
      "abstract_ko": "자율 주행에서 다중 모드 조감도(BEV) 인식의 놀라운 성공에도 불구하고 표준 융합 모델은 센서 손상에 매우 취약하여 치명적인 성능 저하를 초래할 수 있습니다. 이 취약점은 손상된 기능이 공유 BEV 표현을 오염시키고 감지기가 사용 가능한 시각적 폴백을 유지하지 못할 때 발생합니다. 이를 위해 LSS(Lift-Splat-Shoot) 기반 감지기의 강력한 융합을 위한 경량 프레임워크인 Grace-BEV를 제시합니다. 정렬된 BEV 공간에서 작동하는 Grace-BEV는 LiDAR 유도 이미지 BEV 전문가를 LiDAR 독립적인 시각적 전문가로 보완합니다. TrustGate 라우터는 출력의 샘플 수준 혼합을 학습하는 반면, FailSafe Fusion Block은 원시 LiDAR 기능과 함께 라우팅된 이미지 표현을 재보정합니다. 또한 Modality Dropout을 사용하여 라우팅 및 융합을 학습하기 전에 시각적 폴백을 설정하고 공동 미세 조정을 수행하는 3단계 교육 전략을 고안합니다. 3개의 LSS 기반 탐지기에 걸쳐 nuScenes-R 및 nuScenes-C에 대한 광범위한 실험을 통해 Grace-BEV는 다양한 손상 설정에서 강력한 성능을 유지하는 것으로 나타났습니다. 해당 기준 모델이 0.0mAP로 붕괴되는 완전한 LiDAR 손실에서 Grace-BEV는 성능을 최대 34.7mAP까지 복원합니다. 또한 검출기당 1.2M의 추가 매개변수를 사용하여 최대 1.4mAP 포인트까지 청정 정확도를 향상시킵니다. 구성 요소 및 교육 제거는 시각적 초기화, 전문가 rou의 보완적인 역할을 지원합니다.",
-     "is_new": true
+     "is_new": false
     },
     {
      "id": "oa:W7254246756",
@@ -55170,7 +55267,7 @@
      "pdf": "",
      "first_seen": "2026-12-27T10:45:28+09:00",
      "abstract_ko": "활성화 함수는 모델 최적화에서 중요한 역할을 하지만 최적의 선택은 여전히 ​​불분명합니다. 예를 들어 시그모이드 활성화는 균형 분류 작업에서는 사실상 활성화이지만 불균형 분류에서는 빈번한 클래스에 대한 편향으로 인해 부적절하다는 것이 입증됩니다. 이 작업에서 우리는 균형 및 불균형 네트워크의 분류 및 중간 계층에서 포괄적인 통계 분석을 수행하여 이 현상을 더 깊이 조사하고 활성화 기능을 데이터 분포와 정렬하면 균형 및 불균형 작업 모두에서 성능이 향상된다는 것을 경험적으로 보여줍니다. 이를 위해 우리는 가장 일반적인 활성화 함수를 단일 공식으로 통합하는 새롭고 다양한 활성화 함수인 APA(Adaptive Parametric Activation) 함수를 제안합니다. APA는 중간 레이어와 Attention 레이어 모두에 적용될 수 있으며 ImageNet-LT, iNaturalist2018, Places-LT, CIFAR100-LT 및 LVIS와 같은 여러 불균형 벤치마크에서 최첨단 성능을 크게 능가합니다. 또한 APA를 분류, 감지, 작업에 따른 시각적 지침, 이미지 생성 및 다음 텍스트 토큰 예측 벤치마크와 같은 다양한 작업으로 확장합니다. APA는 다양한 모델 아키텍처에 걸쳐 많은 벤치마크에서 성능을 향상시킵니다.",
-     "is_new": true
+     "is_new": false
     },
     {
      "id": "oa:W4415054954",
@@ -60476,6 +60573,43 @@
      "first_seen": "2026-08-29T12:47:08+09:00",
      "abstract_ko": "인과 효과 추정은 의료, 경제, 사회과학 전반에 적용되는 맞춤형 의사결정 및 정책 평가의 기본입니다. 그러나 관찰 데이터는 종종 선택 편향과 반사실적 결과의 부재로 인해 추론 정확도에 심각한 문제를 야기합니다. 최근의 표현 학습 기반 접근 방식은 가능성을 보였지만 데이터에 포함된 풍부한 자기 지도 정보와 인과적 사전 지식을 완전히 활용하지 못했습니다. 이러한 제한 사항을 해결하기 위해 우리는 인과 관계 추정을 위한 균형 잡힌 예측 표현을 구성하기 위해 자기 지도 학습과 인과 사전을 통합하는 새로운 프레임워크인 SCEE(자기 감독 인과 효과 예측)를 제안합니다. 널리 사용되는 실제, 반합성 및 합성 벤치마크에 대한 실험 결과는 SCEE가 지속적으로 최첨단 방법을 능가한다는 것을 보여줍니다. 효율성을 더욱 높이기 위해 다양한 대조 표본 선택 전략을 조사하여 인과 추론에서 대조 학습의 잠재력을 극대화합니다. 또한 샘플 재가중화의 영향을 분석하고 SCEE가 본질적으로 치료군과 대조군 간의 분포 불일치를 완화하여 명시적인 재가중화 메커니즘이 필요하지 않음을 보여줍니다.",
      "is_new": false
+    },
+    {
+     "id": "oa:W7254897916",
+     "topic": "ai-ml",
+     "origin": "OpenAlex",
+     "title": "A numerical threshold alone is insufficient to check for data leakage in machine-learning-based computational biology",
+     "authors": [
+      "Wei Liu",
+      "Seojin Jang"
+     ],
+     "journal": "Patterns",
+     "date": "2026-12-01",
+     "abstract": "Test set leakage can inflate machine learning performance estimates, and no single fixed cutoff reliably detects it across prediction tasks. We tested this on Parkinson disease voice, colorectal cancer, and wheat grain yield by using two diagnostic setups: performance change when feature selection incorporates test set outcomes and the performance gap between random and group-disjoint splits. In the wheat data, we calibrated the first diagnostic's cutoff at a nominal 5% level under medium-signal conditions with fixed features. The cutoff was exceeded in 7.5% of medium-signal simulations (15/200) and 96.2% of zero-signal simulations (481/500). In the colorectal cancer and wheat data, below-threshold scores did not exclude leakage, and results varied with label shuffling, model choice, and feature selection. In the Parkinson disease voice data, shuffling labels across recordings or people changed one score's interpretation. Random features and group effects interacted differently across models. Diagnostics should state the prediction target, workflow, calibration conditions, and uncertainty.",
+     "url": "https://doi.org/10.1016/j.patter.2026.101750",
+     "doi": "10.1016/j.patter.2026.101750",
+     "pdf": "https://doi.org/10.1016/j.patter.2026.101750",
+     "first_seen": "2026-12-30T11:52:47+09:00",
+     "abstract_ko": "테스트 세트 누출은 기계 학습 성능 추정치를 부풀릴 수 있으며 단일 고정 컷오프는 예측 작업 전반에 걸쳐 이를 안정적으로 감지하지 못합니다. 우리는 두 가지 진단 설정을 사용하여 파킨슨병 음성, 대장암 및 밀 곡물 수확량에 대해 이를 테스트했습니다. 즉, 기능 선택에 테스트 세트 결과가 통합될 때의 성능 변화와 무작위 분할과 그룹 분리 분할 간의 성능 격차가 있습니다. 밀 데이터에서 우리는 고정된 특징이 있는 중간 신호 조건에서 명목상 5% 수준으로 첫 번째 진단 컷오프를 보정했습니다. 중간 신호 시뮬레이션의 7.5%(15/200)와 제로 신호 시뮬레이션의 96.2%(481/500)에서 컷오프를 초과했습니다. 대장암 및 밀 데이터에서 임계값 미만 점수는 누출을 제외하지 않았으며 결과는 라벨 셔플링, 모델 선택 및 기능 선택에 따라 다양했습니다. 파킨슨병 음성 데이터에서 녹음이나 사람의 레이블을 섞으면 한 점수의 해석이 변경되었습니다. 무작위 기능과 그룹 효과는 모델 전체에서 다르게 상호 작용했습니다. 진단에는 예측 목표, 작업 흐름, 교정 조건 및 불확실성이 명시되어야 합니다.",
+     "is_new": true
+    },
+    {
+     "id": "oa:W7254913611",
+     "topic": "ai-ml",
+     "origin": "OpenAlex",
+     "title": "Assessing prompt injection risks in LLM-assisted peer review",
+     "authors": [
+      "Fouad S. Trad"
+     ],
+     "journal": "Patterns",
+     "date": "2026-12-01",
+     "abstract": "Large language models (LLMs) are increasingly used in scientific peer review, raising concerns about their susceptibility to prompt injection attacks. This threat is investigated through a two-phase empirical study. First, 17 real-world arXiv papers containing hidden reviewer-targeted instructions are examined. A benchmark of 89 scientific manuscripts across five computer science disciplines is then constructed using six prompt types derived from observed attacks, supplemented by document-ingestion experiments and neutral-text controls. Under footer-based injections, GPT-4o-mini produced favorable recommendation changes in 32.96% of comparisons, compared with 3.18% for Gemini-2.5-Flash-Lite. However, Gemini's favorable-flip rate increased to 41.39% when instructions appeared as visible text on an appended page. Matched neutral-text controls demonstrated that adversarial instructions produced substantially greater favorable recommendation shifts than comparable non-adversarial document modifications. These findings reveal how attack content, document representation, and model-specific processing configurations shape prompt-injection risks in LLM-assisted peer review.",
+     "url": "https://doi.org/10.1016/j.patter.2026.101756",
+     "doi": "10.1016/j.patter.2026.101756",
+     "pdf": "https://doi.org/10.1016/j.patter.2026.101756",
+     "first_seen": "2026-12-30T11:52:47+09:00",
+     "abstract_ko": "LLM(대형 언어 모델)은 과학적인 동료 검토에서 점점 더 많이 사용되고 있으며, 이는 신속한 주입 공격에 대한 민감성에 대한 우려를 불러일으키고 있습니다. 이 위협은 2단계 경험적 연구를 통해 조사됩니다. 먼저, 숨겨진 리뷰어 대상 지침이 포함된 17개의 실제 arXiv 논문을 검사합니다. 그런 다음 관찰된 공격에서 파생된 6가지 프롬프트 유형을 사용하고 문서 수집 실험과 중립 텍스트 제어를 통해 보완된 5가지 컴퓨터 과학 분야의 89개 과학 원고에 대한 벤치마크가 구성됩니다. 바닥글 기반 주입에서 GPT-4o-mini는 32.96%의 비교에서 유리한 권장 사항 변경을 생성한 반면 Gemini-2.5-Flash-Lite의 경우 3.18%를 생성했습니다. 그러나 지침이 첨부된 페이지에 눈에 보이는 텍스트로 표시되면 Gemini의 유리한 뒤집기 비율은 41.39%로 증가했습니다. 일치하는 중립 텍스트 컨트롤은 적대적 지침이 유사한 비적대적 문서 수정보다 훨씬 더 유리한 추천 변화를 생성한다는 것을 보여주었습니다. 이러한 조사 결과는 공격 콘텐츠, 문서 표현 및 모델별 처리 구성이 LLM 지원 동료 검토에서 신속한 주입 위험을 형성하는 방식을 보여줍니다.",
+     "is_new": true
     },
     {
      "id": "oa:W7127194594",
@@ -90066,515 +90200,69 @@
      "pdf": "",
      "first_seen": "2026-09-25T09:39:16+09:00",
      "is_new": false
-    },
-    {
-     "id": "oa:W4417071126",
-     "topic": "ai-ml",
-     "origin": "OpenAlex",
-     "title": "Recurrence Meets Transformers for Universal Multimodal Retrieval",
-     "authors": [
-      "Davide Caffagni",
-      "Sara Sarto",
-      "Marcella Cornia",
-      "Lorenzo Baraldi",
-      "Rita Cucchiara"
-     ],
-     "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-     "date": "2026-08-31",
-     "abstract": "With the rapid advancement of multimodal retrieval and its application in LLMs and multimodal LLMs, increasingly complex retrieval tasks have emerged. Existing methods predominantly rely on task-specific fine-tuning of vision-language models and are limited to single-modality queries or documents. In this paper, we propose ReT-2, a unified retrieval model that supports multimodal queries, composed of both images and text, and searches across multimodal document collections where text and images coexist. ReT-2 leverages multi-layer representations and a recurrent Transformer architecture with LSTM-inspired gating mechanisms to dynamically integrate information across layers and modalities, capturing fine-grained visual and textual details. We evaluate ReT-2 on the challenging M2KR, M-BEIR, and MMEB benchmarks across different retrieval configurations. Results demonstrate that ReT-2 consistently achieves state-of-the-art performance across diverse settings, while offering faster inference and reduced memory usage compared to prior approaches. When integrated into retrieval-augmented generation pipelines, ReT-2 also improves downstream performance on Encyclopedic-VQA and InfoSeek datasets.",
-     "url": "https://doi.org/10.1109/tpami.2026.3729293",
-     "doi": "10.1109/tpami.2026.3729293",
-     "pdf": "https://doi.org/10.1109/tpami.2026.3729293",
-     "first_seen": "2026-11-17T13:40:25+09:00",
-     "abstract_ko": "다중 모드 검색의 급속한 발전과 LLM 및 다중 모드 LLM에서의 적용으로 인해 점점 더 복잡한 검색 작업이 등장했습니다. 기존 방법은 주로 비전 언어 모델의 작업별 미세 조정에 의존하며 단일 양식 쿼리 또는 문서로 제한됩니다. 본 논문에서는 이미지와 텍스트로 구성된 다중 모드 쿼리를 지원하고 텍스트와 이미지가 공존하는 다중 모드 문서 컬렉션을 검색하는 통합 검색 모델인 ReT-2를 제안합니다. ReT-2는 LSTM에서 영감을 받은 게이팅 메커니즘을 갖춘 다중 레이어 표현과 반복적인 Transformer 아키텍처를 활용하여 레이어와 양식 전반에 걸쳐 정보를 동적으로 통합하고 세밀한 시각적 및 텍스트 세부 정보를 캡처합니다. 다양한 검색 구성에 걸쳐 까다로운 M2KR, M-BEIR 및 MMEB 벤치마크에서 ReT-2를 평가합니다. 결과는 ReT-2가 다양한 설정에서 지속적으로 최첨단 성능을 달성하는 동시에 이전 접근 방식에 비해 더 빠른 추론과 감소된 메모리 사용량을 제공한다는 것을 보여줍니다. 검색 증강 생성 파이프라인에 통합되면 ReT-2는 Encyclopedic-VQA 및 InfoSeek 데이터 세트의 다운스트림 성능도 향상시킵니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7106160209",
-     "topic": "ai-ml",
-     "origin": "OpenAlex",
-     "title": "Toward Robust and Harmonious Adaptation for Cross-Modal Retrieval",
-     "authors": [
-      "Haobin Li",
-      "Zhuqi Liu",
-      "Mouxing Yang",
-      "Xi Peng"
-     ],
-     "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-     "date": "2026-08-31",
-     "abstract": "Recently, Cross-Modal Retrieval (CMR) has been dominated by the general-to-customized paradigm, where a model is first pre-trained to learn general knowledge and then customized to the target domain. However, existing general-to-customized CMR methods typically assume that the target-domain data is available, which is easily violated in real world and thus suffer from the query shift (QS) problem. Specifically, QS exhibits the following two characteristics. i) Online Shift: real-world queries always arrive in an online manner, rendering it impractical to access entire queries beforehand for customization approaches; ii) Diverse Shift: even with domain customization, the CMR models struggle to satisfy queries from diverse scenarios, leaving an urgent need to accommodate diverse queries. In this paper, we observe that QS would not only undermine the well-structured common space inherited from the source model, but also steer the model toward forgetting the general knowledge for CMR. Inspired by this, we propose a method for achieving online and harmonious adaptation against QS, dubbed REST. To deal with online shift, REST first refines the retrieval results to formulate the query predictions and designs a QS-robust objective function on query predictions to preserve the well-established common space. As for tackling diverse shift, REST employs a gradient decoupling module to dexterously manipulate the gradients during the adaptation process, thus preventing the CMR model from forgetting the general knowledge. Extensive experiments on five benchmarks across three CMR tasks verify the effectiveness of our method against QS.",
-     "url": "https://doi.org/10.1109/tpami.2026.3729221",
-     "doi": "10.1109/tpami.2026.3729221",
-     "pdf": "https://arxiv.org/pdf/2511.14416",
-     "first_seen": "2026-11-17T13:40:25+09:00",
-     "abstract_ko": "최근 CMR(Cross-Modal Retrieval)은 일반-맞춤형 패러다임이 지배하고 있습니다. 여기서 모델은 먼저 일반 지식을 학습하도록 사전 훈련된 다음 대상 도메인에 맞게 맞춤화됩니다. 그러나 기존의 일반에서 맞춤형 CMR 방법은 일반적으로 대상 도메인 데이터가 사용 가능하다고 가정하는데, 이는 현실 세계에서 쉽게 위반되어 QS(Query Shift) 문제를 겪게 됩니다. 구체적으로 QS는 다음과 같은 두 가지 특징을 보인다. i) 온라인 전환: 실제 쿼리는 항상 온라인 방식으로 도착하므로 사용자 정의 접근 방식을 위해 사전에 전체 쿼리에 액세스하는 것은 비현실적입니다. ii) 다양한 전환: 도메인 사용자 정의가 있어도 CMR 모델은 다양한 시나리오의 쿼리를 충족하는 데 어려움을 겪으므로 다양한 쿼리를 긴급하게 수용해야 합니다. 본 논문에서 우리는 QS가 소스 모델에서 상속된 잘 구조화된 공통 공간을 훼손할 뿐만 아니라 모델이 CMR에 대한 일반 지식을 잊는 방향으로 조종한다는 것을 관찰했습니다. 이에 영감을 받아 우리는 REST라고 불리는 QS에 대한 온라인 및 조화로운 적응을 달성하는 방법을 제안합니다. 온라인 전환을 처리하기 위해 REST는 먼저 검색 결과를 구체화하여 쿼리 예측을 공식화하고 잘 확립된 공통 공간을 보존하기 위해 쿼리 예측에 대한 QS 강력한 목적 함수를 설계합니다. 다양한 변화를 다루기 위해 REST는 그래디언트 디커플링 모듈을 사용하여 적응 프로세스 중에 그래디언트를 능숙하게 조작하여 CMR 모델이 f로부터 방지합니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7204750102",
-     "topic": "ai-ml",
-     "origin": "OpenAlex",
-     "title": "Flexible Multi-Level Optimal Transport for Universal Cross-Tokenizer Knowledge Distillation on LLMs and Beyond",
-     "authors": [
-      "Xiao Cui",
-      "Mo Zhu",
-      "Yulei Qin",
-      "Binbin Lin",
-      "Wengang Zhou",
-      "Hongsheng Li",
-      "Houqiang Li"
-     ],
-     "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-     "date": "2026-08-31",
-     "abstract": "Knowledge distillation (KD) has become a prevalent technique for compressing large language models (LLMs). Existing KD methods are constrained by the need for identical tokenizers (i.e., vocabularies) between teacher and student models, as they assume a consistent semantic correspondence across logit dimensions, limiting their versatility in handling LLMs of different architecture families. In this paper, we introduce the Multi-Level Optimal Transport (MultiLevelOT), a novel approach that advances the optimal transport for universal cross-tokenizer knowledge distillation. Our method aligns the logit distributions of the teacher and the student at both token and sequence levels using diverse cost matrices, eliminating the need for dimensional or token-by-token correspondence. At the token level, MultiLevelOT integrates both global and local information by jointly optimizing all tokens within a sequence to enhance robustness. At the sequence level, we efficiently capture complex logit distribution structures using a flexible Sinkhorn loss with relaxed marginal constraints, allowing partial transport and absorbing unmatched tokens, thereby serving as an efficient OT-based surrogate while tolerating unaligned mass. Extensive experiments on tasks of extractive QA, generative QA, summarization, instruction- following, math reasoning, and Big-Bench-Hard demonstrate that the MultiLevelOT outperforms state-of-the-art cross-tokenizer KD methods. Our approach is robust to different student and teacher models across model families, architectures, and parameter sizes. We further validate MultiLevelOT in multimodal-input settings and introduce task-specific technical extensions for both multi-teacher text distillation and structured visual-token distillation.",
-     "url": "https://doi.org/10.1109/tpami.2026.3728858",
-     "doi": "10.1109/tpami.2026.3728858",
-     "pdf": "",
-     "first_seen": "2026-11-17T13:40:25+09:00",
-     "abstract_ko": "KD(지식 증류)는 LLM(대형 언어 모델)을 압축하는 데 널리 사용되는 기술이 되었습니다. 기존 KD 방법은 교사와 학생 모델 간의 동일한 토크나이저(즉, 어휘)에 대한 필요성으로 인해 제한됩니다. 이는 로짓 차원 전체에서 일관된 의미론적 대응을 가정하여 다양한 아키텍처 계열의 LLM을 처리하는 데 있어 다양성을 제한하기 때문입니다. 본 백서에서는 범용 교차 토큰화기 지식 증류를 위한 최적의 전송을 향상시키는 새로운 접근 방식인 MultiLevelOT(Multi-level Optimal Transport)를 소개합니다. 우리의 방법은 다양한 비용 매트릭스를 사용하여 토큰 및 시퀀스 수준 모두에서 교사와 학생의 로짓 분포를 정렬하므로 차원 또는 토큰별 대응이 필요하지 않습니다. 토큰 수준에서 MultiLevelOT은 견고성을 높이기 위해 시퀀스 내의 모든 토큰을 공동으로 최적화하여 글로벌 및 로컬 정보를 모두 통합합니다. 시퀀스 수준에서 우리는 여유 제약이 있는 유연한 Sinkhorn 손실을 사용하여 복잡한 로짓 분포 구조를 효율적으로 포착하여 부분 전송을 허용하고 일치하지 않는 토큰을 흡수함으로써 정렬되지 않은 질량을 허용하면서 효율적인 OT 기반 대리 역할을 합니다. 추출적 QA, 생성적 QA, 요약, 지시 따르기, 수학 추론 및 Big-Bench-Hard 작업에 대한 광범위한 실험은 MultiLevelOT이 최첨단 크로스 토큰화 KD 방법보다 성능이 우수하다는 것을 보여줍니다. 우리의 접근 방식은 다양한 스터드에 강력합니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7204750573",
-     "topic": "ai-ml",
-     "origin": "OpenAlex",
-     "title": "When Federated Prompt Learning Fails: Understanding and Mitigating Cross-Domain Prompt Interference",
-     "authors": [
-      "Yunfeng Zhao",
-      "Jun Wang",
-      "Dong Wu",
-      "Dong Zhang",
-      "Dimitrios Gunopulos",
-      "Carlotta Domeniconi",
-      "Guoxian Yu"
-     ],
-     "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-     "date": "2026-08-31",
-     "abstract": "Federated prompt learning (FPL) offers a parameter-efficient way to adapt large-scale vision-language models by collaboratively optimizing lightweight prompts across distributed clients. Existing approaches typically assume that prompts learned on heterogeneous domains can be safely aggregated. We show that this assumption breaks down in cross-domain federated settings with domain and model heterogeneity: naive global averaging induces cross-domain prompt interference and can even underperform simple intra-domain collaboration. Through geometric and optimization analyses, we find that prompts from different domains are semantically separated and exhibit low gradient alignment, which explains their poor compatibility under global aggregation. Motivated by these observations, we propose DaFPL, a domain-aware FPL framework that decomposes each client prompt into two complementary parts: a domain-transferable component that captures domain-invariant semantics and a domain-specific component that preserves domain-dependent characteristics. We introduce a domain discriminator to enforce the intended functional roles of the two components. In addition, we design a domain-aware aggregation strategy that aggregates domain-transferable prompts globally through an entropy-based invariance gate, while aggregating domain-specific prompts only within each domain. We further provide a non-convex convergence analysis of DaFPL. Extensive experiments on four multi-domain benchmarks demonstrate that DaFPL consistently outperforms strong FPL baselines.",
-     "url": "https://doi.org/10.1109/tpami.2026.3729823",
-     "doi": "10.1109/tpami.2026.3729823",
-     "pdf": "",
-     "first_seen": "2026-11-17T13:40:25+09:00",
-     "abstract_ko": "FPL(Federated Prompt Learning)은 분산된 클라이언트 전체에서 경량 프롬프트를 공동으로 최적화하여 대규모 비전 언어 모델을 적용하는 매개변수 효율적인 방법을 제공합니다. 기존 접근 방식은 일반적으로 이기종 도메인에서 학습된 프롬프트를 안전하게 집계할 수 있다고 가정합니다. 우리는 이 가정이 도메인 및 모델 이질성을 갖는 도메인 간 페더레이션 설정에서 무너진다는 것을 보여줍니다. 순진한 전역 평균화는 도메인 간 프롬프트 간섭을 유도하고 단순한 도메인 내 협업 성능을 저하시킬 수도 있습니다. 기하학적 및 최적화 분석을 통해 서로 다른 도메인의 프롬프트가 의미론적으로 분리되어 있고 낮은 그라데이션 정렬을 나타냄을 발견했습니다. 이는 글로벌 집계에서 호환성이 좋지 않음을 설명합니다. 이러한 관찰에 힘입어 우리는 각 클라이언트 프롬프트를 도메인 불변 의미 체계를 캡처하는 도메인 전송 가능 구성 요소와 도메인 종속 특성을 보존하는 도메인 특정 구성 요소라는 두 가지 보완적인 부분으로 분해하는 도메인 인식 FPL 프레임워크인 DaFPL을 제안합니다. 두 구성 요소의 의도된 기능적 역할을 시행하기 위해 도메인 판별자를 도입합니다. 또한 엔트로피 기반 불변 게이트를 통해 전 세계적으로 도메인 전송 가능한 프롬프트를 집계하는 동시에 각 도메인 내에서만 도메인별 프롬프트를 집계하는 도메인 인식 집계 전략을 설계합니다. 우리는 DaFPL의 비볼록 수렴 분석을 추가로 제공합니다. 4개의 다중 도메인 벤치마크에 대한 광범위한 실험을 통해 입증되었습니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7204774614",
-     "topic": "ai-ml",
-     "origin": "OpenAlex",
-     "title": "ZeroDiff++: Generative Test-Time Adaptation for Zero-Shot Learning",
-     "authors": [
-      "Zihan Ye",
-      "Shreyank N Gowda",
-      "Kaile Du",
-      "Weijian Luo",
-      "Ling Shao"
-     ],
-     "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-     "date": "2026-08-31",
-     "abstract": "Zero-shot Learning (ZSL) enables classifiers to recognize classes unseen during training, commonly via generative two stage methods: (1) learn visual semantic correlations from seen classes; (2) synthesize unseen class features from semantics to train classifiers. In this paper, we identify spurious visual semantic correlations in existing generative ZSL worsened by scarce seen class samples and introduce two metrics to quantify spuriousness for seen and unseen classes. Furthermore, we point out a more critical bottleneck: existing unadaptive fully noised generators produce features disconnected from real test samples, which also leads to the spurious correlation. To enhance the visual-semantic correlations on both seen and unseen classes, we propose ZeroDiff++, a diffusion-based generative framework. In training, ZeroDiff++ uses (i) diffusion augmentation to produce diverse noised samples, (ii) supervised contrastive (SC) representations for instance level semantics, and (iii) multi-view discriminators with Wasserstein mutual learning to assess generated features. At generation time, we introduce (iv) Diffusion-based Test time Adaptation (DiffTTA) to adapt the generator using pseudo label reconstruction, and (v) Diffusion-based Test time Generation (DiffGen) to trace the diffusion denoising path and produce partially synthesized features that connect real and generated data, and mitigates data scarcity further. Extensive experiments on three ZSL benchmarks demonstrate that ZeroDiff++ not only achieves significant improvements over existing ZSL methods but also maintains robust performance even with scarce training data.",
-     "url": "https://doi.org/10.1109/tpami.2026.3728839",
-     "doi": "10.1109/tpami.2026.3728839",
-     "pdf": "https://nottingham-repository.worktribe.com/file/70020781/1/ZeroDiff",
-     "first_seen": "2026-11-17T13:40:25+09:00",
-     "abstract_ko": "ZSL(Zero-shot Learning)을 통해 분류자는 일반적으로 생성적 2단계 방법을 통해 훈련 중에 보이지 않는 클래스를 인식할 수 있습니다. (1) 표시된 클래스에서 시각적 의미 상관 관계를 학습합니다. (2) 의미론에서 분류자를 훈련시키기 위해 보이지 않는 클래스 기능을 합성합니다. 본 논문에서는 부족한 클래스 샘플로 인해 악화된 기존 생성 ZSL의 가짜 시각적 의미 상관 관계를 식별하고 보이는 클래스와 보이지 않는 클래스의 가짜 정도를 정량화하는 두 가지 측정항목을 도입합니다. 또한, 우리는 더 심각한 병목 현상을 지적합니다. 기존의 비적응 완전 잡음 생성기는 실제 테스트 샘플과 단절된 기능을 생성하며 이는 또한 허위 상관 관계로 이어집니다. 보이는 클래스와 보이지 않는 클래스 모두의 시각적 의미 상관 관계를 향상시키기 위해 확산 기반 생성 프레임워크인 ZeroDiff++를 제안합니다. 훈련에서 ZeroDiff++는 (i) 확산 증강을 사용하여 다양한 노이즈 샘플을 생성하고, (ii) 인스턴스 수준 의미론을 위한 감독 대조(SC) 표현을 사용하고, (iii) 생성된 특징을 평가하기 위해 Wasserstein 상호 학습을 갖춘 다중 뷰 판별자를 사용합니다. 생성 시간에는 (iv) 의사 레이블 재구성을 사용하여 생성기를 조정하는 DiffTTA(확산 기반 테스트 시간 적응)와 (v) 확산 노이즈 제거 경로를 추적하고 실제 데이터와 생성된 데이터를 연결하는 부분 합성 기능을 생성하는 확산 기반 테스트 시간 생성(DiffGen)을 도입하여 데이터 부족을 더욱 완화합니다. 3개의 ZSL 벤치마크에 대한 광범위한 실험은 Z가",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7204777974",
-     "topic": "ai-ml",
-     "origin": "OpenAlex",
-     "title": "KaleidoEye: A Large-Scale Dataset and Benchmark for Slippage Robust Gaze Tracking in HMDs",
-     "authors": [
-      "Yingxi Li",
-      "Xiaowei Bai",
-      "Liang Xie",
-      "Hao Su",
-      "Zhuoru Li",
-      "Feitian Zhang",
-      "Ye Yan",
-      "Erwei Yin"
-     ],
-     "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-     "date": "2026-08-31",
-     "abstract": "Egocentric gaze tracking is essential for immersive interaction on head-mounted displays (HMDs). However, existing studies typically assume a fixed and tightly fitted headset placement, overlooking the inevitable HMD slippage under real-world conditions. Although several datasets with variable wearing positions have been proposed, the lack of diverse and annotated slippage hinders slippage-robust gaze tracking research. In this paper, we present KaleidoEye, the first large-scale gaze tracking dataset with precisely quantified 6DoF slippage poses. It contains 1.75 million binocular images from 30 subjects, with gaze targets and curated eye-geometry annotations. By covering 11,130 slippage conditions, KaleidoEye captures extensive eye appearance distortions and gaze-space misalignments, enabling comprehensive studies of gaze-tracking under slippage. Based on this dataset, we propose EST-Gaze, a lightweight and slippage-robust gaze-tracking model for resource-constrained devices. By leveraging eye-edge-guided spatial transformations, EST-Gaze learns task-driven input alignment before gaze regression, thereby mitigating slippage-induced image-layout variations and feature-distribution shifts to improve gaze-estimation accuracy. Experimental results demonstrate that KaleidoEye significantly enhances the robustness of existing gaze-tracking models under headset slippage. Moreover, EST-Gaze achieves an average error of 2.53$^\\circ$∘ under slippage without test-time user recalibration, while maintaining real-time performance (40 FPS on HoloLens 2), achieving a favorable trade-off between accuracy and efficiency among the state-of-the-art approaches.",
-     "url": "https://doi.org/10.1109/tpami.2026.3729429",
-     "doi": "10.1109/tpami.2026.3729429",
-     "pdf": "",
-     "first_seen": "2026-11-17T13:40:25+09:00",
-     "abstract_ko": "자기 중심적 시선 추적은 헤드 마운트 디스플레이(HMD)의 몰입형 상호 작용에 필수적입니다. 그러나 기존 연구에서는 일반적으로 실제 조건에서 피할 수 없는 HMD 미끄러짐을 간과하고 고정되고 단단히 고정된 헤드셋 배치를 가정합니다. 다양한 착용 위치를 가진 여러 데이터 세트가 제안되었지만 다양하고 주석이 달린 미끄러짐이 부족하여 미끄러짐에 강한 시선 추적 연구를 방해합니다. 본 논문에서는 정확하게 정량화된 6DoF 미끄러짐 포즈를 갖춘 최초의 대규모 시선 추적 데이터 세트인 KaleidoEye를 제시합니다. 여기에는 응시 대상과 엄선된 눈 기하학 주석이 포함된 30명의 대상에서 얻은 175만 개의 쌍안경 이미지가 포함되어 있습니다. KaleidoEye는 11,130개의 미끄러짐 조건을 처리하여 광범위한 눈 모양 왜곡과 시선 공간 정렬 불량을 포착하여 미끄러짐 시 시선 추적에 대한 포괄적인 연구를 가능하게 합니다. 이 데이터 세트를 기반으로 우리는 리소스가 제한된 장치를 위한 가볍고 미끄러짐에 강한 시선 추적 모델인 EST-Gaze를 제안합니다. EST-Gaze는 눈 가장자리 유도 공간 변환을 활용하여 시선 회귀 전에 작업 기반 입력 정렬을 학습함으로써 미끄러짐으로 인한 이미지 레이아웃 변형 및 특징 분포 변화를 완화하여 시선 추정 정확도를 향상시킵니다. 실험 결과에 따르면 KaleidoEye는 헤드셋이 미끄러지는 상황에서 기존 시선 추적 모델의 견고성을 크게 향상시키는 것으로 나타났습니다. 또한 EST-Gaze는 테스트 시간 사용자 재보정 없이 미끄러짐 하에서 2.53$^\\circ$°의 평균 오류를 달성합니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7204782944",
-     "topic": "ai-ml",
-     "origin": "OpenAlex",
-     "title": "An Adaptive Dynamic Programming Framework for Pursuit–Evasion Games in Nonaffine Nonlinear Systems",
-     "authors": [
-      "Zhongyang Ming",
-      "Huaguang Zhang",
-      "Shuhang Yu",
-      "Xiangpeng Xie"
-     ],
-     "journal": "IEEE Transactions on Neural Networks and Learning Systems",
-     "date": "2026-08-31",
-     "abstract": "This article addresses the optimal control problem of nonlinear multiagent pursuit-evasion (PE) games and proposes a novel adaptive dynamic programming (ADP) framework that simultaneously accounts for intrateam cooperation and interteam antagonism. Subsequently, for the continuous-time, nonaffine, and nonlinear structure induced by the PE error dynamics, a $Q$ -function is defined, and a continuous-time $Q$ -learning recursion is derived via integral reinforcement learning. An actor-critic neural network architecture is then employed to approximate the $Q$ -function and the optimal policy, respectively. To address a key difficulty in Lyapunov stability analysis for the nonaffine case, where the actor-network weight-update rate is hard to construct as a negative-definite quadratic form in the weight error and thus does not readily yield uniformly ultimately bounded (UUB), a structured weight-update law is proposed along with a closed-loop stability proof. Under the stated compact-domain, persistent-excitation, and small-gain conditions, the closed-loop analysis establishes uniform ultimate boundedness of the system errors and the weight-estimation errors. Simulation results for a scenario with two pursuers against three evaders demonstrate that the pursuers can achieve capture.",
-     "url": "https://doi.org/10.1109/tnnls.2026.3699553",
-     "doi": "10.1109/tnnls.2026.3699553",
-     "pdf": "",
-     "first_seen": "2026-11-17T13:40:25+09:00",
-     "abstract_ko": "이 기사에서는 비선형 다중 에이전트 추적 회피(PE) 게임의 최적 제어 문제를 다루고 팀 내 협력과 팀 간 적대를 동시에 설명하는 새로운 적응형 동적 프로그래밍(ADP) 프레임워크를 제안합니다. 이어서 PE 오류 동역학에 의해 유도된 연속시간, 비친화 및 비선형 구조에 대해 $Q$ -함수를 정의하고 적분 강화 학습을 통해 연속시간 $Q$ 학습 재귀를 유도합니다. 그런 다음 배우 평론가 신경망 아키텍처를 사용하여 각각 $Q$ -함수와 최적 정책을 근사화합니다. 액터-네트워크 가중치 업데이트 비율이 가중치 오류에서 음의 명확한 2차 형식으로 구성하기 어렵고 따라서 UUB(Uniformly Ultimate Bounded)를 쉽게 산출하지 못하는 비친화 사례에 대한 Lyapunov 안정성 분석의 주요 어려움을 해결하기 위해 구조화된 가중치 업데이트 법칙이 폐쇄 루프 안정성 증명과 함께 제안됩니다. 명시된 컴팩트 도메인, 지속적 여기 및 작은 이득 조건에서 폐쇄 루프 분석은 시스템 오류와 가중치 추정 오류의 균일한 최종 경계를 설정합니다. 추적자 2명과 회피자 3명이 있는 시나리오의 시뮬레이션 결과는 추적자가 포획을 달성할 수 있음을 보여줍니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7204784695",
-     "topic": "ai-ml",
-     "origin": "OpenAlex",
-     "title": "When Semantically Consistent Encoding Meets View-Label Heterogeneity Modeling: A Unified Framework for Incomplete Multi-View Multi-Label Learning",
-     "authors": [
-      "Chengliang Liu",
-      "Bo Li",
-      "Bob Zhang",
-      "Yanghao Zhou",
-      "Jie Wen",
-      "Wenwu Wang"
-     ],
-     "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-     "date": "2026-08-31",
-     "abstract": "Incomplete multi-view multi-label learning requires not only robust semantic aggregation from partially observed views, but also label-aware exploitation of view-specific evidence. Existing approaches usually emphasize either shared representation learning or decision-level fusion. The former improves robustness against missing views, yet tends to compress label-discriminative view-specific cues into a single latent representation. The latter preserves individual view predictions, but often relies on fixed or globally learned fusion weights, ignoring that different labels of different instances may require different views. To address these limitations, this paper presents V2L, a unified representation-decision framework for incomplete multi-view multi-label classification. On the representation side, V2L constructs semantically consistent variational posteriors from incomplete views through a perturbation-aware encoding mechanism, which provides a stable shared semantic basis. On the decision side, V2L introduces an active view-label relevance modeling strategy that estimates instance-wise and label-wise view contributions, allowing each label prediction to adaptively select useful view-specific evidence. From the perspective of model architecture, these two important strategies are integrated into a unified framework through a hybrid fusion architecture, simultaneously meeting the requirements of cross-view semantic consistency and representational complementarity. Extensive experiments under both incomplete and complete settings show that V2L achieves leading performance on five benchmarks.",
-     "url": "https://doi.org/10.1109/tpami.2026.3728832",
-     "doi": "10.1109/tpami.2026.3728832",
-     "pdf": "https://arxiv.org/pdf/2609.07525",
-     "first_seen": "2026-11-17T13:40:25+09:00",
-     "abstract_ko": "불완전한 다중 뷰 다중 레이블 학습에는 부분적으로 관찰된 뷰의 강력한 의미 집합뿐만 아니라 뷰별 증거의 레이블 인식 활용도 필요합니다. 기존 접근 방식은 일반적으로 공유 표현 학습 또는 의사결정 수준 융합을 강조합니다. 전자는 누락된 뷰에 대한 견고성을 향상시키지만 레이블 식별 뷰별 큐를 단일 잠재 표현으로 압축하는 경향이 있습니다. 후자는 개별 뷰 예측을 유지하지만 고정되거나 전역적으로 학습된 융합 가중치에 의존하는 경우가 많으며, 서로 다른 인스턴스의 서로 다른 레이블에 서로 다른 뷰가 필요할 수 있다는 점을 무시합니다. 이러한 한계를 해결하기 위해 본 논문에서는 불완전한 다중 뷰 다중 레이블 분류를 위한 통합 표현 결정 프레임워크인 V2L을 제시합니다. 표현 측면에서 V2L은 안정적인 공유 의미 기반을 제공하는 섭동 인식 인코딩 메커니즘을 통해 불완전한 뷰에서 의미상 일관된 변형 사후를 구성합니다. 결정 측면에서 V2L은 인스턴스별 및 라벨별 뷰 기여도를 추정하는 활성 뷰-레이블 관련성 모델링 전략을 도입하여 각 레이블 예측이 유용한 뷰별 증거를 적응적으로 선택할 수 있도록 합니다. 모델 아키텍처의 관점에서 볼 때 이 두 가지 중요한 전략은 하이브리드 융합 아키텍처를 통해 통합 프레임워크로 통합되어 교차 뷰 의미론적 일관성 및 표현 상보성의 요구 사항을 동시에 충족합니다. 광범위한",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7204787973",
-     "topic": "ai-ml",
-     "origin": "OpenAlex",
-     "title": "MF-Mamba: A Multifrequency Mamba for the Joint Classification of HSI and LiDAR",
-     "authors": [
-      "Diling Liao",
-      "Junyi Liu",
-      "Tao Lai",
-      "Qingsong Wang",
-      "Haifeng Huang"
-     ],
-     "journal": "IEEE Transactions on Neural Networks and Learning Systems",
-     "date": "2026-08-31",
-     "abstract": "In recent years, deep learning (DL) has achieved excellent performance on the joint classification of hyperspectral images (HSIs) and light detection and ranging (LiDAR) data. However, the existing DL methods often struggle to capture both global and local spatial features simultaneously, resulting in inadequate modeling of long- and short-range spatial dependencies. Moreover, the inherent heterogeneity of multisource data complicates effective fusion. To address these issues, we propose a multifrequency Mamba (MF-Mamba) network for the HSI and LiDAR joint classification. First, a Toeplitz fusion module (TFM) is designed to enable multilevel feature interaction between modalities, thereby reducing discrepancies. Second, a global-local Mamba (GL-Mamba) module is presented, which employs a frequency-space processing strategy. Specifically, the discrete wavelet transform (DWT) is first applied to decompose features into low- and high-frequency components. These components are then efficiently enhanced by Mamba before being reconstructed via inverse DWT (IDWT). Finally, to overcome the limitations of conventional fusion methods in capturing complex feature interdependencies, a multisource cross fusion (MSCF) module is proposed to integrate high-level semantic features from heterogeneous data. Extensive experiments demonstrate that MF-Mamba outperforms the state-of-the-art joint HSI-LiDAR classification networks, highlighting its superiority and potential. The source code will be made available at https://github.com/Dilingliao/MF-Mamba.",
-     "url": "https://doi.org/10.1109/tnnls.2026.3722380",
-     "doi": "10.1109/tnnls.2026.3722380",
-     "pdf": "",
-     "first_seen": "2026-11-17T13:40:25+09:00",
-     "abstract_ko": "최근 몇 년 동안 딥 러닝(DL)은 초분광 이미지(HSI)와 빛 감지 및 거리 측정(LiDAR) 데이터의 공동 분류에서 뛰어난 성능을 달성했습니다. 그러나 기존 DL 방법은 전역 및 로컬 공간 특징을 동시에 캡처하는 데 어려움을 겪는 경우가 많아 장거리 및 단거리 공간 종속성에 대한 부적절한 모델링이 발생합니다. 더욱이, 다중 소스 데이터의 본질적인 이질성으로 인해 효과적인 융합이 복잡해집니다. 이러한 문제를 해결하기 위해 우리는 HSI와 LiDAR 공동 분류를 위한 다중 주파수 Mamba(MF-Mamba) 네트워크를 제안합니다. 첫째, TFM(Toeplitz 융합 모듈)은 양식 간의 다단계 기능 상호 작용을 활성화하여 불일치를 줄이도록 설계되었습니다. 둘째, 주파수 공간 처리 전략을 사용하는 글로벌-로컬 맘바(GL-Mamba) 모듈이 제시됩니다. 구체적으로, DWT(이산 웨이블릿 변환)가 먼저 적용되어 특징을 저주파 및 고주파 성분으로 분해합니다. 그런 다음 이러한 구성 요소는 IDWT(역 DWT)를 통해 재구성되기 전에 Mamba에 의해 효율적으로 향상됩니다. 마지막으로, 복잡한 특징 상호의존성을 포착하는 데 있어 기존 융합 방법의 한계를 극복하기 위해 이질적인 데이터로부터 높은 수준의 의미론적 특징을 통합하는 MSCF(Multisource Cross Fusion) 모듈이 제안되었습니다. 광범위한 실험을 통해 MF-Mamba가 최첨단 공동 HSI-LiDAR 분류 네트워크보다 성능이 뛰어나 우수성과 잠재력이 강조되는 것으로 나타났습니다. 소스 코드는 다음과 같습니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7204789909",
-     "topic": "ai-ml",
-     "origin": "OpenAlex",
-     "title": "Pose-Star++: Semantic–Visual Understanding for Fine-Grained Fashion Image Editing",
-     "authors": [
-      "Yuran Dong",
-      "Bo Du",
-      "Mang Ye"
-     ],
-     "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-     "date": "2026-08-31",
-     "abstract": "Fashion image editing demands high-dimensional, fine-grained control to follow personalized, unpredictable natural-language instructions. Yet current methods are limited by a fundamental trade-off: fashion-specific approaches offer structural accuracy but lack semantic flexibility, while general text-driven editors are semantically flexible but structurally inaccurate. To bridge this gap, we propose Pose-Star++, a training-free, plug-and-play framework that introduces two core innovations: an LVLM-based Understanding Module that shifts from word- to sentence-level semantic-visual comprehension, eliminating cumbersome instruction pre-parsing and enabling robust understanding of complex natural language; a Bidirectional Calibration Module that co-optimizes semantic and structural constraints through forward pose-guided and backward attention-guided refinement, achieving precise, whole-body-reachable region calibration even under challenging in-the-wild poses. We further contribute the first real-world-oriented fashion-editing benchmark with diverse data, instructions, and tasks, exposing long-overlooked practical challenges. Extensive experiments demonstrate that Pose-Star++ significantly outperforms existing methods in semantic alignment, pose robustness, and in-the-wild generalization across complex scenarios, advancing toward practical, user-guided fashion creation.",
-     "url": "https://doi.org/10.1109/tpami.2026.3728835",
-     "doi": "10.1109/tpami.2026.3728835",
-     "pdf": "",
-     "first_seen": "2026-11-17T13:40:25+09:00",
-     "abstract_ko": "패션 이미지 편집에서는 개인화되고 예측할 수 없는 자연어 지침을 따르기 위해 고차원적이고 세밀한 제어가 필요합니다. 그러나 현재의 방법은 근본적인 균형으로 인해 제한됩니다. 패션 관련 접근 방식은 구조적 정확성을 제공하지만 의미론적 유연성이 부족한 반면, 일반 텍스트 기반 편집기는 의미론적으로 유연하지만 구조적으로 부정확합니다. 이러한 격차를 해소하기 위해 우리는 두 가지 핵심 혁신을 도입하는 훈련이 필요 없는 플러그 앤 플레이 프레임워크인 Pose-Star++를 제안합니다. 즉, 단어 수준에서 문장 수준의 의미-시각적 이해로 전환하는 LVLM 기반 이해 모듈로, 번거로운 명령어 사전 분석을 제거하고 복잡한 자연어에 대한 강력한 이해를 가능하게 합니다. 전방 자세 유도 및 후방 주의 유도 개선을 통해 의미론적 및 구조적 제약 조건을 공동 최적화하여 까다로운 야생 자세에서도 정밀하고 전신에 도달할 수 있는 영역 교정을 달성하는 양방향 교정 모듈입니다. 우리는 다양한 데이터, 지침 및 작업을 통해 최초의 실제 세계 중심 패션 편집 벤치마크에 기여하고 오랫동안 간과되었던 실질적인 과제를 제시합니다. 광범위한 실험을 통해 Pose-Star++는 의미 체계 정렬, 포즈 견고성 및 복잡한 시나리오 전반의 실제 일반화 측면에서 기존 방법보다 훨씬 뛰어난 성능을 보여 실용적인 사용자 중심 패션 생성을 향해 발전하고 있음이 입증되었습니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7204809969",
-     "topic": "ai-ml",
-     "origin": "OpenAlex",
-     "title": "Learning Long-Form Movie Prior via Large Language Models",
-     "authors": [
-      "Jinheng Xie",
-      "Jiajun Feng",
-      "Mike Zheng Shou"
-     ],
-     "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-     "date": "2026-08-31",
-     "abstract": "Concepts in movies like characters, objects, and their positions and interactions, can be viewed as following an implicit prior. They are notably too complex to be comprehensively learned. Recent large language models have exhibited capacities in modeling text content even visual locations. Can these models work for learning movie prior? Instead of operating on pixel space, it is possible to represent movie prior using texts and visual locations like object bounding boxes and keypoints, which can be tokenized for consumption by language models. Due to the scarcity of suitable data, we curate the Storyboard20 K from movies to serve as a representative. It includes scripts, shot-by-shot keyframes, and fine-grained annotations of film sets and characters with consistent IDs, bounding boxes, and whole body keypoints. Hence, movies can be represented by a set of tokens and learned via next-token prediction. We validate that our approach can learn movie prior and sample professional storyboards, serving as guidance for visual story generation and even inspiration for movie creation.",
-     "url": "https://doi.org/10.1109/tpami.2026.3729756",
-     "doi": "10.1109/tpami.2026.3729756",
-     "pdf": "",
-     "first_seen": "2026-11-17T13:40:25+09:00",
-     "abstract_ko": "캐릭터, 사물, 위치 및 상호 작용과 같은 영화의 개념은 암묵적인 사전 설정을 따르는 것으로 볼 수 있습니다. 특히 포괄적으로 학습하기에는 너무 복잡합니다. 최근의 대규모 언어 모델은 시각적 위치까지 텍스트 내용을 모델링하는 능력을 보여주었습니다. 이 모델이 영화를 미리 학습하는 데 사용될 수 있나요? 픽셀 공간에서 작동하는 대신 언어 모델에서 사용하기 위해 토큰화할 수 있는 객체 경계 상자 및 키포인트와 같은 시각적 위치와 텍스트를 사용하여 영화를 먼저 표현할 수 있습니다. 적합한 데이터가 부족하여 영화에서 Storyboard20 K를 큐레이팅하여 대표 역할을 합니다. 여기에는 스크립트, 샷별 키프레임, 일관된 ID, 경계 상자 및 전신 키포인트가 있는 영화 세트 및 캐릭터의 세밀한 주석이 포함됩니다. 따라서 영화는 토큰 세트로 표현되고 다음 토큰 예측을 통해 학습될 수 있습니다. 우리는 우리의 접근 방식이 영화를 미리 학습하고 전문적인 스토리보드를 샘플링하여 시각적 스토리 생성을 위한 지침과 영화 제작에 대한 영감을 제공할 수 있음을 검증합니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7204812054",
-     "topic": "ai-ml",
-     "origin": "OpenAlex",
-     "title": "Event-Based Optical Flow Using Spatio-Temporal Registration",
-     "authors": [
-      "Zhichao Li",
-      "Arren Glover",
-      "Lorenzo Natale",
-      "Chiara Bartolozzi"
-     ],
-     "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-     "date": "2026-08-31",
-     "abstract": "Optical flow forms a fundamental information for various motion related vision problems: e.g. SLAM, visual odometry, and object motion estimation. Event cameras are ideal vision sensors for on-line, dynamic tasks that require optical flow estimation, as they have high temporal resolution, high dynamic range and low latency. However, efficiently decoding optical flow from events for high frequency operation while maintaining accuracy is still an open problem. Batch-based optical flow algorithms (CNN or contrast maximisation) accumulate event data over a short period of time and achieve state-of-the-art performance in terms of accuracy, but at the cost of algorithm latency and lower update rates (on par with traditional cameras). In contrast, event-by-event algorithms only compute flow vectors in small, local regions, achieving a lower latency, but losing accuracy when global information is ignored. In this paper, we introduce a spatio-temporal registration framework to increase accuracy of current state-of-the-art event-by-event flow estimation, while also introducing a twofold algorithm acceleration approach and a real-time implementation strategy to mitigate the impact of computation scaling with event rate. We evaluate our event-by-event optical flow algorithm on MVSEC, achieving state-of-the-art results for event-by-event algorithms, and performance comparable to batch-based methods. Our method is also computationally efficient, enabling processing of the higher resolution DSEC dataset, and is the only event-by-event algorithm tested to run completely in real-time. Furthermore, we demonstrate its effectiveness and efficiency through qualitative evaluations on the ECD and the high-resolution M3ED datasets. Finally, we introduce a moving object dataset, which is outside the autonomous driving domain, to evaluate the general applicability of the proposed optical flow algorithm.",
-     "url": "https://doi.org/10.1109/tpami.2026.3729469",
-     "doi": "10.1109/tpami.2026.3729469",
-     "pdf": "https://doi.org/10.5281/zenodo.22894729",
-     "first_seen": "2026-11-17T13:40:25+09:00",
-     "abstract_ko": "광학 흐름은 다양한 동작 관련 시력 문제에 대한 기본 정보를 형성합니다. SLAM, 시각적 주행 거리 측정 및 객체 모션 추정. 이벤트 카메라는 높은 시간 해상도, 높은 동적 범위 및 낮은 대기 시간을 갖기 때문에 광학 흐름 추정이 필요한 온라인 동적 작업에 이상적인 비전 센서입니다. 그러나 정확도를 유지하면서 고주파수 작동을 위한 이벤트로부터 광 흐름을 효율적으로 디코딩하는 것은 여전히 ​​해결되지 않은 문제입니다. 배치 기반 광학 흐름 알고리즘(CNN 또는 대비 최대화)은 짧은 시간 동안 이벤트 데이터를 축적하고 정확성 측면에서 최첨단 성능을 달성하지만 알고리즘 지연 시간과 낮은 업데이트 속도(기존 카메라와 동일)가 희생됩니다. 이와 대조적으로 이벤트별 알고리즘은 소규모 로컬 영역에서만 흐름 벡터를 계산하므로 대기 시간이 단축되지만 전역 정보가 무시되면 정확도가 떨어집니다. 본 논문에서는 현재 최첨단 이벤트별 흐름 추정의 정확성을 높이기 위한 시공간 등록 프레임워크를 소개하는 동시에 이벤트 비율에 따른 계산 스케일링의 영향을 완화하기 위한 이중 알고리즘 가속 접근 방식과 실시간 구현 전략도 도입합니다. 우리는 MVSEC에서 이벤트별 광학 흐름 알고리즘을 평가하여 이벤트별 알고리즘에 대한 최첨단 결과를 달성하고 배치 기반 방법에 필적하는 성능을 달성합니다. 우리의 방법은 또한 계산적으로 효율적이므로 더 높은 해상도를 처리할 수 있습니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7204820419",
-     "topic": "ai-ml",
-     "origin": "OpenAlex",
-     "title": "Multiscale Spatiotemporal Network With Reinforcement Learning for Predicting Multisensor Systems",
-     "authors": [
-      "Shijian Dong",
-      "Zhao Shi",
-      "Tianyu Yu",
-      "Meng Zhang"
-     ],
-     "journal": "IEEE Transactions on Neural Networks and Learning Systems",
-     "date": "2026-08-31",
-     "abstract": "To address the modeling challenges posed by multiscale temporal dependencies and sensor spatial correlations in multisensor systems, this article proposes a reinforcement learning-enhanced multiscale spatiotemporal deep network (MSTSDN-RL). Multiscale temporal convolutional networks with causal dilated convolutions are used to capture hierarchical temporal features with enlarged receptive fields, while adaptive graph structure learning and a multibranch graph convolution model capture dynamic sensor correlations. In addition, prediction correction is formulated as a Markov decision process, where reinforcement learning is introduced to sequentially optimize prediction results. Experiments on four C-MAPSS subsets achieve root mean square error (RMSE) values of 12.49, 13.11, 13.58, and 16.37, and Score values of 203.03, 601.25, 205.57, and 1156.88, respectively. On the XJTU-SY dataset, MSTSDN-RL obtains an average RMSE of 29.49 and mean absolute error (MAE) of 25.87. Comparisons with recent state-of-the-art methods, ablation studies, and robustness tests under noise and missing sensor data demonstrate the competitive accuracy, robustness, and generalization capability of the proposed method for aero-engine and rolling bearing prognostics.",
-     "url": "https://doi.org/10.1109/tnnls.2026.3725884",
-     "doi": "10.1109/tnnls.2026.3725884",
-     "pdf": "",
-     "first_seen": "2026-11-17T13:40:25+09:00",
-     "abstract_ko": "멀티센서 시스템에서 멀티스케일 시간 종속성과 센서 공간 상관 관계로 인해 발생하는 모델링 문제를 해결하기 위해 이 기사에서는 강화 학습 강화 멀티스케일 시공간 심층 네트워크(MSTSDN-RL)를 제안합니다. 인과 확장 컨볼루션을 갖춘 멀티스케일 시간 컨볼루션 네트워크는 확장된 수용 필드를 통해 계층적 시간 특징을 캡처하는 데 사용되며 적응형 그래프 구조 학습 및 다중 분기 그래프 컨볼루션 모델은 동적 센서 상관 관계를 캡처합니다. 또한 예측 수정은 Markov 결정 프로세스로 공식화되며 예측 결과를 순차적으로 최적화하기 위해 강화 학습이 도입됩니다. 4개의 C-MAPSS 하위 집합에 대한 실험에서는 각각 12.49, 13.11, 13.58 및 16.37의 평균 제곱근 오차(RMSE) 값과 203.03, 601.25, 205.57 및 1156.88의 점수 값을 달성했습니다. XJTU-SY 데이터 세트에서 MSTSDN-RL은 평균 RMSE 29.49와 평균 절대 오차(MAE) 25.87을 얻습니다. 최근의 최첨단 방법, 절제 연구, 소음 및 누락된 센서 데이터에 대한 견고성 테스트와의 비교는 항공기 엔진 및 롤링 베어링 예측을 위해 제안된 방법의 경쟁력 있는 정확성, 견고성 및 일반화 기능을 보여줍니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7204838167",
-     "topic": "ai-ml",
-     "origin": "OpenAlex",
-     "title": "Curriculum-GraphLLM: Joint Optimization of Architectures, Structures and Texts for Denoised Graph Neural Architecture Search",
-     "authors": [
-      "Xin Wang",
-      "Haibo Chen",
-      "肖林鑫",
-      "Zeyang Zhang",
-      "Wenwu Zhu"
-     ],
-     "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-     "date": "2026-08-31",
-     "abstract": "Graph neural architecture search (GNAS) aims to automatically identify effective GNN architectures for specific tasks, achieving competitive or even superior performance compared to manually designed architectures. However, existing GNAS methods fail to identify optimal architectures in the presence of structural and semantic noise, where structural noise refers to missing or redundant edges within the graph structure, and semantic noise denotes inaccurate node representations derived from ambiguous node features. In this paper, we address this problem for the first time via theoretical analyses and empirical evaluations. We discover that existing differentiable GNAS methods typically select architectures based on task-relevant information hidden in the graph, being highly sensitive to structural and semantic noise, which results in suboptimal selection of GNN architectures under noise. To handle the structural and semantic noise, we propose Curriculum-GraphLLM, a novel graphLLM framework for denoised graph neural architecture search whose core idea is to jointly optimize GNN architectures, graph structures, and textual semantics as a unified denoising process during architecture search. Specifically, we first develop a dynamic topology updating mechanism to adaptively adjust the graph structure. Then, we jointly optimize the GNN architecture and graph structure through a curriculum-based iterative updating approach. To deal with semantic noise on textattributed graphs (TAGs), we introduce LLMs as an auxiliary text modeling module to refine textual semantics and guide the co-optimization of text representations, graph structures, and GNN architectures. We conduct extensive experiments to show that our proposed Curriculum-GraphLLM achieves consistently competitive or superior performance compared with existing baselines.",
-     "url": "https://doi.org/10.1109/tpami.2026.3729108",
-     "doi": "10.1109/tpami.2026.3729108",
-     "pdf": "",
-     "first_seen": "2026-11-17T13:40:25+09:00",
-     "abstract_ko": "GNAS(그래프 신경 아키텍처 검색)는 특정 작업에 효과적인 GNN 아키텍처를 자동으로 식별하여 수동으로 설계된 아키텍처에 비해 경쟁력이 있거나 심지어 우수한 성능을 달성하는 것을 목표로 합니다. 그러나 기존 GNAS 방법은 구조적 및 의미적 잡음이 있는 경우 최적의 아키텍처를 식별하지 못합니다. 여기서 구조적 잡음은 그래프 구조 내의 누락되거나 중복된 가장자리를 나타내고 의미적 잡음은 모호한 노드 기능에서 파생된 부정확한 노드 표현을 나타냅니다. 본 논문에서는 이론적 분석과 경험적 평가를 통해 이 문제를 처음으로 다룬다. 우리는 기존의 차별화 가능한 GNAS 방법이 일반적으로 그래프에 숨겨진 작업 관련 정보를 기반으로 아키텍처를 선택하고 구조적 및 의미적 노이즈에 매우 민감하여 노이즈가 있는 GNN 아키텍처를 차선책으로 선택한다는 사실을 발견했습니다. 구조적 및 의미적 노이즈를 처리하기 위해 우리는 아키텍처 검색 중 통합된 노이즈 제거 프로세스로서 GNN 아키텍처, 그래프 구조 및 텍스트 의미론을 공동으로 최적화하는 것이 핵심 아이디어인 노이즈 제거된 그래프 신경 아키텍처 검색을 위한 새로운 graphLLM 프레임워크인 Curriculum-GraphLLM을 제안합니다. 구체적으로, 우리는 먼저 그래프 구조를 적응적으로 조정하기 위한 동적 토폴로지 업데이트 메커니즘을 개발합니다. 그런 다음 커리큘럼 기반 반복 업데이트 접근 방식을 통해 GNN 아키텍처와 그래프 구조를 공동으로 최적화합니다. 텍스트 속성 그래프(TAG)의 의미적 노이즈를 처리하려면",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7204785875",
-     "topic": "ai-ml",
-     "origin": "OpenAlex",
-     "title": "Toward a Causally-Inspired Evolving World Model for Vision-and-Language Navigation in Continuous Environments",
-     "authors": [
-      "Xuan Yao",
-      "Junyu Gao",
-      "Changsheng Xu"
-     ],
-     "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-     "date": "2026-08-31",
-     "abstract": "Vision-and-Language Navigation in Continuous Environments (VLN-CE) has emerged as a pivotal challenge in Embodied AI, requiring an agent to navigate 3D spaces guided by natural language instructions. Drawing inspiration from human cognition, world models provide a powerful paradigm by predicting environment dynamics and enabling reasoning beyond immediate observations. However, existing world model-based VLN methods remain static once trained - their representations rely on fixed correlation-based priors rather than adaptive causal structures, making them unable to accommodate evolving confounders and changing observation-action dependencies across environments. This rigidity leads to overfitting to training-specific patterns and degraded performance under distribution shifts. To address this limitation, we propose a causally-inspired evolving world modeling framework that formulates VLN-CE as a sequence of causal partially observable Markov decision processes. Our model learns unified latent states that integrate vision, language, and action, while addressing spurious correlations through a dual-level intervention mechanism: at the observation level, frequency-domain perturbations simulate superficial appearance variations to enhance perceptual robustness; at the representation level, cross-episode confounder buffers perform counterfactual substitution to approximate the influence of latent confounding factors. Beyond static world modeling, our framework continuously evolves, refining these proxy representations across episodes, enabling efficient adaptation to previously unseen environments. Building on this evolving causally-inspired foundation, our world model supports counterfactual reasoning and strengthens generalization across diverse navigation contexts. Extensive evaluations on established VLN-CE benchmarks demonstrate that our method outperforms existing approaches, delivering superior navigation performance across diverse scenarios. Real-world robot evaluations further validate the practicality of our approach. Code is available in the Supplementary Material.",
-     "url": "https://doi.org/10.1109/tpami.2026.3728426",
-     "doi": "10.1109/tpami.2026.3728426",
-     "pdf": "",
-     "first_seen": "2026-10-10T10:50:34+09:00",
-     "abstract_ko": "VLN-CE(Vision-and-Language Navigation in Continuous Environments)는 에이전트가 자연어 지침에 따라 3D 공간을 탐색해야 하는 Embodied AI의 중추적인 과제로 등장했습니다. 인간의 인지에서 영감을 얻은 세계 모델은 환경 역학을 예측하고 즉각적인 관찰 이상의 추론을 가능하게 함으로써 강력한 패러다임을 제공합니다. 그러나 기존 세계 모델 기반 VLN 방법은 훈련된 후에는 정적으로 유지됩니다. 해당 표현은 적응형 인과 구조가 아닌 고정된 상관 기반 사전에 의존하므로 진화하는 혼란 요인을 수용하고 환경 전반에 걸쳐 변화하는 관찰-작업 종속성을 수용할 수 없습니다. 이러한 경직성은 훈련별 패턴에 대한 과적합을 초래하고 분포 변화에 따라 성능이 저하됩니다. 이러한 제한 사항을 해결하기 위해 우리는 VLN-CE를 부분적으로 관찰 가능한 인과 관계가 있는 Markov 결정 프로세스의 시퀀스로 공식화하는 인과 관계에서 영감을 받은 진화하는 세계 모델링 프레임워크를 제안합니다. 우리 모델은 시각, 언어 및 행동을 통합하는 통합 잠재 상태를 학습하는 동시에 이중 수준 개입 메커니즘을 통해 허위 상관 관계를 해결합니다. 관찰 수준에서 주파수 영역 섭동은 표면적 외관 변화를 시뮬레이션하여 지각 견고성을 향상시킵니다. 표현 수준에서 교차 에피소드 혼란 요인 버퍼는 잠재적 혼란 요인의 영향을 근사화하기 위해 반대실적 대체를 수행합니다. 정적 세계 모델링을 넘어 우리의 프레임워크는 지속적으로 발전합니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W4407424148",
-     "topic": "ai-ml",
-     "origin": "OpenAlex",
-     "title": "Generative Distribution Prediction: A Unified Approach to Multimodal Learning",
-     "authors": [
-      "Xinyu Tian",
-      "Xiaotong Shen"
-     ],
-     "journal": "Machine Learning",
-     "date": "2026-08-31",
-     "abstract": "Accurate prediction for multimodal data-including tabular, textual, and visual inputs or outputs-is essential for advancing analytics across diverse application domains. Existing methods often struggle to integrate heterogeneous data types while maintaining strong predictive performance. We introduce Generative Distribution Prediction (GDP), a model-agnostic framework that leverages high-fidelity multimodal synthetic data generated from the conditional distribution of interest, such as via conditional diffusion models, to enhance prediction across both structured and unstructured modalities. GDP is compatible with any expressive generative model and naturally supports transfer learning for domain adaptation. We provide a rigorous theoretical foundation for GDP, establishing statistical guarantees on its predictive accuracy when diffusion models serve as the generative backbone. By estimating the underlying data-generating distribution and enabling loss-adapted risk minimization, GDP delivers accurate point predictions in broad multimodal settings. We empirically validate GDP on a range of supervised learning tasks, including adaptive quantile regression, modal regression, tabular prediction, image captioning, and question answering, demonstrating its versatility and effectiveness across domains.",
-     "url": "https://doi.org/10.1007/s10994-026-07148-1",
-     "doi": "10.1007/s10994-026-07148-1",
-     "pdf": "https://link.springer.com/content/pdf/10.1007/s10994-026-07148-1.pdf",
-     "first_seen": "2026-09-02T09:22:53+09:00",
-     "abstract_ko": "다양한 애플리케이션 도메인에 걸쳐 분석을 발전시키려면 표 형식, 텍스트, 시각적 입력 또는 출력을 포함한 다중 모드 데이터에 대한 정확한 예측이 필수적입니다. 기존 방법은 강력한 예측 성능을 유지하면서 이기종 데이터 유형을 통합하는 데 어려움을 겪는 경우가 많습니다. 조건부 확산 모델 등을 통해 관심 있는 조건부 분포에서 생성된 고충실도 다중 모드 합성 데이터를 활용하여 구조화된 양식과 구조화되지 않은 양식 모두에 대한 예측을 향상시키는 모델 독립적 프레임워크인 생성 분포 예측(GDP)을 소개합니다. GDP는 모든 표현 생성 모델과 호환되며 도메인 적응을 위한 전이 학습을 자연스럽게 지원합니다. 우리는 확산 모델이 생성 백본 역할을 할 때 예측 정확도에 대한 통계적 보장을 확립하여 GDP에 대한 엄격한 이론적 기초를 제공합니다. GDP는 기본 데이터 생성 분포를 추정하고 손실 적응형 위험 최소화를 지원함으로써 광범위한 다중 모드 설정에서 정확한 포인트 예측을 제공합니다. 우리는 적응형 분위수 회귀, 모달 회귀, 표 형식 예측, 이미지 캡션 및 질문 답변을 포함한 다양한 지도 학습 작업에 대해 GDP를 경험적으로 검증하여 도메인 전반에 걸친 다양성과 효율성을 입증합니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7125367568",
-     "topic": "ai-ml",
-     "origin": "OpenAlex",
-     "title": "InstructTime++: Time Series Classification with Multimodal Language Modeling via Implicit Feature Enhancement",
-     "authors": [
-      "Mingyue Cheng",
-      "Xiaoyu Tao",
-      "Huajian Zhang",
-      "Qi Liu",
-      "Zhiding Liu",
-      "Yucong Luo",
-      "Yiheng Chen",
-      "Enhong Chen"
-     ],
-     "journal": "ACM Transactions on Intelligent Systems and Technology",
-     "date": "2026-08-31",
-     "abstract": "Most existing time series classification methods follow a discriminative modeling paradigm that directly maps input sequences to one-hot encoded class labels. Although effective, this paradigm suffers from two inherent limitations: it is difficult to effectively exploit contextual features, and one-hot label distribution fails to capture the semantic relationships among classes. In this paper, we propose a novel framework, termed InstructTime, which reformulates time series classification as a multimodal generative task. The core idea is to treat continuous numerical sequences, discrete textual features, and task-specific instructions as multimodal inputs, while representing class labels as textual outputs, with classification realized through the generative capability of tuned language models (LMs). To bridge the modality gap, we introduce a time series discretization module that converts continuous numerical sequences into discrete temporal tokens, thereby alleviating the inconsistency between numerical and textual modalities. In addition, we employ an alignment projection layer together with a generative self-supervised pre-training strategy to enhance cross-modal representation alignment. Lastly, we further fine-tune the aligned language model with task-specific instructions to strengthen its multimodal reasoning capability. While InstructTime effectively models explicit contextual features, language models are generally not well-suited to capturing implicit features that are not directly observable from raw time series or contextual features, such as latent temporal and structural patterns. Based on the above analysis, we extend InstructTime to InstructTime++ by introducing an improved multimodal generative framework that additionally captures implicit features to compensate for the limited inductive bias of current LMs-based time series classifiers. In particular, InstructTime++ leverages a collection of specialized toolkits to automatically mine informative implicit patterns from multiple views of raw time series and contextual inputs. In this work, we instantiate this framework from two complementary perspectives by designing statistical feature extraction and vision–language–based image captioning for textual grounding. The discovered implicit features are subsequently translated into textual descriptions, enabling seamless integration with the original InstructTime framework. Finally, extensive experiments on multiple benchmark datasets demonstrate the superior performance of InstructTime++. This work further paves the way for agentic time series classification 1.",
-     "url": "https://doi.org/10.1145/3821437",
-     "doi": "10.1145/3821437",
-     "pdf": "https://arxiv.org/pdf/2601.14968",
-     "first_seen": "2026-09-02T09:22:53+09:00",
-     "abstract_ko": "대부분의 기존 시계열 분류 방법은 입력 시퀀스를 원-핫 인코딩된 클래스 레이블에 직접 매핑하는 차별적 모델링 패러다임을 따릅니다. 효과적이긴 하지만 이 패러다임은 두 가지 본질적인 한계를 안고 있습니다. 즉, 상황별 기능을 효과적으로 활용하기 어렵고 원-핫 레이블 배포는 클래스 간의 의미 관계를 포착하지 못합니다. 본 논문에서는 시계열 분류를 다중 모드 생성 작업으로 재구성하는 InstructTime이라는 새로운 프레임워크를 제안합니다. 핵심 아이디어는 연속적인 숫자 시퀀스, 개별 텍스트 기능 및 작업별 지침을 다중 모드 입력으로 처리하는 동시에 클래스 레이블을 텍스트 출력으로 표현하고, 조정된 언어 모델(LM)의 생성 기능을 통해 분류를 구현하는 것입니다. 양식 격차를 해소하기 위해 연속적인 숫자 시퀀스를 개별 시간 토큰으로 변환하여 숫자 양식과 텍스트 양식 간의 불일치를 완화하는 시계열 이산화 모듈을 도입합니다. 또한 교차 모달 표현 정렬을 향상시키기 위해 생성적 자기 감독 사전 학습 전략과 함께 정렬 투영 레이어를 사용합니다. 마지막으로, 다중 모드 추론 기능을 강화하기 위해 작업별 지침으로 정렬된 언어 모델을 더욱 미세 조정합니다. InstructTime은 명시적인 문맥 기능을 효과적으로 모델링하는 반면, 언어 모델은 일반적으로 다음과 같은 암시적 기능을 캡처하는 데 적합하지 않습니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7204750321",
-     "topic": "ai-ml",
-     "origin": "OpenAlex",
-     "title": "Coordination‐first or coordination‐last? AI agents in joint activity with human roles",
-     "authors": [
-      "David Alderson",
-      "David D. Woods"
-     ],
-     "journal": "AI Magazine",
-     "date": "2026-08-31",
-     "abstract": "Agentic AI is the latest round of advances intended to increase what machines can do by themselves. As new technological possibilities enable a wider range of valued and critical services for human stakeholders, the usual assumption is that merely deploying more capable software/AI agents will prove sufficient for carrying out a broader range of real‐world activities. However, the real world inevitably generates surprises—in the form of anomalies, unanticipated opportunities, or as system evolution expands relationships, pressures, and interdependencies—that challenge the system and create demands beyond what any agent or set of agents can handle on their own. Thus, coordinated joint activity becomes another important layer of system function, and when agents of any type lack this competency, system performance will have surpising limits. Unfortunately, software/AI agents have not yet been designed to carry out or support the foundations for coordinated activity. This paper contrasts Coordination‐First architectures that explicitly address the competencies and constraints of coordinated joint activity across multiple roles and layers with the current Coordination‐Last paradigm that focuses primarily on deploy‐fast‐and‐fix‐later strategies. We situate this debate in the context of recent results in theories of joint activity design and organized complexity. The result is new directions for architecting coordinated activity across human and software/AI agent roles in layered networked systems.",
-     "url": "https://doi.org/10.1002/aaai.70083",
-     "doi": "10.1002/aaai.70083",
-     "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aaai.70083",
-     "first_seen": "2026-09-02T09:22:53+09:00",
-     "abstract_ko": "Abstract Agentic AI는 기계가 스스로 수행할 수 있는 작업을 늘리기 위한 최신 기술입니다. 새로운 기술적 가능성이 인간 이해관계자를 위한 더 광범위하고 가치 있고 중요한 서비스를 가능하게 함에 따라, 일반적인 가정은 더 많은 능력을 갖춘 소프트웨어/AI 에이전트를 배포하는 것만으로도 더 광범위한 실제 활동을 수행하는 데 충분하다는 것이 입증된다는 것입니다. 그러나 현실 세계에서는 예외, 예상치 못한 기회의 형태로 또는 시스템 진화로 인해 관계, 압력 및 상호 의존성이 확장됨에 따라 시스템에 문제를 일으키고 에이전트 또는 에이전트 집합이 자체적으로 처리할 수 있는 수준을 넘어서는 수요를 창출하는 놀라움이 필연적으로 발생합니다. 따라서 조정된 공동 활동은 시스템 기능의 또 다른 중요한 계층이 되며, 모든 유형의 에이전트에 이러한 역량이 부족하면 시스템 성능이 놀라운 한계를 갖게 됩니다. 불행하게도 소프트웨어/AI 에이전트는 아직 조정된 활동을 위한 기반을 수행하거나 지원하도록 설계되지 않았습니다. 이 백서에서는 여러 역할과 계층에 걸쳐 조정된 공동 활동의 역량과 제약을 명시적으로 해결하는 조정 우선 아키텍처와 주로 빠른 배포 및 수정 전략에 초점을 맞춘 현재 조정 마지막 패러다임을 대조합니다. 우리는 공동 활동 설계 및 조직화된 복잡성 이론에 대한 최근 결과의 맥락에서 이 논쟁을 진행합니다. 그 결과 인간과 소프트웨어/AI 에이전트 역할 전반에 걸쳐 조정된 활동을 설계하기 위한 새로운 방향이 제시되었습니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7204760798",
-     "topic": "ai-ml",
-     "origin": "OpenAlex",
-     "title": "Comparing urban network morphologies: a new living metric and a framework for evaluating procedurally generated city layouts",
-     "authors": [
-      "Cameron Dobbie",
-      "Anders Johansson"
-     ],
-     "journal": "EPJ Data Science",
-     "date": "2026-08-31",
-     "abstract": "With the world population increasing, new living areas must be created to accommodate the increased number of people. The designs of most existing cities have a series of well-documented limitations. For example, some cities have serious traffic congestion problems, while others are unsafe. There is a lot of research on methods of improving parts of existing cities, and in many cases the improvement of a city is a constant and ongoing process. However, this research is limited by a few key factors: it is applied to the designs of current cities; it typically focuses on specific, localised issues; and it typically aims to fulfill a single objective, rather than examining the trade-off involved when analysing all aspects of a city at once. Recently, cities such as The Line (Neom) project in Saudi Arabia, and Brasilia and Canberra before it, have been designed and built from scratch. These projects often make bold claims that their designs are “optimal” in some regard. We introduce a novel “living metric” to quantify the degree of hierarchical living structure (a property associated with organically developed cities) in a city’s road network, and validate it by applying it to six real cities. As a proof of concept, we also demonstrate that this and two further metrics - population density (space efficiency) and mean circuity (travel efficiency) - can be applied to hypothetical city designs. To do this, we introduce CitySprout , a novel procedural road network generator, and generate cities of four distinct morphologies, or “grammars”. We study current examples of planned cities, and discuss the fundamental limitations of attempting to optimise cities based only on the underlying road network. We then demonstrate that different urban morphologies perform better at different metrics, highlighting that optimising a road network is inherently metric-dependent and therefore cannot converge on the “optimal” urban form. We find that a Grid structure maximises population density (under a set of clearly defined assumptions about population distribution); an Organic structure exhibits the most hierarchical “living structure”; and a Line structure minimises the required detours for cross-city travel. These differences highlight the trade-off between competing urban objectives.",
-     "url": "https://doi.org/10.1140/epjds/s13688-026-00694-7",
-     "doi": "10.1140/epjds/s13688-026-00694-7",
-     "pdf": "https://link.springer.com/content/pdf/10.1140/epjds/s13688-026-00694-7.pdf",
-     "first_seen": "2026-09-02T09:22:53+09:00",
-     "abstract_ko": "세계 인구가 증가함에 따라 증가된 인구를 수용할 수 있는 새로운 생활 공간이 창출되어야 합니다. 대부분의 기존 도시의 디자인에는 잘 문서화된 일련의 제한 사항이 있습니다. 예를 들어, 일부 도시는 심각한 교통 혼잡 문제를 안고 있는 반면, 다른 도시는 안전하지 않습니다. 기존 도시의 일부를 개선하는 방법에 대한 연구가 많이 있으며, 많은 경우 도시의 개선은 지속적이고 지속적인 과정입니다. 그러나 이 연구는 몇 가지 핵심 요소로 인해 제한됩니다. 현재 도시의 디자인에 적용됩니다. 일반적으로 특정하고 지역화된 문제에 중점을 둡니다. 일반적으로 도시의 모든 측면을 한 번에 분석할 때 관련된 장단점을 조사하기보다는 단일 목표를 달성하는 것을 목표로 합니다. 최근에는 사우디아라비아의 The Line(Neom) 프로젝트와 그 이전의 브라질리아, 캔버라 등의 도시가 처음부터 설계 및 건설되었습니다. 이러한 프로젝트는 종종 자신의 디자인이 어떤 면에서 \"최적\"이라고 대담하게 주장합니다. 도시의 도로망에서 계층적 생활 구조(유기적으로 발전한 도시와 관련된 속성)의 정도를 정량화하고 이를 6개 실제 도시에 적용하여 검증하는 새로운 “생활 지표”를 도입합니다. 개념 증명으로 우리는 인구 밀도(공간 효율성)와 평균 회로(여행 효율성)라는 두 가지 추가 지표를 가상의 도시 설계에 적용할 수 있음을 보여줍니다. 이를 위해 새로운 절차적 도로 네트워크 생성기인 CitySprout와 Gene을 소개합니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7204769720",
-     "topic": "ai-ml",
-     "origin": "OpenAlex",
-     "title": "Deep Ethics Integration in Technology Research and Development: Bridging the Principles-to-Practice Gap in AI Ethics – and Elsewhere",
-     "authors": [
-      "Sabine Ammon"
-     ],
-     "journal": "Philosophy & Technology",
-     "date": "2026-08-31",
-     "abstract": "In this paper I investigate how integrating ethics deeply into technology research and development can help developers overcome a major obstacle in the ethical alignment of innovation processes, namely, the “principles-to-practice gap”. By reference to a specific ethics intervention made by Berlin Ethics Lab featuring an AI system under development, I show that the gap is not about a failure to operationalize principles for research and development practice, but rather that it originates in divergent styles of thinking: ethical reflection and design thinking. Based on these insights, I elucidate how ethical reflection can be integrated on a foundational level into research and development processes. An essential starting point is the creation of a space for reflection to explore potential designs, a space dedicated to contextualizing and re-conceptualizing technology. This enables an ethical reframing of the design problem, systematic ethical analysis, and an assessment of potential implications. I conclude by presenting the ways in which this approach of deep ethics integration challenges other approaches to integrating ethics at an early stage (such as embedded ethics, STIR, VCIO, ethics by design, and value sensitive design) and demonstrating what additional benefits it has to offer.",
-     "url": "https://doi.org/10.1007/s13347-026-01134-0",
-     "doi": "10.1007/s13347-026-01134-0",
-     "pdf": "https://link.springer.com/content/pdf/10.1007/s13347-026-01134-0.pdf",
-     "first_seen": "2026-09-02T09:22:53+09:00",
-     "abstract_ko": "Abstract 이 논문에서 나는 기술 연구 및 개발에 윤리를 깊이 통합하는 것이 개발자가 혁신 프로세스의 윤리적 조정에서 주요 장애물, 즉 \"원칙과 실천의 격차\"를 극복하는 데 어떻게 도움이 될 수 있는지 조사합니다. 개발 중인 AI 시스템을 특징으로 하는 베를린 윤리 연구소(Berlin Ethics Lab)의 특정 윤리적 개입을 참조하여, 나는 그 격차가 연구 및 개발 실무에 대한 원칙을 운용하지 못한 데서 비롯된 것이 아니라 오히려 다양한 사고 스타일, 즉 윤리적 성찰과 디자인 사고에서 비롯된다는 점을 보여줍니다. 이러한 통찰력을 바탕으로 윤리적 성찰이 연구 개발 프로세스의 기본 수준에서 어떻게 통합될 수 있는지 설명합니다. 필수적인 출발점은 잠재적인 디자인을 탐구하기 위한 성찰 공간, 기술을 맥락화하고 재개념화하는 데 전념하는 공간을 만드는 것입니다. 이를 통해 설계 문제의 윤리적 재구성, 체계적인 윤리적 분석, 잠재적 영향 평가가 가능해집니다. 나는 이러한 심층적인 윤리 통합 접근 방식이 초기 단계에서 윤리를 통합하는 다른 접근 방식(내재된 윤리, STIR, VCIO, 설계에 따른 윤리, 가치에 민감한 설계 등)에 도전하는 방식을 제시하고 이것이 제공하는 추가 이점을 보여줌으로써 결론을 내립니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7204808026",
-     "topic": "ai-ml",
-     "origin": "OpenAlex",
-     "title": "Real-time triadic mediation: AI, epistemic symmetry, and preventive access to justice",
-     "authors": [
-      "Lior Gazit"
-     ],
-     "journal": "AI and Ethics",
-     "date": "2026-08-31",
-     "abstract": "Millions navigate legal disputes without reliable knowledge of what the law establishes in their situation, and meet counterparties whose assumptions are mistaken in a different direction. This article develops real-time triadic mediation: an institutional model in which an AI system supplies simultaneous, source-grounded framework analysis to both parties in an emerging dispute, before positions harden. The model is preventive, bilateral, and framework-focused. Three premises support it, each defended and each bounded. The theoretical premise is that legal sources are constitutive, so that holdings retrieved under a doctrinally weighted scheme can support reliable framework guidance; the claim attaches to authority-weighted retrieval over a curated corpus rather than to statistical regularity across a mass of rulings, and does not survive the move to genuinely novel questions. The empirical premise is that divergent framework beliefs drive some share of escalation; legal needs research shows that this share has never been measured, and that the more prominent barrier is failure to characterise a problem as legal at all, so the premise is advanced as a hypothesis. The feasibility premise is that retrieval-augmented systems can reach the required reliability; preregistered evaluation of commercial legal research tools indicates they do not yet, which makes threshold conditions for deployment part of the model itself. Four worked examples illustrate the model, including one in which epistemic symmetry leaves the weaker party worse off. The article closes by arguing that non-deployment is itself a choice with distributive consequences, needing justification once the stated reliability conditions are met.",
-     "url": "https://doi.org/10.1007/s43681-026-01351-5",
-     "doi": "10.1007/s43681-026-01351-5",
-     "pdf": "https://link.springer.com/content/pdf/10.1007/s43681-026-01351-5.pdf",
-     "first_seen": "2026-09-02T09:22:53+09:00",
-     "abstract_ko": "수백만 명이 자신의 상황에서 법이 정하는 바에 대한 확실한 지식 없이 법적 분쟁을 헤쳐나가며, 가정이 다른 방향으로 잘못된 상대방을 만납니다. 이 기사에서는 입장이 굳어지기 전에 AI 시스템이 새로운 분쟁에서 양 당사자에게 동시에 소스 기반 프레임워크 분석을 제공하는 제도적 모델인 실시간 삼중 중재를 개발합니다. 이 모델은 예방적이고 양측적이며 프레임워크 중심입니다. 이를 뒷받침하는 세 가지 전제가 각각 방어되고 각각 경계를 이루고 있습니다. 이론적 전제는 법적 출처가 구성적이므로 교리적 가중치 체계에 따라 검색된 보유 자료가 신뢰할 수 있는 프레임워크 지침을 뒷받침할 수 있다는 것입니다. 이 주장은 대량의 판결에 대한 통계적 규칙성보다는 선별된 자료에 대한 권위 가중치 검색에 첨부되며 진정으로 새로운 질문으로의 이동에서 살아남지 못합니다. 경험적 전제는 다양한 프레임워크 신념이 어느 정도 확대를 주도한다는 것입니다. 법적 요구에 대한 연구에 따르면 이 비율은 측정된 적이 없으며, 더 두드러진 장벽은 문제를 전혀 합법적인 것으로 특성화하지 못하는 것이므로 전제가 가설로 발전합니다. 타당성 전제는 검색 증강 시스템이 필요한 신뢰성에 도달할 수 있다는 것입니다. 상법 조사 도구에 대한 사전 등록된 평가에서는 아직 그렇지 않은 것으로 나타나 배포에 대한 임계 조건이 모델 자체의 일부가 됩니다. 네 가지 작업 예제는 다음을 포함하여 모델을 설명합니다.",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7204811621",
-     "topic": "ai-ml",
-     "origin": "OpenAlex",
-     "title": "From algorithmic assistance to ethical engagement: a mixed-method investigation of AI-enhanced retail technologies and consumer trust formation",
-     "authors": [
-      "Wahidur Rahman"
-     ],
-     "journal": "AI and Ethics",
-     "date": "2026-08-31",
-     "abstract": "",
-     "url": "https://doi.org/10.1007/s43681-026-01352-4",
-     "doi": "10.1007/s43681-026-01352-4",
-     "pdf": "",
-     "first_seen": "2026-09-02T09:22:53+09:00",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7204818442",
-     "topic": "ai-ml",
-     "origin": "OpenAlex",
-     "title": "From AI readiness to accountable centaur readiness: organizational governance of human–AI decision-making in digital government",
-     "authors": [
-      "Juliano Nunes Alves",
-      "Hsien‐Lee Tseng"
-     ],
-     "journal": "AI and Ethics",
-     "date": "2026-08-31",
-     "abstract": "",
-     "url": "https://doi.org/10.1007/s43681-026-01343-5",
-     "doi": "10.1007/s43681-026-01343-5",
-     "pdf": "",
-     "first_seen": "2026-09-02T09:22:53+09:00",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7204822260",
-     "topic": "ai-ml",
-     "origin": "OpenAlex",
-     "title": "Something looks fishy! A philosophical exploration of AI for marine conservation",
-     "authors": [
-      "Mark Ryan",
-      "Paulan Korenhof"
-     ],
-     "journal": "AI and Ethics",
-     "date": "2026-08-31",
-     "abstract": "Increased pollution, traffic, overfishing, and climate change threaten fish populations, their habitats, and the sustainability of marine ecosystems. To develop environmental policies that support the conservation of sustainable ocean ecosystems and foster biodiversity, the use of artificial intelligence (AI) is proposed to improve knowledge production on various fish species. These fishial recognition systems (FRS) integrate machine learning, deep learning, convolutional neural networks, computer vision, drones, and robots to identify fish species, monitor endangered populations, track migration patterns, detect illegal fishing, and even track and kill invasive species. While these FRS are employed for biodiversity protection, they may change practices, shift relations, and shape the production of new knowledge and access thereto. The technical community actively adopts FRS, but the ways this technology affects fish, humans, and their shared environments remain underexplored. Therefore, this article conducts philosophically informed, exploratory research into the implications of FRS to address the central research question: how do FRS affect fish in open waters? This paper analyses the technical literature and draws on various bodies of philosophical and social science research to identify the main social and ethical considerations of FRS. It identifies potential (intentional and unintentional) biases found in the data, algorithms, or applications of FRS. It also explores the potential physical and emotional harm to fish caused by underwater FRS. FRS may further exacerbate anthropocentric, quantification, and power asymmetries between humans and fish. In response, this paper develops a fish-centric approach to the development, deployment, and use of FRS.",
-     "url": "https://doi.org/10.1007/s43681-026-01312-y",
-     "doi": "10.1007/s43681-026-01312-y",
-     "pdf": "https://link.springer.com/content/pdf/10.1007/s43681-026-01312-y.pdf",
-     "first_seen": "2026-09-02T09:22:53+09:00",
-     "abstract_ko": "오염 증가, 교통량 증가, 남획, 기후 변화로 인해 어류 개체수, 서식지, 해양 생태계의 지속 가능성이 위협받고 있습니다. 지속 가능한 해양 생태계의 보전을 지원하고 생물 다양성을 육성하는 환경 정책을 개발하기 위해 인공 지능(AI)을 사용하여 다양한 어종에 대한 지식 생산을 향상시킬 것을 제안합니다. 이러한 어류 인식 시스템(FRS)은 기계 학습, 딥 러닝, 컨볼루셔널 신경망, 컴퓨터 비전, 드론 및 로봇을 통합하여 어종을 식별하고, 멸종 위기에 처한 개체수를 모니터링하고, 이주 패턴을 추적하고, 불법 어업을 감지하고, 침입종을 추적하고 죽이기까지 합니다. 이러한 FRS는 생물다양성 보호를 위해 사용되지만 관행을 바꾸고, 관계를 바꾸고, 새로운 지식의 생산과 그에 대한 접근을 형성할 수 있습니다. 기술 커뮤니티에서는 FRS를 적극적으로 채택하고 있지만 이 기술이 어류, 인간 및 공유 환경에 영향을 미치는 방식은 아직 연구가 부족합니다. 따라서 이 기사는 핵심 연구 질문인 FRS가 개방 수역의 어류에 어떤 영향을 미치는가를 다루기 위해 FRS의 의미에 대한 철학적 정보를 바탕으로 탐구적인 연구를 수행합니다. 이 논문은 FRS의 주요 사회적, 윤리적 고려 사항을 식별하기 위해 기술 문헌을 분석하고 다양한 철학 및 사회 과학 연구 기관을 활용합니다. 이는 FRS의 데이터, 알고리즘 또는 응용 프로그램에서 발견되는 잠재적인(의도적 및 비의도적) 편향을 식별합니다. 그것은 또한 일을 탐구",
-     "is_new": false
     }
    ]
   },
   {
    "key": "e-gov",
    "name": "전자정부·디지털행정",
-   "count": 434,
-   "new_count": 2,
+   "count": 441,
+   "new_count": 10,
    "papers": [
+    {
+     "id": "oa:W7254911214",
+     "topic": "e-gov",
+     "origin": "OpenAlex",
+     "title": "Digital transformation readiness and policy capacity in Europe: a policy scorecard of the EU-27",
+     "authors": [
+      "Ioannis M. Zervas",
+      "Emmanouil Stiakakis"
+     ],
+     "journal": "Digital Policy Regulation and Governance",
+     "date": "2026-12-29",
+     "abstract": "Purpose This study aims to examine digital transformation readiness and policy capacity across the EU-27 by assessing whether national strengths in fiscal resilience, digital-technological human capital, digital interaction capacity and economic and labour-market capacity are balanced or uneven. Design/methodology/approach A descriptive secondary-data scorecard was constructed using 12 Eurostat indicators for 2019–2025. Indicators were organised into four dimensions, directionally adjusted, normalised annually through min–max transformation and aggregated using equal weighting. Country performance was evaluated through overall readiness, cross-dimensional dispersion and relative movement between 2019 and 2025. These measures were then used to classify countries into integrated readiness profiles. Findings Luxembourg, Denmark, the Netherlands, Sweden and Finland lead the overall scorecard, but their high scores conceal marked internal imbalances. Ireland, Germany, Austria, Cyprus, Czechia and Malta display more coherent readiness structures despite lower rankings. Spain illustrates a use-intensive but capacity-constrained profile, with stronger digital interaction capacity than digital-technological human capital and economic and labour-market capacity. Greece ranks last overall but shows positive relative movement, while Slovenia, France, Hungary and Italy combine weaker readiness with unfavourable dynamics. Originality/value The study complements existing digital-readiness assessments by examining level, balance and relative movement together. It also distinguishes digital interaction from the specialised human-capital and productive capacities required to sustain deeper transformation. The resulting scorecard provides a governance-oriented policy diagnostic for identifying where national capacity is aligned, fragmented, catching up or persistently constrained.",
+     "url": "https://doi.org/10.1108/dprg-07-2026-0459",
+     "doi": "10.1108/dprg-07-2026-0459",
+     "pdf": "",
+     "first_seen": "2026-12-30T11:52:47+09:00",
+     "abstract_ko": "목적 본 연구의 목표는 재정 탄력성, 디지털 기술 인적 자본, 디지털 상호 작용 역량, 경제 및 노동 시장 역량에 대한 국가적 강점이 균형을 이루고 있는지 여부를 평가하여 EU 27개국 전체에서 디지털 전환 준비 상태와 정책 역량을 조사하는 것입니다. 설계/방법론/접근법 설명적인 2차 데이터 스코어카드는 2019~2025년 12개 Eurostat 지표를 사용하여 구성되었습니다. 지표는 4가지 차원으로 구성되었으며 방향에 따라 조정되었으며 최소-최대 변환을 통해 매년 정규화되었으며 동일한 가중치를 사용하여 집계되었습니다. 국가 성과는 2019년부터 2025년까지 전반적인 준비 상태, 차원 간 분산 및 상대적 이동을 통해 평가되었습니다. 그런 다음 이러한 측정값을 사용하여 국가를 통합된 준비 프로필로 분류했습니다. 조사 결과 룩셈부르크, 덴마크, 네덜란드, 스웨덴, 핀란드가 전체 점수표에서 선두를 달리고 있지만 이들의 높은 점수에는 현저한 내부 불균형이 숨겨져 있습니다. 아일랜드, 독일, 오스트리아, 키프로스, 체코, 몰타는 낮은 순위에도 불구하고 보다 일관성 있는 준비 구조를 보여줍니다. 스페인은 디지털 기술 인적 자본과 경제 및 노동 시장 역량보다 디지털 상호 작용 역량이 더 강력하여 사용 집약적이지만 용량이 제한된 프로필을 보여줍니다. 그리스는 전체 순위에서 최하위지만 긍정적인 상대적 움직임을 보이는 반면, 슬로베니아, 프랑스, ​​헝가리, 이탈리아는 약한 준비 상태와 불리한 역학 관계를 결합합니다. 독창성/가치 이 연구는 기존의 디지털 준비성을 보완합니다.",
+     "is_new": true
+    },
+    {
+     "id": "oa:W7254874818",
+     "topic": "e-gov",
+     "origin": "OpenAlex",
+     "title": "Digitalization and longevity: Persistent transitions, pre-existing trajectories, and identification in a global panel",
+     "authors": [
+      "Bui Phan Nha Khanh",
+      "Quang Binh Bui"
+     ],
+     "journal": "Telecommunications Policy",
+     "date": "2026-12-28",
+     "abstract": "",
+     "url": "https://doi.org/10.1016/j.telpol.2026.103388",
+     "doi": "10.1016/j.telpol.2026.103388",
+     "pdf": "",
+     "first_seen": "2026-12-30T11:52:47+09:00",
+     "is_new": true
+    },
+    {
+     "id": "oa:W7254876650",
+     "topic": "e-gov",
+     "origin": "OpenAlex",
+     "title": "State allocation at the market gate: Allocation regularities and regulatory disclosure in China's video-game licensing register",
+     "authors": [
+      "Yiping Cao"
+     ],
+     "journal": "Telecommunications Policy",
+     "date": "2026-12-28",
+     "abstract": "",
+     "url": "https://doi.org/10.1016/j.telpol.2026.103385",
+     "doi": "10.1016/j.telpol.2026.103385",
+     "pdf": "https://doi.org/10.1016/j.telpol.2026.103385",
+     "first_seen": "2026-12-30T11:52:47+09:00",
+     "is_new": true
+    },
     {
      "id": "oa:W7254773672",
      "topic": "e-gov",
@@ -92385,6 +92073,91 @@
      "first_seen": "2026-12-03T02:40:53+09:00",
      "abstract_ko": "중산층 및 고소득 국가에서 디지털 모니터링 기술이 확산되면서 자녀의 안전과 복지에 대한 위험에 대한 우려가 깊어짐에 따라 어머니가 자녀를 지속적으로 감독해야 한다는 기대가 강화되었습니다. 그러나 부모의 가정용 CCTV 카메라 채택을 고려하거나 CCTV 카메라를 사용하는 어머니가 자녀의 개인 정보 보호를 강조하는 규범과 비디오 모니터링을 어떻게 조화시키는지 조사한 연구는 거의 없습니다. 본 연구는 2023년부터 2025년까지 중국의 여러 도시에서 6~14세 어린이의 어머니 22명을 대상으로 한 질적 인터뷰 데이터를 활용하여 그들이 어떻게 가정용 CCTV 카메라 사용을 정당화하고 동시에 자녀의 사생활을 존중한다고 주장하는지 탐구합니다. 데이터는 어머니들이 공간적, 시간적, 관계적 세 가지 규범적 프라이버시 경계를 참조하여 CCTV 모니터링을 정당화함을 보여줍니다. 분석에서는 CCTV 카메라 주변에 이러한 경계를 구축하는 어머니의 인지 전략을 개념화하여 CCTV 카메라 사용이 사회적으로 허용되는 것처럼 보이도록 '합법적인 경계 모니터링'을 제안합니다. 결론은 합법적인 경계 모니터링이 이러한 침입 기술을 정상화하고 디지털화 가족 내외의 개인 정보 보호 규범과 개인 정보 보호 경계를 누적적으로 재구성하기 위한 중요한 메커니즘으로 식별합니다.",
      "is_new": false
+    },
+    {
+     "id": "kci:ART003420124",
+     "topic": "e-gov",
+     "origin": "KCI",
+     "title": "통합적 AX 촉진환경이 AI 활용 확대 의도에 미치는 영향: 데이터 활용 용이성과 AI 활용 신뢰의 매개효과를 중심으로",
+     "authors": [
+      "서수아"
+     ],
+     "journal": "한국IT정책경영학회 논문지",
+     "date": "2026-12",
+     "abstract": "본 연구는 보안 통제, 데이터 등급 분류, AI 활용 인프라로 구성된 통합적 AX 촉진환경이 데이터 활용 용이성과 AI 활용 신뢰를 거쳐 AI 활용 확대 의도에 미치는 영향을 분석하였다. 공공·민간 AI 활용 종사자 100명을 분석한 결과, 두 매개효과가 모두 유의하였다. 이는 AX 환경이 데이터를 차단하기보다 안전하게 활용하도록 설계되어야 함을 보여준다.",
+     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003420124",
+     "doi": "",
+     "pdf": "",
+     "first_seen": "2026-12-30T11:52:47+09:00",
+     "is_new": true
+    },
+    {
+     "id": "kci:ART003419716",
+     "topic": "e-gov",
+     "origin": "KCI",
+     "title": "빅데이터 분석 기법을 활용한 친환경 자동차 보급 활성화 영향 요인 도출",
+     "authors": [
+      "전준헌"
+     ],
+     "journal": "한국IT정책경영학회 논문지",
+     "date": "2026-12",
+     "abstract": "본 연구는 기후변화와 유가 상승에 대응하여 전기차 보급을 활성화하는 핵심 요인을 규명하고자 2019~2021년 공공 빅데이터를 분석하였다. 정부 보조금, 충전 인프라, 지역별 소득 및 인구 구조가 보급 대수에 미치는 영향력을 실증적으로 분석한 결과 전기차 확산은 단순한 경제적 유인을 넘어 지역의 구조적 특성에 민감하게 반응함을 확인하였다. 이를 통해 시장 성숙도에 따른 인프라 확충과 지역 맞춤형 정책 설계의 필요성을 제안하며 향후 친환경 교통 정책 수립을 위한 기초 자료를 제공하고자 한다.",
+     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003419716",
+     "doi": "",
+     "pdf": "",
+     "first_seen": "2026-12-30T11:52:47+09:00",
+     "is_new": true
+    },
+    {
+     "id": "kci:ART003419754",
+     "topic": "e-gov",
+     "origin": "KCI",
+     "title": "생성형 AI 기반 기초 SW 교육의 학습 역량 및 학습 효과 인식 분석",
+     "authors": [
+      "전준헌"
+     ],
+     "journal": "한국IT정책경영학회 논문지",
+     "date": "2026-12",
+     "abstract": "본 연구는 생성형 AI 기반 기초 SW 교양교육에 참여한 대학생을 대상으로 생성형 AI 활용 역량과 SW 학습 역량 및 학습 효과에 대한 인식을 분석하는 데 목적이 있다. 대학생 113명의 설문조사 결과를 분석한 결과 생성형 AI를 활용한 정보 탐색, 컴퓨팅 사고력 및 프로그래밍 기초 개념 이해에 대해 전반적으로 긍정적인 인식이 나타났다. 특히 수업 이해와 학습 성과 향상에 대한 긍정 응답이 높게 나타났다. 반면 학습 동기 향상과 코드 이해 및 프로그래밍 학습 능력에서는 상대적으로 낮은 응답이 확인되었다. 이를 바탕으로 생성형 AI를 활용한 기초 SW 교육의 효과와 개선 방향을 제시한다.",
+     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003419754",
+     "doi": "",
+     "pdf": "",
+     "first_seen": "2026-12-30T11:52:47+09:00",
+     "is_new": true
+    },
+    {
+     "id": "kci:ART003419883",
+     "topic": "e-gov",
+     "origin": "KCI",
+     "title": "DID/VC 기반 디지털 신원 기술의 국가 적용 가능성 평가 연구",
+     "authors": [
+      "김해가득"
+     ],
+     "journal": "한국IT정책경영학회 논문지",
+     "date": "2026-12",
+     "abstract": "국가 모바일 신분증에 적용된 DID 기술을 국가 범용 인프라로 확대하려면 다차원적 요구를 진단할 평가 틀이 필요하다. 본 논문은 국제 표준과 국내 선행연구를 근거로 기술적 확장성, 보안 및 프라이버시, 법제도 정합성, 신뢰 거버넌스, 경제/사회적 편익의 5대 영역으로 구성된 국가 적용 가능성 평가 프레임워크를 설계하고, 계층화분석법(AHP) 기반 가중치 산정 절차를 제안한다. 예시 입력값을 사용한 개념검증(PoC)으로 산출 절차의 계산 정합성을 확인하였다.",
+     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003419883",
+     "doi": "",
+     "pdf": "",
+     "first_seen": "2026-12-30T11:52:47+09:00",
+     "is_new": true
+    },
+    {
+     "id": "kci:ART003420197",
+     "topic": "e-gov",
+     "origin": "KCI",
+     "title": "Operations-Level ESG in University Administration: A Case Study of Banner Paper Specification Redesign",
+     "authors": [
+      "안지아"
+     ],
+     "journal": "한국IT정책경영학회 논문지",
+     "date": "2026-12",
+     "abstract": "This study examines a university promotional design center that eliminated manual cutting from its banner production process by changing roll paper width from 914 mm to 610 mm. Drawing on request logs, purchase records, process observation, injury records, and interviews, it compares the process before and after the change. The center produces about 650 banners (3 m long) a year. Under the previous process, 34% of each sheet was discarded, cutting took 15 to 20 minutes per banner, and three minor laceration injuries occurred within two years in the same step despite written safety guidelines and mandatory protective gloves. After a pilot in July 2026 and full adoption in September and October 2026, the cutting step ceased to exist. On an annual basis, roughly 92 kg of cutting waste and 184 hours of hazardous work were removed, and the laceration hazard was eliminated structurally rather than through worker compliance. The case illustrates the hierarchy of controls in an administrative setting and shows how a specification inherited by convention can obscure cost and safety problems. Implications for operations-level ESG practice in university administration are discussed.",
+     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003420197",
+     "doi": "",
+     "pdf": "",
+     "first_seen": "2026-12-30T11:52:47+09:00",
+     "is_new": true
     },
     {
      "id": "oa:W7169743819",
@@ -98976,24 +98749,6 @@
      "doi": "",
      "pdf": "",
      "first_seen": "2026-10-01T10:05:44+09:00",
-     "is_new": false
-    },
-    {
-     "id": "oa:W7204750387",
-     "topic": "e-gov",
-     "origin": "OpenAlex",
-     "title": "Blindness and epistemic injustice: a critical autoethnography of digital disablement in Thailand",
-     "authors": [
-      "Quanchai Kerddaen"
-     ],
-     "journal": "Information Communication & Society",
-     "date": "2026-08-31",
-     "abstract": "Thailand’s digital transformation is presented as a route to inclusion, yet everyday accessibility remains unresolved for many disabled people. Combining policy document analysis with critical autoethnography, grounded in emancipatory disability research and analysed through a narrative approach, this article examines nearly thirty years of my experience as a blind person navigating education, public administration, banking, telecommunications, digital platforms, and generative AI in Thailand. Four interlocking patterns emerge: inaccessible documents and interfaces, conditional banking and biometric access, dependence on everyday platforms, and generative AI as compensatory access and epistemic risk. I develop the cycle of digital disablement to explain how these patterns persist despite formal accessibility commitments. The cycle is reproduced through three mutually reinforcing mechanisms: socio-epistemic exclusion, which limits the institutional force of disabled people’s knowledge of inaccessibility; techno-epistemic ableism, which embeds normative assumptions about bodies, perception, competence, and verification in technical systems; and socio-techonomic disadvantage, a term combining the technological and the economic, which transfers the financial, temporal, cognitive, relational, and privacy costs of accessibility failure to disabled users. Policy documents reveal that formal rights are diluted through regulatory silence, voluntary standards, weak enforcement, institutional discretion, and competing priorities. The analysis also shows workarounds widening immediate access while concealing the inaccessible arrangements that necessitated them. The article contributes an integrated account of digital exclusion as an epistemic, technical, material, and regulatory condition. Digital justice therefore requires enforceable accessibility duties, non-visual authentication, accessible materials and interfaces, accountable AI governance, effective remedies, and disabled people’s authority in design, regulation, and evaluation.",
-     "url": "https://doi.org/10.1080/1369118x.2026.2726566",
-     "doi": "10.1080/1369118x.2026.2726566",
-     "pdf": "",
-     "first_seen": "2026-10-01T10:05:44+09:00",
-     "abstract_ko": "태국의 디지털 변혁은 포용을 향한 길로 제시되지만, 많은 장애인들이 일상적인 접근성에 대해 해결하지 못한 채 남아 있습니다. 이 기사는 장애 해방 연구에 기초하고 내러티브 접근 방식을 통해 분석된 비판적 자문화 민족지학과 정책 문서 분석을 결합하여 시각 장애인으로서 태국에서 교육, 공공 행정, 은행, 통신, 디지털 플랫폼 및 생성 AI를 탐색하는 거의 30년 간의 경험을 조사합니다. 접근 불가능한 문서 및 인터페이스, 조건부 뱅킹 및 생체 인식 접근, 일상 플랫폼에 대한 의존성, 보상적 접근 및 인식적 위험으로서의 생성적 AI 등 4가지 연동 패턴이 나타납니다. 나는 공식적인 접근성 약속에도 불구하고 이러한 패턴이 어떻게 지속되는지 설명하기 위해 디지털 비활성화의주기를 개발합니다. 이 순환은 세 가지 상호 강화 메커니즘을 통해 재생산됩니다. 사회 인식론적 배제는 장애인의 접근 불가능성에 대한 지식의 제도적 힘을 제한합니다. 기술 시스템에 신체, 인식, 역량 및 검증에 대한 규범적 가정을 포함하는 기술 인식론적 능력주의; 기술과 경제를 결합한 용어인 사회-기술적 불이익은 장애인 사용자에게 접근성 실패로 인한 재정적, 시간적, 인지적, 관계적, 개인 정보 보호 비용을 전가하는 용어입니다. 정책 문서에 따르면 공식적인 권리는 규제 침묵, 자발적 기준, 약한 집행, 제도 등을 통해 희석됩니다.",
      "is_new": false
     }
    ]
